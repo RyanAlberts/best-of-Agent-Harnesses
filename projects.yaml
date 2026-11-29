@@ -315,6 +315,10 @@ projects:
     github_id: razzant/ouroboros
     labels: ["python"]
     category: "personal-agent-runtimes"
+  - name: Harnesst
+    github_id: jr-k/harnesst
+    labels: ["python"]
+    category: "personal-agent-runtimes"
   # Frameworks
   - name: langgraph
     github_id: langchain-ai/langgraph
