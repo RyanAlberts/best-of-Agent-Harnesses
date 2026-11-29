@@ -898,5 +898,75 @@
         "title": "Add project: Open Max"
       }
     ]
+  },
+  {
+    "login": "mithileshgau",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 171,
+        "title": "Add project: RocketRide"
+      }
+    ]
+  },
+  {
+    "login": "roh-anchor",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 172,
+        "title": "browser-infrastructure: link Anchor Browser and cite its docs"
+      }
+    ]
+  },
+  {
+    "login": "sarthakguptadev",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 173,
+        "title": "Add project: AppuBot"
+      }
+    ]
+  },
+  {
+    "login": "liberzon",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 174,
+        "title": "Add project: HiveGate"
+      }
+    ]
+  },
+  {
+    "login": "vpetroff",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 175,
+        "title": "Add project: Cobalt"
+      }
+    ]
+  },
+  {
+    "login": "dneuhaus76",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 176,
+        "title": "Add project: necro-agent"
+      }
+    ]
+  },
+  {
+    "login": "karany97",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 177,
+        "title": "Add project: destiny-verify"
+      }
+    ]
   }
 ]

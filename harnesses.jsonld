@@ -11,7 +11,7 @@
     "name": "Ryan Alberts",
     "url": "https://github.com/RyanAlberts"
   },
-  "dateModified": "2026-11-22",
+  "dateModified": "2026-11-29",
   "keywords": [
     "agent harness",
     "AI agents",
@@ -1284,11 +1284,11 @@
         "position": 105,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Orkas",
-          "url": "https://github.com/Orkas-AI/Orkas",
-          "description": "Local-first desktop AI team. The **harness** is a Commander agent that turns one chat goal into a plan and runs specialist agents in parallel or in sequence, with tool approvals, session checkpoints, tool-round budgets and idle watchdogs for stalled runs, durable per-agent memory, and support for built-in or external agent runtimes.",
+          "name": "PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "description": "Autonomous multi-agent teams with a single entry point; emphasis on minimal config.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "memory, multi-agent, typescript"
+          "keywords": "multi-agent, python"
         }
       },
       {
@@ -1296,11 +1296,11 @@
         "position": 106,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "PraisonAI",
-          "url": "https://github.com/MervinPraison/PraisonAI",
-          "description": "Autonomous multi-agent teams with a single entry point; emphasis on minimal config.",
+          "name": "Orkas",
+          "url": "https://github.com/Orkas-AI/Orkas",
+          "description": "Local-first desktop AI team. The **harness** is a Commander agent that turns one chat goal into a plan and runs specialist agents in parallel or in sequence, with tool approvals, session checkpoints, tool-round budgets and idle watchdogs for stalled runs, durable per-agent memory, and support for built-in or external agent runtimes.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "multi-agent, python"
+          "keywords": "memory, multi-agent, typescript"
         }
       },
       {
@@ -1824,11 +1824,11 @@
         "position": 150,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "WebVoyager",
-          "url": "https://github.com/MinorJerry/WebVoyager",
-          "description": "End-to-end web agent with LMMs: screenshots + actions on real sites; benchmark on 15 sites, GPT-4V for automatic eval.",
+          "name": "Terminal-Bench",
+          "url": "https://github.com/harbor-framework/terminal-bench",
+          "description": "The terminal-task benchmark coding agents now cite next to SWE-bench: hard, containerized terminal tasks scored end to end. Terminal-Bench 2.0 runs on the harbor evaluation framework; the 1.0 tasks live on in the org's terminal-bench-1 repo.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "evals, vision"
+          "keywords": "evals, cli, python"
         }
       },
       {
@@ -1836,11 +1836,11 @@
         "position": 151,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Terminal-Bench",
-          "url": "https://github.com/harbor-framework/terminal-bench",
-          "description": "The terminal-task benchmark coding agents now cite next to SWE-bench: hard, containerized terminal tasks scored end to end. Terminal-Bench 2.0 runs on the harbor evaluation framework; the 1.0 tasks live on in the org's terminal-bench-1 repo.",
+          "name": "WebVoyager",
+          "url": "https://github.com/MinorJerry/WebVoyager",
+          "description": "End-to-end web agent with LMMs: screenshots + actions on real sites; benchmark on 15 sites, GPT-4V for automatic eval.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "evals, cli, python"
+          "keywords": "evals, vision"
         }
       },
       {
