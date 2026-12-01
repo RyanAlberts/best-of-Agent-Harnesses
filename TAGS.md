@@ -1,13 +1,13 @@
 <!-- markdownlint-disable -->
 # Tags — cross-reference
 
-_Auto-generated from `scripts/generate.py`. 186 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
+_Auto-generated from `scripts/generate.py`. 187 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
 
 Tag chips appear next to each project in [README.md](README.md). This page lists every tag once with the projects that carry it, grouped by category and sorted by GitHub stars within each category.
 
 ## All tags
 
-[`mcp`](#mcp) (39) · [`memory`](#memory) (44) · [`multi-agent`](#multi-agent) (36) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (13) · [`sandbox`](#sandbox) (34) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (5) · [`training`](#training) (5) · [`workflow`](#workflow) (13) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (32) · [`ide`](#ide) (17) · [`tui`](#tui) (7) · [`rust`](#rust) (8) · [`python`](#python) (88) · [`typescript`](#typescript) (53)
+[`mcp`](#mcp) (40) · [`memory`](#memory) (44) · [`multi-agent`](#multi-agent) (36) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (13) · [`sandbox`](#sandbox) (34) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (5) · [`training`](#training) (5) · [`workflow`](#workflow) (13) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (32) · [`ide`](#ide) (17) · [`tui`](#tui) (7) · [`rust`](#rust) (8) · [`python`](#python) (89) · [`typescript`](#typescript) (53)
 
 ---
 
@@ -81,6 +81,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [pydantic-ai](https://github.com/pydantic/pydantic-ai) — ⭐21.5k — Type-safe Python agents with Pydantic I/O; multi-provider, MCP, Logfire observability, and human-in-the-loop.
 - [strands-agents](https://github.com/strands-agents/harness-sdk) — ⭐9.3k — Model-driven Python SDK; decorators for tools, native MCP, multi-agent; "minimal code" without sacrificing provider choice.
 - [open-harness](https://github.com/MaxGfeller/open-harness) — ⭐622 — TypeScript Agent class on Vercel AI SDK; streaming events, filesystem/bash tools, MCP, and subagent delegation.
+- [Scalekit](https://github.com/scalekit-inc/scalekit-sdk-python) — ⭐75 — Python SDK for Scalekit's hosted AI agent integration platform: agents call 55,000+ tools across 1,100+ connectors as each end user, with OAuth, API key, and RSA key-pair credentials kept in a token vault (bring your own KMS key). Admin-configured virtual MCP servers expose only the tools each team needs, and every tool call is audit-logged (SOC 2 Type II, HIPAA BAA). The **harness** contribution is the per-user tool-auth layer; the agent loop stays in your framework (LangChain and Google ADK adapters included).
 
 ---
 
@@ -827,6 +828,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [pydantic-ai](https://github.com/pydantic/pydantic-ai) — ⭐21.5k — Type-safe Python agents with Pydantic I/O; multi-provider, MCP, Logfire observability, and human-in-the-loop.
 - [E2B](https://github.com/e2b-dev/E2B) — ⭐15.1k — Firecracker sandboxes for executing agent-generated code; the hosted isolation layer many tool-calling demos use instead of running arbitrary LLM output on your laptop.
 - [strands-agents](https://github.com/strands-agents/harness-sdk) — ⭐9.3k — Model-driven Python SDK; decorators for tools, native MCP, multi-agent; "minimal code" without sacrificing provider choice.
+- [Scalekit](https://github.com/scalekit-inc/scalekit-sdk-python) — ⭐75 — Python SDK for Scalekit's hosted AI agent integration platform: agents call 55,000+ tools across 1,100+ connectors as each end user, with OAuth, API key, and RSA key-pair credentials kept in a token vault (bring your own KMS key). Admin-configured virtual MCP servers expose only the tools each team needs, and every tool call is audit-logged (SOC 2 Type II, HIPAA BAA). The **harness** contribution is the per-user tool-auth layer; the agent loop stays in your framework (LangChain and Google ADK adapters included).
 
 ---
 
@@ -1045,6 +1047,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [pydantic-ai](https://github.com/pydantic/pydantic-ai) — ⭐21.5k — Type-safe Python agents with Pydantic I/O; multi-provider, MCP, Logfire observability, and human-in-the-loop.
 - [E2B](https://github.com/e2b-dev/E2B) — ⭐15.1k — Firecracker sandboxes for executing agent-generated code; the hosted isolation layer many tool-calling demos use instead of running arbitrary LLM output on your laptop.
 - [strands-agents](https://github.com/strands-agents/harness-sdk) — ⭐9.3k — Model-driven Python SDK; decorators for tools, native MCP, multi-agent; "minimal code" without sacrificing provider choice.
+- [Scalekit](https://github.com/scalekit-inc/scalekit-sdk-python) — ⭐75 — Python SDK for Scalekit's hosted AI agent integration platform: agents call 55,000+ tools across 1,100+ connectors as each end user, with OAuth, API key, and RSA key-pair credentials kept in a token vault (bring your own KMS key). Admin-configured virtual MCP servers expose only the tools each team needs, and every tool call is audit-logged (SOC 2 Type II, HIPAA BAA). The **harness** contribution is the per-user tool-auth layer; the agent loop stays in your framework (LangChain and Google ADK adapters included).
 
 ---
 
