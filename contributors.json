@@ -325,16 +325,6 @@
     ]
   },
   {
-    "login": "denial123789",
-    "contributions": [
-      {
-        "kind": "pr",
-        "number": 89,
-        "title": "feat: add SandBase Harness"
-      }
-    ]
-  },
-  {
     "login": "vshulcz",
     "contributions": [
       {
@@ -960,12 +950,57 @@
     ]
   },
   {
-    "login": "karany97",
+    "login": "jr-k",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 178,
+        "title": "Add project: Harnesst"
+      }
+    ]
+  },
+  {
+    "login": "alexsoyes",
     "contributions": [
       {
         "kind": "issue",
-        "number": 177,
-        "title": "Add project: destiny-verify"
+        "number": 179,
+        "title": "Add project: AI-Driven Dev"
+      }
+    ]
+  },
+  {
+    "login": "seankwon816",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 180,
+        "title": "Add project: ForAgent (foragent.io)"
+      },
+      {
+        "kind": "issue",
+        "number": 183,
+        "title": "Add project: GivAgent (givagent.io)"
+      }
+    ]
+  },
+  {
+    "login": "paolo-perrone",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 181,
+        "title": "Add project: agent-harness"
+      }
+    ]
+  },
+  {
+    "login": "laotoutou",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 182,
+        "title": "Browser infrastructure comparison: distinguish saved profiles from CDP reconnection"
       }
     ]
   }
