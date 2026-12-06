@@ -60,6 +60,16 @@
     ]
   },
   {
+    "login": "claudiusthebot",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 38,
+        "title": "Add Talon"
+      }
+    ]
+  },
+  {
     "login": "madarco",
     "contributions": [
       {
@@ -201,6 +211,31 @@
         "kind": "pr",
         "number": 61,
         "title": "Pin mcp<2 to retain pre-2.0 fastmcp import path"
+      }
+    ]
+  },
+  {
+    "login": "Ben-Home",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 62,
+        "title": "Add CorpusIQ — MCP server for business data (Stripe, GA4, Shopify, 36 APIs)"
+      },
+      {
+        "kind": "issue",
+        "number": 63,
+        "title": "Add CorpusIQ — MCP server for business data (Stripe, GA4, Shopify, 36 APIs)"
+      },
+      {
+        "kind": "issue",
+        "number": 77,
+        "title": "Add project: CorpusIQ"
+      },
+      {
+        "kind": "issue",
+        "number": 85,
+        "title": "Add CorpusIQ — MCP server for business data (Stripe, GA4, Shopify, 36 APIs)"
       }
     ]
   },
@@ -681,6 +716,256 @@
         "kind": "pr",
         "number": 148,
         "title": "Add Scalekit to Libraries and SDKs"
+      }
+    ]
+  },
+  {
+    "login": "nmamano",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 149,
+        "title": "Add project: Isomux"
+      }
+    ]
+  },
+  {
+    "login": "Whq02",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 150,
+        "title": "Add project: Mercury CLI"
+      }
+    ]
+  },
+  {
+    "login": "naman485",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 151,
+        "title": "docs: add CreateOS Sandbox to sandboxed code execution comparison"
+      }
+    ]
+  },
+  {
+    "login": "ArtAndrew",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 152,
+        "title": "Add project: RunVerge"
+      }
+    ]
+  },
+  {
+    "login": "laredo",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 153,
+        "title": "Add CUGA (cuga-project/cuga-agent) to Multi-agent and orchestration"
+      }
+    ]
+  },
+  {
+    "login": "lanbass869-cell",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 154,
+        "title": "Add MemTether — governed cross-client memory MCP server (audit chain, bi-temporal, local SQLite)"
+      }
+    ]
+  },
+  {
+    "login": "Kortix-seo",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 155,
+        "title": "Add project: Kortix"
+      }
+    ]
+  },
+  {
+    "login": "somewherelostt",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 157,
+        "title": "Add project: Orchestrator"
+      }
+    ]
+  },
+  {
+    "login": "ljedrz",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 158,
+        "title": "Add project: kamchatka"
+      }
+    ]
+  },
+  {
+    "login": "kormoran",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 159,
+        "title": "Add project: HAGAR the Harness"
+      }
+    ]
+  },
+  {
+    "login": "ichorid",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 160,
+        "title": "Add project: Unreal Agent"
+      }
+    ]
+  },
+  {
+    "login": "OrionArchitekton",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 161,
+        "title": "Add project: Orion Browser"
+      }
+    ]
+  },
+  {
+    "login": "PAMulligan",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 162,
+        "title": "Add project: Flavian"
+      }
+    ]
+  },
+  {
+    "login": "EivMeyer",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 163,
+        "title": "Add project: zeroshot"
+      }
+    ]
+  },
+  {
+    "login": "dmoka",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 164,
+        "title": "Add project: Switch"
+      }
+    ]
+  },
+  {
+    "login": "ThalesNotTychus",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 166,
+        "title": "Add project: Hyperion"
+      }
+    ]
+  },
+  {
+    "login": "kitfunso",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 169,
+        "title": "Add project: Hippo"
+      }
+    ]
+  },
+  {
+    "login": "Max17190",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 170,
+        "title": "Add project: Open Max"
+      }
+    ]
+  },
+  {
+    "login": "mithileshgau",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 171,
+        "title": "Add project: RocketRide"
+      }
+    ]
+  },
+  {
+    "login": "roh-anchor",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 172,
+        "title": "browser-infrastructure: link Anchor Browser and cite its docs"
+      }
+    ]
+  },
+  {
+    "login": "sarthakguptadev",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 173,
+        "title": "Add project: AppuBot"
+      }
+    ]
+  },
+  {
+    "login": "liberzon",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 174,
+        "title": "Add project: HiveGate"
+      }
+    ]
+  },
+  {
+    "login": "vpetroff",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 175,
+        "title": "Add project: Cobalt"
+      }
+    ]
+  },
+  {
+    "login": "dneuhaus76",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 176,
+        "title": "Add project: necro-agent"
+      }
+    ]
+  },
+  {
+    "login": "karany97",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 177,
+        "title": "Add project: destiny-verify"
       }
     ]
   }

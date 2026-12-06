@@ -157,10 +157,6 @@ projects:
   - name: eigent
     github_id: eigent-ai/eigent
     category: "coding-agent-products"
-  - name: DeepSeek-Reasonix
-    github_id: esengine/DeepSeek-Reasonix
-    labels: ["javascript"]
-    category: "coding-agent-products"
   - name: jcode
     github_id: 1jehuang/jcode
     labels: ["rust"]
@@ -433,10 +429,6 @@ projects:
     github_id: crewAIInc/crewAI
     labels: ["python"]
     category: "multi-agent"
-  - name: autogen
-    github_id: microsoft/autogen
-    labels: ["python"]
-    category: "multi-agent"
   - name: AG2
     github_id: ag2ai/ag2
     labels: ["python"]
@@ -467,6 +459,10 @@ projects:
     category: "multi-agent"
   - name: hive
     github_id: aden-hive/hive
+    labels: ["python"]
+    category: "multi-agent"
+  - name: CUGA
+    github_id: cuga-project/cuga-agent
     labels: ["python"]
     category: "multi-agent"
   - name: omnigent

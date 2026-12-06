@@ -2,6 +2,722 @@
  "description": "Week-by-week changes to best-of-Agent-Harnesses, newest first.",
  "weeks": [
   {
+   "date": "2026-11-29",
+   "since": "2026-11-22",
+   "project_count": 186,
+   "added": [],
+   "removed": [],
+   "gainers": [
+    {
+     "github_id": "obra/superpowers",
+     "name": "superpowers",
+     "category": "Coding harness configs and SDKs",
+     "stars": 329809,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/superpowers/",
+     "delta": 5754
+    },
+    {
+     "github_id": "anthropics/skills",
+     "name": "Anthropic Skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 202289,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/skills/",
+     "delta": 3353
+    },
+    {
+     "github_id": "deepseek-ai/deepseek-harness",
+     "name": "DeepSeek Harness",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 288751,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deepseek-harness/",
+     "delta": 3240
+    },
+    {
+     "github_id": "NousResearch/hermes-agent",
+     "name": "Hermes",
+     "category": "Personal agent runtimes",
+     "stars": 267002,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hermes-agent/",
+     "delta": 1603
+    },
+    {
+     "github_id": "thedotmack/claude-mem",
+     "name": "claude-mem",
+     "category": "Memory and state",
+     "stars": 120641,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/claude-mem/",
+     "delta": 1597
+    },
+    {
+     "github_id": "addyosmani/agent-skills",
+     "name": "addyosmani/agent-skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 121322,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-skills/",
+     "delta": 1576
+    },
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 19504,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "delta": 1504
+    },
+    {
+     "github_id": "anomalyco/opencode",
+     "name": "opencode",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 229998,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/opencode/",
+     "delta": 1419
+    },
+    {
+     "github_id": "earendil-works/pi",
+     "name": "pi",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 124696,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/pi/",
+     "delta": 1372
+    },
+    {
+     "github_id": "ChromeDevTools/chrome-devtools-mcp",
+     "name": "chrome-devtools-mcp",
+     "category": "Plugins, MCPs, CLI tools",
+     "stars": 59819,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/chrome-devtools-mcp/",
+     "delta": 999
+    }
+   ],
+   "fastest": [
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 19504,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "previous_stars": 18000,
+     "pct": 8.4
+    },
+    {
+     "github_id": "HarnessRouter/harnessrouter",
+     "name": "HarnessRouter",
+     "category": "Multi-agent and orchestration",
+     "stars": 4606,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/harnessrouter/",
+     "previous_stars": 4407,
+     "pct": 4.5
+    },
+    {
+     "github_id": "MervinPraison/PraisonAI",
+     "name": "PraisonAI",
+     "category": "Multi-agent and orchestration",
+     "stars": 9762,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/praisonai/",
+     "previous_stars": 9380,
+     "pct": 4.1
+    },
+    {
+     "github_id": "desplega-ai/agent-swarm",
+     "name": "Desplega Agent Swarm",
+     "category": "Multi-agent and orchestration",
+     "stars": 1140,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-swarm/",
+     "previous_stars": 1101,
+     "pct": 3.5
+    },
+    {
+     "github_id": "TIGER-AI-Lab/ClawBench",
+     "name": "ClawBench",
+     "category": "Evaluation and benchmarking harnesses",
+     "stars": 1379,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/clawbench/",
+     "previous_stars": 1332,
+     "pct": 3.5
+    }
+   ],
+   "archived": [],
+   "new_guides": [],
+   "new_skills": [],
+   "new_templates": []
+  },
+  {
+   "date": "2026-11-22",
+   "since": "2026-11-15",
+   "project_count": 186,
+   "added": [],
+   "removed": [
+    {
+     "github_id": "microsoft/autogen",
+     "name": "autogen",
+     "category": "Multi-agent and orchestration",
+     "stars": 61855,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/autogen/"
+    }
+   ],
+   "gainers": [
+    {
+     "github_id": "obra/superpowers",
+     "name": "superpowers",
+     "category": "Coding harness configs and SDKs",
+     "stars": 324055,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/superpowers/",
+     "delta": 6062
+    },
+    {
+     "github_id": "deepseek-ai/deepseek-harness",
+     "name": "DeepSeek Harness",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 285511,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deepseek-harness/",
+     "delta": 3953
+    },
+    {
+     "github_id": "anthropics/skills",
+     "name": "Anthropic Skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 198936,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/skills/",
+     "delta": 3673
+    },
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 18000,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "delta": 2354
+    },
+    {
+     "github_id": "ChromeDevTools/chrome-devtools-mcp",
+     "name": "chrome-devtools-mcp",
+     "category": "Plugins, MCPs, CLI tools",
+     "stars": 58820,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/chrome-devtools-mcp/",
+     "delta": 2006
+    },
+    {
+     "github_id": "addyosmani/agent-skills",
+     "name": "addyosmani/agent-skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 119746,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-skills/",
+     "delta": 1882
+    },
+    {
+     "github_id": "NousResearch/hermes-agent",
+     "name": "Hermes",
+     "category": "Personal agent runtimes",
+     "stars": 265399,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hermes-agent/",
+     "delta": 1800
+    },
+    {
+     "github_id": "thedotmack/claude-mem",
+     "name": "claude-mem",
+     "category": "Memory and state",
+     "stars": 119044,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/claude-mem/",
+     "delta": 1723
+    },
+    {
+     "github_id": "anomalyco/opencode",
+     "name": "opencode",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 228579,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/opencode/",
+     "delta": 1561
+    },
+    {
+     "github_id": "n8n-io/n8n",
+     "name": "n8n",
+     "category": "Frameworks",
+     "stars": 211824,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/n8n/",
+     "delta": 1256
+    }
+   ],
+   "fastest": [
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 18000,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "previous_stars": 15646,
+     "pct": 15.0
+    },
+    {
+     "github_id": "vshulcz/deja-vu",
+     "name": "deja",
+     "category": "Memory and state",
+     "stars": 1651,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deja-vu/",
+     "previous_stars": 1563,
+     "pct": 5.6
+    },
+    {
+     "github_id": "harbor-framework/terminal-bench",
+     "name": "Terminal-Bench",
+     "category": "Evaluation and benchmarking harnesses",
+     "stars": 1117,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/terminal-bench/",
+     "previous_stars": 1059,
+     "pct": 5.5
+    },
+    {
+     "github_id": "desplega-ai/agent-swarm",
+     "name": "Desplega Agent Swarm",
+     "category": "Multi-agent and orchestration",
+     "stars": 1101,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-swarm/",
+     "previous_stars": 1059,
+     "pct": 4.0
+    },
+    {
+     "github_id": "ChromeDevTools/chrome-devtools-mcp",
+     "name": "chrome-devtools-mcp",
+     "category": "Plugins, MCPs, CLI tools",
+     "stars": 58820,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/chrome-devtools-mcp/",
+     "previous_stars": 56814,
+     "pct": 3.5
+    }
+   ],
+   "archived": [],
+   "new_guides": [],
+   "new_skills": [],
+   "new_templates": []
+  },
+  {
+   "date": "2026-11-15",
+   "since": "2026-11-08",
+   "project_count": 187,
+   "added": [],
+   "removed": [
+    {
+     "github_id": "esengine/DeepSeek-Reasonix",
+     "name": "DeepSeek-Reasonix",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 36135,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deepseek-reasonix/"
+    }
+   ],
+   "gainers": [
+    {
+     "github_id": "anthropics/skills",
+     "name": "Anthropic Skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 195263,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/skills/",
+     "delta": 5860
+    },
+    {
+     "github_id": "deepseek-ai/deepseek-harness",
+     "name": "DeepSeek Harness",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 281558,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deepseek-harness/",
+     "delta": 5188
+    },
+    {
+     "github_id": "addyosmani/agent-skills",
+     "name": "addyosmani/agent-skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 117864,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-skills/",
+     "delta": 3802
+    },
+    {
+     "github_id": "obra/superpowers",
+     "name": "superpowers",
+     "category": "Coding harness configs and SDKs",
+     "stars": 317993,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/superpowers/",
+     "delta": 3506
+    },
+    {
+     "github_id": "thedotmack/claude-mem",
+     "name": "claude-mem",
+     "category": "Memory and state",
+     "stars": 117321,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/claude-mem/",
+     "delta": 2517
+    },
+    {
+     "github_id": "NousResearch/hermes-agent",
+     "name": "Hermes",
+     "category": "Personal agent runtimes",
+     "stars": 263599,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hermes-agent/",
+     "delta": 1908
+    },
+    {
+     "github_id": "ChromeDevTools/chrome-devtools-mcp",
+     "name": "chrome-devtools-mcp",
+     "category": "Plugins, MCPs, CLI tools",
+     "stars": 56814,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/chrome-devtools-mcp/",
+     "delta": 1845
+    },
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 15646,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "delta": 1730
+    },
+    {
+     "github_id": "openai/codex",
+     "name": "Codex",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 135398,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/codex/",
+     "delta": 1623
+    },
+    {
+     "github_id": "anomalyco/opencode",
+     "name": "opencode",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 227018,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/opencode/",
+     "delta": 1542
+    }
+   ],
+   "fastest": [
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 15646,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "previous_stars": 13916,
+     "pct": 12.4
+    },
+    {
+     "github_id": "vshulcz/deja-vu",
+     "name": "deja",
+     "category": "Memory and state",
+     "stars": 1563,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deja-vu/",
+     "previous_stars": 1441,
+     "pct": 8.5
+    },
+    {
+     "github_id": "TIGER-AI-Lab/ClawBench",
+     "name": "ClawBench",
+     "category": "Evaluation and benchmarking harnesses",
+     "stars": 1300,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/clawbench/",
+     "previous_stars": 1235,
+     "pct": 5.3
+    },
+    {
+     "github_id": "QwenLM/qwen-code",
+     "name": "qwen-code",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 30529,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/qwen-code/",
+     "previous_stars": 29098,
+     "pct": 4.9
+    },
+    {
+     "github_id": "cuga-project/cuga-agent",
+     "name": "CUGA",
+     "category": "Multi-agent and orchestration",
+     "stars": 1184,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/cuga-agent/",
+     "previous_stars": 1140,
+     "pct": 3.9
+    }
+   ],
+   "archived": [],
+   "new_guides": [],
+   "new_skills": [],
+   "new_templates": []
+  },
+  {
+   "date": "2026-11-08",
+   "since": "2026-11-01",
+   "project_count": 188,
+   "added": [],
+   "removed": [],
+   "gainers": [
+    {
+     "github_id": "deepseek-ai/deepseek-harness",
+     "name": "DeepSeek Harness",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 276370,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deepseek-harness/",
+     "delta": 8142
+    },
+    {
+     "github_id": "thedotmack/claude-mem",
+     "name": "claude-mem",
+     "category": "Memory and state",
+     "stars": 114804,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/claude-mem/",
+     "delta": 5869
+    },
+    {
+     "github_id": "obra/superpowers",
+     "name": "superpowers",
+     "category": "Coding harness configs and SDKs",
+     "stars": 314487,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/superpowers/",
+     "delta": 3973
+    },
+    {
+     "github_id": "anthropics/skills",
+     "name": "Anthropic Skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 189403,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/skills/",
+     "delta": 3150
+    },
+    {
+     "github_id": "NousResearch/hermes-agent",
+     "name": "Hermes",
+     "category": "Personal agent runtimes",
+     "stars": 261691,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hermes-agent/",
+     "delta": 2249
+    },
+    {
+     "github_id": "garrytan/gstack",
+     "name": "GStack",
+     "category": "Coding harness configs and SDKs",
+     "stars": 140756,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/gstack/",
+     "delta": 2187
+    },
+    {
+     "github_id": "Orkas-AI/Orkas",
+     "name": "Orkas",
+     "category": "Multi-agent and orchestration",
+     "stars": 9106,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/orkas/",
+     "delta": 1952
+    },
+    {
+     "github_id": "anomalyco/opencode",
+     "name": "opencode",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 225476,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/opencode/",
+     "delta": 1694
+    },
+    {
+     "github_id": "addyosmani/agent-skills",
+     "name": "addyosmani/agent-skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 114062,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-skills/",
+     "delta": 1570
+    },
+    {
+     "github_id": "earendil-works/pi",
+     "name": "pi",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 120805,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/pi/",
+     "delta": 1486
+    }
+   ],
+   "fastest": [
+    {
+     "github_id": "Orkas-AI/Orkas",
+     "name": "Orkas",
+     "category": "Multi-agent and orchestration",
+     "stars": 9106,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/orkas/",
+     "previous_stars": 7154,
+     "pct": 27.3
+    },
+    {
+     "github_id": "HarnessRouter/harnessrouter",
+     "name": "HarnessRouter",
+     "category": "Multi-agent and orchestration",
+     "stars": 4292,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/harnessrouter/",
+     "previous_stars": 3823,
+     "pct": 12.3
+    },
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 13916,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "previous_stars": 12853,
+     "pct": 8.3
+    },
+    {
+     "github_id": "cuga-project/cuga-agent",
+     "name": "CUGA",
+     "category": "Multi-agent and orchestration",
+     "stars": 1140,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/cuga-agent/",
+     "previous_stars": 1055,
+     "pct": 8.1
+    },
+    {
+     "github_id": "vshulcz/deja-vu",
+     "name": "deja",
+     "category": "Memory and state",
+     "stars": 1441,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deja-vu/",
+     "previous_stars": 1348,
+     "pct": 6.9
+    }
+   ],
+   "archived": [],
+   "new_guides": [],
+   "new_skills": [],
+   "new_templates": []
+  },
+  {
+   "date": "2026-11-01",
+   "since": "2026-10-25",
+   "project_count": 187,
+   "added": [],
+   "removed": [],
+   "gainers": [
+    {
+     "github_id": "deepseek-ai/deepseek-harness",
+     "name": "DeepSeek Harness",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 268228,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deepseek-harness/",
+     "delta": 6934
+    },
+    {
+     "github_id": "thedotmack/claude-mem",
+     "name": "claude-mem",
+     "category": "Memory and state",
+     "stars": 108935,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/claude-mem/",
+     "delta": 5902
+    },
+    {
+     "github_id": "obra/superpowers",
+     "name": "superpowers",
+     "category": "Coding harness configs and SDKs",
+     "stars": 310514,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/superpowers/",
+     "delta": 5580
+    },
+    {
+     "github_id": "Orkas-AI/Orkas",
+     "name": "Orkas",
+     "category": "Multi-agent and orchestration",
+     "stars": 7154,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/orkas/",
+     "delta": 4985
+    },
+    {
+     "github_id": "anthropics/skills",
+     "name": "Anthropic Skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 186253,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/skills/",
+     "delta": 2551
+    },
+    {
+     "github_id": "NousResearch/hermes-agent",
+     "name": "Hermes",
+     "category": "Personal agent runtimes",
+     "stars": 259442,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hermes-agent/",
+     "delta": 2439
+    },
+    {
+     "github_id": "anomalyco/opencode",
+     "name": "opencode",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 223782,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/opencode/",
+     "delta": 2321
+    },
+    {
+     "github_id": "addyosmani/agent-skills",
+     "name": "addyosmani/agent-skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 112492,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-skills/",
+     "delta": 2069
+    },
+    {
+     "github_id": "openai/codex",
+     "name": "Codex",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 132701,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/codex/",
+     "delta": 1826
+    },
+    {
+     "github_id": "earendil-works/pi",
+     "name": "pi",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 119319,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/pi/",
+     "delta": 1566
+    }
+   ],
+   "fastest": [
+    {
+     "github_id": "Orkas-AI/Orkas",
+     "name": "Orkas",
+     "category": "Multi-agent and orchestration",
+     "stars": 7154,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/orkas/",
+     "previous_stars": 2169,
+     "pct": 229.8
+    },
+    {
+     "github_id": "huiliyi37/Tianshu-harness",
+     "name": "Tianshu Harness",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 1244,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/tianshu-harness/",
+     "previous_stars": 1153,
+     "pct": 7.9
+    },
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 12853,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "previous_stars": 12036,
+     "pct": 6.8
+    },
+    {
+     "github_id": "TIGER-AI-Lab/ClawBench",
+     "name": "ClawBench",
+     "category": "Evaluation and benchmarking harnesses",
+     "stars": 1179,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/clawbench/",
+     "previous_stars": 1113,
+     "pct": 5.9
+    },
+    {
+     "github_id": "thedotmack/claude-mem",
+     "name": "claude-mem",
+     "category": "Memory and state",
+     "stars": 108935,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/claude-mem/",
+     "previous_stars": 103033,
+     "pct": 5.7
+    }
+   ],
+   "archived": [],
+   "new_guides": [],
+   "new_skills": [],
+   "new_templates": []
+  },
+  {
    "date": "2026-10-25",
    "since": "2026-10-18",
    "project_count": 187,

@@ -11,7 +11,7 @@
     "name": "Ryan Alberts",
     "url": "https://github.com/RyanAlberts"
   },
-  "dateModified": "2026-10-25",
+  "dateModified": "2026-11-29",
   "keywords": [
     "agent harness",
     "AI agents",
@@ -29,7 +29,7 @@
   ],
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 188,
+    "numberOfItems": 187,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -264,11 +264,11 @@
         "position": 20,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "DeepSeek-Reasonix",
-          "url": "https://github.com/esengine/DeepSeek-Reasonix",
-          "description": "DeepSeek-native terminal coding agent. The **harness** is engineered around prefix-cache stability for long-running sessions; the TUI is the shell.",
+          "name": "qwen-code",
+          "url": "https://github.com/QwenLM/qwen-code",
+          "description": "Alibaba's official terminal coding agent, forked from Gemini CLI's agent loop and retuned for Qwen models. The **harness** is the same sandboxed tool-call loop as its upstream; the terminal is the shell.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "memory, cli, tui, typescript"
+          "keywords": "sandbox, cli, typescript"
         }
       },
       {
@@ -288,18 +288,6 @@
         "position": 22,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "qwen-code",
-          "url": "https://github.com/QwenLM/qwen-code",
-          "description": "Alibaba's official terminal coding agent, forked from Gemini CLI's agent loop and retuned for Qwen models. The **harness** is the same sandboxed tool-call loop as its upstream; the terminal is the shell.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "sandbox, cli, typescript"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 23,
-        "item": {
-          "@type": "SoftwareApplication",
           "name": "vibe-kanban",
           "url": "https://github.com/BloopAI/vibe-kanban",
           "description": "Kanban-style fleet manager for running Claude Code, Codex, or any coding agent across many tasks at once. The **harness** contribution is the task-queue/review layer on top of whichever agent executes; not an agent loop itself.",
@@ -309,7 +297,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 23,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Symphony",
@@ -321,7 +309,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 24,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Kilo Code",
@@ -333,7 +321,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 25,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Grok Build",
@@ -345,7 +333,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 26,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Roo Code",
@@ -357,7 +345,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 27,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Prime Agent",
@@ -369,7 +357,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 28,
         "item": {
           "@type": "SoftwareApplication",
           "name": "jcode",
@@ -381,7 +369,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 29,
         "item": {
           "@type": "SoftwareApplication",
           "name": "eigent",
@@ -393,7 +381,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 31,
+        "position": 30,
         "item": {
           "@type": "SoftwareApplication",
           "name": "cc-haha",
@@ -405,7 +393,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 32,
+        "position": 31,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Empryo",
@@ -417,7 +405,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 33,
+        "position": 32,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Tianshu Harness",
@@ -429,7 +417,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 34,
+        "position": 33,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AgentBox",
@@ -441,7 +429,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 35,
+        "position": 34,
         "item": {
           "@type": "SoftwareApplication",
           "name": "claw-code-agent",
@@ -453,7 +441,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 36,
+        "position": 35,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Proliferate",
@@ -461,6 +449,18 @@
           "description": "Open-source AI IDE for Claude Code, Codex, OpenCode, and more. The **harness** contribution is the workspace/session orchestration layer: run multiple coding agents in parallel, locally or in the cloud, with isolated workspaces, reusable workflows, and shared team context.",
           "applicationCategory": "DeveloperApplication",
           "keywords": "multi-agent, sandbox, ide, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 36,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "rpi",
+          "url": "https://github.com/bigfish1913/pi-rust",
+          "description": "Rust coding-agent runtime that began as a reimplementation of Pi and now develops on its own. The embeddable **harness** owns a provider-agnostic streaming agent loop, tool execution, JSONL sessions that resume after a crash from the last committed frame, and a native plugin ABI; the terminal TUI is a shell over the same crates, and a deterministic offline provider covers tests.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, provider-agnostic, cli, tui, rust"
         }
       },
       {
@@ -480,18 +480,6 @@
         "position": 38,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "rpi",
-          "url": "https://github.com/bigfish1913/pi-rust",
-          "description": "Rust coding-agent runtime that began as a reimplementation of Pi and now develops on its own. The embeddable **harness** owns a provider-agnostic streaming agent loop, tool execution, JSONL sessions that resume after a crash from the last committed frame, and a native plugin ABI; the terminal TUI is a shell over the same crates, and a deterministic offline provider covers tests.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "memory, provider-agnostic, cli, tui, rust"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 39,
-        "item": {
-          "@type": "SoftwareApplication",
           "name": "YYLO",
           "url": "https://github.com/yylo-dev/yylo",
           "description": "Command-line orchestrator for coding agents (drives Pi and Codex subagents): every task gets a dedicated branch/worktree and a typed lifecycle — read-only preflight, risk-scaled merge-queue review, release-readiness gates — with receipt-backed changes. The **harness** contribution is the git-native task/merge orchestration layer on top of whichever agent executes; not an agent loop itself.",
@@ -501,19 +489,19 @@
       },
       {
         "@type": "ListItem",
-        "position": 40,
+        "position": 39,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Mercury CLI",
           "url": "https://github.com/Whq02/MercuryCLI",
-          "description": "Open-source TypeScript terminal coding agent for macOS, Linux, and Windows. The **harness** combines anchored multi-file edits, LSP navigation/refactoring, 23-language tree-sitter search/rewrites, a DAP debugger, hybrid RAG project memory with session handoff notes, and cross-provider crewmates in isolated git worktrees with file leases across 22 model providers plus local/rented GPU weights; the TUI, headless CLI (`mercury run` / `mercury runner`), and ACP server (`mercury acp`) are the shells.",
+          "description": "Open-source TypeScript terminal coding agent for macOS, Linux, and Windows. The **harness** combines anchored multi-file edits, LSP navigation/refactoring, 57-language tree-sitter search/rewrites, a DAP debugger, hybrid RAG project memory with session handoff notes, and cross-provider crewmates in isolated git worktrees with file leases across 80+ model providers plus local/rented GPU weights; the TUI, headless CLI (`mercury run` / `mercury runner`), and ACP server (`mercury acp`) are the shells.",
           "applicationCategory": "DeveloperApplication",
           "keywords": "memory, multi-agent, browser, sandbox, rag, cli, tui, typescript"
         }
       },
       {
         "@type": "ListItem",
-        "position": 41,
+        "position": 40,
         "item": {
           "@type": "SoftwareApplication",
           "name": "superpowers",
@@ -525,7 +513,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 42,
+        "position": 41,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Anthropic Skills",
@@ -537,7 +525,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 43,
+        "position": 42,
         "item": {
           "@type": "SoftwareApplication",
           "name": "GStack",
@@ -549,7 +537,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 44,
+        "position": 43,
         "item": {
           "@type": "SoftwareApplication",
           "name": "addyosmani/agent-skills",
@@ -561,7 +549,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 45,
+        "position": 44,
         "item": {
           "@type": "SoftwareApplication",
           "name": "awesome-claude-code",
@@ -573,7 +561,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 46,
+        "position": 45,
         "item": {
           "@type": "SoftwareApplication",
           "name": "wshobson/agents",
@@ -585,7 +573,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 47,
+        "position": 46,
         "item": {
           "@type": "SoftwareApplication",
           "name": "planning-with-files",
@@ -597,7 +585,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 48,
+        "position": 47,
         "item": {
           "@type": "SoftwareApplication",
           "name": "SWE-agent",
@@ -609,7 +597,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 49,
+        "position": 48,
         "item": {
           "@type": "SoftwareApplication",
           "name": "get-shit-done",
@@ -621,7 +609,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 50,
+        "position": 49,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Claude Agent SDK",
@@ -629,6 +617,18 @@
           "description": "Official Anthropic SDK (Python + [TypeScript](https://github.com/anthropics/claude-agent-sdk-typescript), [demos](https://github.com/anthropics/claude-agent-sdk-demos), [quickstarts](https://github.com/anthropics/claude-quickstarts)): built-in tools, MCP, long-running coding agents with session bridging.",
           "applicationCategory": "DeveloperApplication",
           "keywords": "mcp, memory, python, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 50,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "agents-cli",
+          "url": "https://github.com/google/agents-cli",
+          "description": "Google's official CLI and skill pack that layers agent-creation, evaluation, and deployment skills on top of whatever coding assistant you already run, rather than shipping its own agent loop—the **harness** as a config/skills add-on, not a new runtime.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, cli"
         }
       },
       {
@@ -648,18 +648,6 @@
         "position": 52,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "agents-cli",
-          "url": "https://github.com/google/agents-cli",
-          "description": "Google's official CLI and skill pack that layers agent-creation, evaluation, and deployment skills on top of whatever coding assistant you already run, rather than shipping its own agent loop—the **harness** as a config/skills add-on, not a new runtime.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "evals, cli"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 53,
-        "item": {
-          "@type": "SoftwareApplication",
           "name": "skillhub",
           "url": "https://github.com/iflytek/skillhub",
           "description": "iFlytek's self-hosted registry for publishing, versioning, and governing agent skill packages—the **harness** config layer treated as an enterprise artifact store rather than a CLI or IDE shell.",
@@ -669,7 +657,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 54,
+        "position": 53,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Meta-Harness",
@@ -681,7 +669,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 55,
+        "position": 54,
         "item": {
           "@type": "SoftwareApplication",
           "name": "RepoMaster",
@@ -693,7 +681,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 56,
+        "position": 55,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AutoHarness",
@@ -705,7 +693,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 57,
+        "position": 56,
         "item": {
           "@type": "SoftwareApplication",
           "name": "LoopTroop",
@@ -717,7 +705,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 58,
+        "position": 57,
         "item": {
           "@type": "SoftwareApplication",
           "name": "pmstack",
@@ -729,7 +717,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 59,
+        "position": 58,
         "item": {
           "@type": "SoftwareApplication",
           "name": "OpenClaw",
@@ -741,7 +729,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 60,
+        "position": 59,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Hermes",
@@ -753,7 +741,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 61,
+        "position": 60,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AnythingLLM",
@@ -765,7 +753,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 62,
+        "position": 61,
         "item": {
           "@type": "SoftwareApplication",
           "name": "nanobot",
@@ -777,7 +765,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 63,
+        "position": 62,
         "item": {
           "@type": "SoftwareApplication",
           "name": "CowAgent",
@@ -789,7 +777,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 64,
+        "position": 63,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Khoj",
@@ -797,6 +785,18 @@
           "description": "Self-hostable \"AI second brain\": answers over your docs and the web, custom agents, scheduled automations, and multi-client reach (web, Obsidian, Emacs, WhatsApp). A personal-agent harness with retrieval at the core.",
           "applicationCategory": "DeveloperApplication",
           "keywords": "python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 64,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Agent Zero",
+          "url": "https://github.com/agent0ai/agent-zero",
+          "description": "Organic, prompt-defined personal agent framework: hierarchical sub-agents, persistent memory, browser and code tools, and self-modifying behavior; runs in Docker with a web UI.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, multi-agent, browser, sandbox, python"
         }
       },
       {
@@ -816,11 +816,11 @@
         "position": 66,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Agent Zero",
-          "url": "https://github.com/agent0ai/agent-zero",
-          "description": "Organic, prompt-defined personal agent framework: hierarchical sub-agents, persistent memory, browser and code tools, and self-modifying behavior; runs in Docker with a web UI.",
+          "name": "OpenJarvis",
+          "url": "https://github.com/open-jarvis/OpenJarvis",
+          "description": "Stanford Hazy Research's local-first personal AI **harness**: on-device model inference (Ollama built in), agent execution, memory, and learning as shared primitives, with on-demand, scheduled, and continuous agents and evaluations that count energy, latency, and dollars alongside accuracy; a cloud model can tune the local configuration once so run time stays on your own hardware.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "memory, multi-agent, browser, sandbox, python"
+          "keywords": "memory, local, python"
         }
       },
       {
@@ -852,18 +852,6 @@
         "position": 69,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "OpenJarvis",
-          "url": "https://github.com/open-jarvis/OpenJarvis",
-          "description": "Stanford Hazy Research's local-first personal AI **harness**: on-device model inference (Ollama built in), agent execution, memory, and learning as shared primitives, with on-demand, scheduled, and continuous agents and evaluations that count energy, latency, and dollars alongside accuracy; a cloud model can tune the local configuration once so run time stays on your own hardware.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "memory, local, python"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 70,
-        "item": {
-          "@type": "SoftwareApplication",
           "name": "Ouroboros (razzant)",
           "url": "https://github.com/razzant/ouroboros",
           "description": "Self-modifying personal agent that keeps its identity, durable memory, and history across tasks and restarts. The **harness** owns the agent loop, tool execution, and specialist-subagent coordination, and it changes its own code only through review gates, with restart checks and rollback kept in git history; the desktop app and headless CLI are interfaces to the same runtime.",
@@ -873,7 +861,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 71,
+        "position": 70,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AIlice",
@@ -885,7 +873,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 72,
+        "position": 71,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Talon",
@@ -897,7 +885,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 73,
+        "position": 72,
         "item": {
           "@type": "SoftwareApplication",
           "name": "n8n",
@@ -909,7 +897,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 74,
+        "position": 73,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AutoGPT",
@@ -921,7 +909,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 75,
+        "position": 74,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Dify",
@@ -933,7 +921,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 76,
+        "position": 75,
         "item": {
           "@type": "SoftwareApplication",
           "name": "langflow",
@@ -945,7 +933,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 77,
+        "position": 76,
         "item": {
           "@type": "SoftwareApplication",
           "name": "langchain",
@@ -957,7 +945,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 78,
+        "position": 77,
         "item": {
           "@type": "SoftwareApplication",
           "name": "browser-use",
@@ -969,7 +957,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 79,
+        "position": 78,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Flowise",
@@ -981,7 +969,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 80,
+        "position": 79,
         "item": {
           "@type": "SoftwareApplication",
           "name": "llama-index",
@@ -993,7 +981,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 81,
+        "position": 80,
         "item": {
           "@type": "SoftwareApplication",
           "name": "langgraph",
@@ -1005,7 +993,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 82,
+        "position": 81,
         "item": {
           "@type": "SoftwareApplication",
           "name": "agno",
@@ -1017,7 +1005,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 83,
+        "position": 82,
         "item": {
           "@type": "SoftwareApplication",
           "name": "mastra",
@@ -1029,7 +1017,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 84,
+        "position": 83,
         "item": {
           "@type": "SoftwareApplication",
           "name": "semantic-kernel",
@@ -1041,7 +1029,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 85,
+        "position": 84,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Haystack",
@@ -1053,7 +1041,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 86,
+        "position": 85,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Stagehand",
@@ -1065,7 +1053,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 87,
+        "position": 86,
         "item": {
           "@type": "SoftwareApplication",
           "name": "letta",
@@ -1077,7 +1065,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 88,
+        "position": 87,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Google ADK",
@@ -1089,7 +1077,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 89,
+        "position": 88,
         "item": {
           "@type": "SoftwareApplication",
           "name": "rasa",
@@ -1101,7 +1089,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 90,
+        "position": 89,
         "item": {
           "@type": "SoftwareApplication",
           "name": "botpress",
@@ -1113,7 +1101,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 91,
+        "position": 90,
         "item": {
           "@type": "SoftwareApplication",
           "name": "R2R",
@@ -1125,7 +1113,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 92,
+        "position": 91,
         "item": {
           "@type": "SoftwareApplication",
           "name": "agent-squad",
@@ -1137,7 +1125,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 93,
+        "position": 92,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AgentVerse",
@@ -1149,7 +1137,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 94,
+        "position": 93,
         "item": {
           "@type": "SoftwareApplication",
           "name": "youtu-agent",
@@ -1161,7 +1149,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 95,
+        "position": 94,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Bee Agent Framework",
@@ -1173,7 +1161,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 96,
+        "position": 95,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AgentStack",
@@ -1185,7 +1173,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 97,
+        "position": 96,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AgentSilex",
@@ -1197,7 +1185,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 98,
+        "position": 97,
         "item": {
           "@type": "SoftwareApplication",
           "name": "SuperAgentX",
@@ -1209,7 +1197,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 99,
+        "position": 98,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MetaGPT",
@@ -1221,19 +1209,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 100,
-        "item": {
-          "@type": "SoftwareApplication",
-          "name": "autogen",
-          "url": "https://github.com/microsoft/autogen",
-          "description": "Conversable agents and group chats; code execution and human-in-the-loop; Microsoft origin, AG2 ecosystem. ⚠️ In maintenance mode since late 2025: no new features, and Microsoft directs new users to Agent Framework.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "multi-agent, python"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 101,
+        "position": 99,
         "item": {
           "@type": "SoftwareApplication",
           "name": "crewAI",
@@ -1245,7 +1221,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 102,
+        "position": 100,
         "item": {
           "@type": "SoftwareApplication",
           "name": "OpenManus",
@@ -1257,7 +1233,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 103,
+        "position": 101,
         "item": {
           "@type": "SoftwareApplication",
           "name": "ChatDev",
@@ -1269,7 +1245,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 104,
+        "position": 102,
         "item": {
           "@type": "SoftwareApplication",
           "name": "openai-agents-python",
@@ -1281,7 +1257,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 105,
+        "position": 103,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Microsoft Agent Framework",
@@ -1293,19 +1269,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 106,
-        "item": {
-          "@type": "SoftwareApplication",
-          "name": "hive",
-          "url": "https://github.com/aden-hive/hive",
-          "description": "Self-hosted multi-agent **harness** aimed at production workloads: human-in-the-loop checkpoints and a self-improving agent loop, distinct from single-session coding-agent shells.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "multi-agent, python"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 107,
+        "position": 104,
         "item": {
           "@type": "SoftwareApplication",
           "name": "omnigent",
@@ -1317,7 +1281,19 @@
       },
       {
         "@type": "ListItem",
-        "position": 108,
+        "position": 105,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "hive",
+          "url": "https://github.com/aden-hive/hive",
+          "description": "Self-hosted multi-agent **harness** aimed at production workloads: human-in-the-loop checkpoints and a self-improving agent loop, distinct from single-session coding-agent shells.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 106,
         "item": {
           "@type": "SoftwareApplication",
           "name": "PraisonAI",
@@ -1329,67 +1305,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 109,
-        "item": {
-          "@type": "SoftwareApplication",
-          "name": "Open Multi-Agent",
-          "url": "https://github.com/open-multi-agent/open-multi-agent",
-          "description": "Self-hosted TypeScript multi-agent runtime. The **harness** is a coordinator that plans a task DAG from one goal at runtime and a deterministic scheduler that runs specialized agents, with durable approvals that pause before a plan, task, or tool call, PostgreSQL-backed checkpoints for restart recovery, and a verifiable run journal for replay; `runTasks()` keeps the graph fixed when the topology must not change.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "multi-agent, low-code, workflow, typescript"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 110,
-        "item": {
-          "@type": "SoftwareApplication",
-          "name": "Raven",
-          "url": "https://github.com/EverMind-AI/Raven",
-          "description": "EverMind's host agent, with its loop split into memory, planning, capability, and action modules. The **harness** plans complex tasks as DAGs and orchestrates built-in research, coding, design, and on-call agents plus third-party agents (Claude Code, Codex, OpenClaw, Hermes Agent) over ACP, CLI, or OpenAI-compatible APIs, with long-term memory; labeled pre-alpha, with tagged releases since v0.1.0.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "mcp, memory, multi-agent, cli, python"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 111,
-        "item": {
-          "@type": "SoftwareApplication",
-          "name": "AG2",
-          "url": "https://github.com/ag2ai/ag2",
-          "description": "AG2 (formerly AutoGen): the community-governed continuation of the original AutoGen project after Microsoft's fork diverged—conversable multi-agent groups, code execution, and human-in-the-loop under an open-source AgentOS banner. Graduated off the radar this cycle.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "multi-agent, python"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 112,
-        "item": {
-          "@type": "SoftwareApplication",
-          "name": "HarnessRouter",
-          "url": "https://github.com/HarnessRouter/harnessrouter",
-          "description": "Self-hostable Community Edition of a unified interface for complete agent harnesses. The **harness** contribution is the layer around them: each task runs a full harness (Codex, Claude Code, Hermes, Pi, DeepSeek Harness, and others) in its own on-demand sandbox, the harness is a request parameter behind an OpenAI Responses-compatible API (the open Unified Harness Protocol), and the layer handles sessions, streaming, files, and traces.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "memory, sandbox, python"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 113,
-        "item": {
-          "@type": "SoftwareApplication",
-          "name": "Agent Teams AI",
-          "url": "https://github.com/777genius/agent-teams-ai",
-          "description": "Desktop app that runs a team of coding agents (Claude Code, Codex, OpenCode, Cursor, Copilot, and others) on a kanban board: agents take tasks, message each other, and review each other's work before it is accepted. The **harness** contribution is the team-coordination layer over existing agent CLIs, with per-action approval or full autonomy; the kanban board is the shell.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "multi-agent, ide, typescript"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 114,
+        "position": 107,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Orkas",
@@ -1401,7 +1317,79 @@
       },
       {
         "@type": "ListItem",
-        "position": 115,
+        "position": 108,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Open Multi-Agent",
+          "url": "https://github.com/open-multi-agent/open-multi-agent",
+          "description": "Self-hosted TypeScript multi-agent runtime. The **harness** is a coordinator that plans a task DAG from one goal at runtime and a deterministic scheduler that runs specialized agents, with durable approvals that pause before a plan, task, or tool call, PostgreSQL-backed checkpoints for restart recovery, and a verifiable run journal for replay; `runTasks()` keeps the graph fixed when the topology must not change.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, low-code, workflow, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 109,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Raven",
+          "url": "https://github.com/EverMind-AI/Raven",
+          "description": "EverMind's host agent, with its loop split into memory, planning, capability, and action modules. The **harness** plans complex tasks as DAGs and orchestrates built-in research, coding, design, and on-call agents plus third-party agents (Claude Code, Codex, OpenClaw, Hermes Agent) over ACP, CLI, or OpenAI-compatible APIs, with long-term memory; labeled pre-alpha, with tagged releases since v0.1.0.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, memory, multi-agent, cli, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 110,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AG2",
+          "url": "https://github.com/ag2ai/ag2",
+          "description": "AG2 (formerly AutoGen): the community-governed continuation of the original AutoGen project after Microsoft's fork diverged—conversable multi-agent groups, code execution, and human-in-the-loop under an open-source AgentOS banner. Graduated off the radar this cycle.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 111,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "HarnessRouter",
+          "url": "https://github.com/HarnessRouter/harnessrouter",
+          "description": "Self-hostable Community Edition of a unified interface for complete agent harnesses. The **harness** contribution is the layer around them: each task runs a full harness (Codex, Claude Code, Hermes, Pi, DeepSeek Harness, and others) in its own on-demand sandbox, the harness is a request parameter behind an OpenAI Responses-compatible API (the open Unified Harness Protocol), and the layer handles sessions, streaming, files, and traces.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 112,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Agent Teams AI",
+          "url": "https://github.com/777genius/agent-teams-ai",
+          "description": "Desktop app that runs a team of coding agents (Claude Code, Codex, OpenCode, Cursor, Copilot, and others) on a kanban board: agents take tasks, message each other, and review each other's work before it is accepted. The **harness** contribution is the team-coordination layer over existing agent CLIs, with per-action approval or full autonomy; the kanban board is the shell.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, ide, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 113,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "CUGA",
+          "url": "https://github.com/cuga-project/cuga-agent",
+          "description": "Open-source enterprise agent **harness**: a code-act loop in which the model writes Python that calls MCP, OpenAPI, and LangChain tools as functions inside a restricted sandbox, with results kept as variables, pre-execution verification, reflection, and tool shortlisting; CugaSupervisor coordinates multi-agent teams locally or over A2A, and runtime-enforced policies (intent guards, tool approvals, ToolGuard checks) gate what agents may do. Previously ranked #1 on the AppWorld and WebArena leaderboards; runs on open-weight or hosted models, including air-gapped deployments. Maintained by IBM and open to community contributions.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, multi-agent, sandbox, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 114,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Desplega Agent Swarm",
@@ -1413,7 +1401,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 116,
+        "position": 115,
         "item": {
           "@type": "SoftwareApplication",
           "name": "fractal",
@@ -1425,7 +1413,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 117,
+        "position": 116,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Claudexor",
@@ -1437,7 +1425,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 118,
+        "position": 117,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AgentRL",
@@ -1449,7 +1437,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 119,
+        "position": 118,
         "item": {
           "@type": "SoftwareApplication",
           "name": "GraphCode",
@@ -1461,7 +1449,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 120,
+        "position": 119,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Agent Barn",
@@ -1473,7 +1461,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 121,
+        "position": 120,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MCP Servers",
@@ -1485,7 +1473,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 122,
+        "position": 121,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Context7",
@@ -1497,7 +1485,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 123,
+        "position": 122,
         "item": {
           "@type": "SoftwareApplication",
           "name": "chrome-devtools-mcp",
@@ -1509,7 +1497,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 124,
+        "position": 123,
         "item": {
           "@type": "SoftwareApplication",
           "name": "aider",
@@ -1521,7 +1509,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 125,
+        "position": 124,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Playwright MCP",
@@ -1533,7 +1521,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 126,
+        "position": 125,
         "item": {
           "@type": "SoftwareApplication",
           "name": "continue",
@@ -1545,7 +1533,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 127,
+        "position": 126,
         "item": {
           "@type": "SoftwareApplication",
           "name": "github-mcp-server",
@@ -1557,7 +1545,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 128,
+        "position": 127,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MCP Python SDK",
@@ -1569,7 +1557,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 129,
+        "position": 128,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MCP TypeScript SDK",
@@ -1581,7 +1569,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 130,
+        "position": 129,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MCP Inspector",
@@ -1593,7 +1581,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 131,
+        "position": 130,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MCP Registry",
@@ -1605,7 +1593,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 132,
+        "position": 131,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Agent Governance Toolkit",
@@ -1617,7 +1605,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 133,
+        "position": 132,
         "item": {
           "@type": "SoftwareApplication",
           "name": "mcp-context-forge",
@@ -1629,7 +1617,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 134,
+        "position": 133,
         "item": {
           "@type": "SoftwareApplication",
           "name": "cocoindex-code",
@@ -1641,7 +1629,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 135,
+        "position": 134,
         "item": {
           "@type": "SoftwareApplication",
           "name": "agent-vault",
@@ -1653,7 +1641,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 136,
+        "position": 135,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Docker MCP Gateway",
@@ -1665,7 +1653,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 137,
+        "position": 136,
         "item": {
           "@type": "SoftwareApplication",
           "name": "puppeteer-real-browser-mcp",
@@ -1677,7 +1665,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 138,
+        "position": 137,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Better-OpenCodeMCP",
@@ -1689,7 +1677,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 139,
+        "position": 138,
         "item": {
           "@type": "SoftwareApplication",
           "name": "agentlog",
@@ -1701,7 +1689,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 140,
+        "position": 139,
         "item": {
           "@type": "SoftwareApplication",
           "name": "claude-mem",
@@ -1713,7 +1701,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 141,
+        "position": 140,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Mem0",
@@ -1725,7 +1713,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 142,
+        "position": 141,
         "item": {
           "@type": "SoftwareApplication",
           "name": "cognee",
@@ -1737,7 +1725,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 143,
+        "position": 142,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Graphiti (Zep)",
@@ -1749,7 +1737,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 144,
+        "position": 143,
         "item": {
           "@type": "SoftwareApplication",
           "name": "beads",
@@ -1761,7 +1749,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 145,
+        "position": 144,
         "item": {
           "@type": "SoftwareApplication",
           "name": "deja",
@@ -1773,7 +1761,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 146,
+        "position": 145,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Agent Lightning",
@@ -1785,7 +1773,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 147,
+        "position": 146,
         "item": {
           "@type": "SoftwareApplication",
           "name": "SWE-bench",
@@ -1797,7 +1785,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 148,
+        "position": 147,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AgentBench",
@@ -1809,7 +1797,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 149,
+        "position": 148,
         "item": {
           "@type": "SoftwareApplication",
           "name": "inspect_ai",
@@ -1821,7 +1809,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 150,
+        "position": 149,
         "item": {
           "@type": "SoftwareApplication",
           "name": "WebArena",
@@ -1833,19 +1821,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 151,
-        "item": {
-          "@type": "SoftwareApplication",
-          "name": "WebVoyager",
-          "url": "https://github.com/MinorJerry/WebVoyager",
-          "description": "End-to-end web agent with LMMs: screenshots + actions on real sites; benchmark on 15 sites, GPT-4V for automatic eval.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "evals, vision"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 152,
+        "position": 150,
         "item": {
           "@type": "SoftwareApplication",
           "name": "ClawBench",
@@ -1857,7 +1833,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 153,
+        "position": 151,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Terminal-Bench",
@@ -1865,6 +1841,30 @@
           "description": "The terminal-task benchmark coding agents now cite next to SWE-bench: hard, containerized terminal tasks scored end to end. Terminal-Bench 2.0 runs on the harbor evaluation framework; the 1.0 tasks live on in the org's terminal-bench-1 repo.",
           "applicationCategory": "DeveloperApplication",
           "keywords": "evals, cli, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 152,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "WebVoyager",
+          "url": "https://github.com/MinorJerry/WebVoyager",
+          "description": "End-to-end web agent with LMMs: screenshots + actions on real sites; benchmark on 15 sites, GPT-4V for automatic eval.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "evals, vision"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 153,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "swe-smith",
+          "url": "https://github.com/SWE-bench/SWE-smith",
+          "description": "Data generation for SWE agents; 50k+ instances across 128 repos; used for SWE-agent-LM training.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "training, python"
         }
       },
       {
@@ -1884,11 +1884,11 @@
         "position": 155,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "swe-smith",
-          "url": "https://github.com/SWE-bench/SWE-smith",
-          "description": "Data generation for SWE agents; 50k+ instances across 128 repos; used for SWE-agent-LM training.",
+          "name": "SWE-Gym",
+          "url": "https://github.com/SWE-Gym/SWE-Gym",
+          "description": "Training and evaluation for SWE agents and verifiers (ICML 2025).",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "training, python"
+          "keywords": "evals, training, python"
         }
       },
       {
@@ -1896,11 +1896,11 @@
         "position": 156,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "SWE-Gym",
-          "url": "https://github.com/SWE-Gym/SWE-Gym",
-          "description": "Training and evaluation for SWE agents and verifiers (ICML 2025).",
+          "name": "inspect_evals",
+          "url": "https://github.com/UKGovernmentBEIS/inspect_evals",
+          "description": "UK AISI/Arcadia/Vector: GAIA and other evals in Inspect AI; level 1–3, sandboxed, tool-calling solvers.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "evals, training, python"
+          "keywords": "evals, sandbox"
         }
       },
       {
@@ -1920,18 +1920,6 @@
         "position": 158,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "inspect_evals",
-          "url": "https://github.com/UKGovernmentBEIS/inspect_evals",
-          "description": "UK AISI/Arcadia/Vector: GAIA and other evals in Inspect AI; level 1–3, sandboxed, tool-calling solvers.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "evals, sandbox"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 159,
-        "item": {
-          "@type": "SoftwareApplication",
           "name": "arc-agi-benchmarking",
           "url": "https://github.com/arcprize/arc-agi-benchmarking",
           "description": "Runner for ARC-AGI: multi-provider (OpenAI, Anthropic, Gemini, etc.), rate limits, retries, and scoring.",
@@ -1941,7 +1929,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 160,
+        "position": 159,
         "item": {
           "@type": "SoftwareApplication",
           "name": "VitaBench",
@@ -1953,7 +1941,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 161,
+        "position": 160,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AgencyBench",
@@ -1965,7 +1953,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 162,
+        "position": 161,
         "item": {
           "@type": "SoftwareApplication",
           "name": "letta-evals",
@@ -1977,7 +1965,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 163,
+        "position": 162,
         "item": {
           "@type": "SoftwareApplication",
           "name": "SUPER",
@@ -1989,7 +1977,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 164,
+        "position": 163,
         "item": {
           "@type": "SoftwareApplication",
           "name": "TRAIL",
@@ -2001,7 +1989,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 165,
+        "position": 164,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Langfuse",
@@ -2013,7 +2001,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 166,
+        "position": 165,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MLflow",
@@ -2025,7 +2013,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 167,
+        "position": 166,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Opik",
@@ -2037,7 +2025,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 168,
+        "position": 167,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Arize Phoenix",
@@ -2049,7 +2037,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 169,
+        "position": 168,
         "item": {
           "@type": "SoftwareApplication",
           "name": "DeerFlow",
@@ -2061,7 +2049,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 170,
+        "position": 169,
         "item": {
           "@type": "SoftwareApplication",
           "name": "gpt-researcher",
@@ -2073,7 +2061,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 171,
+        "position": 170,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AutoResearchClaw",
@@ -2085,7 +2073,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 172,
+        "position": 171,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MiroThinker",
@@ -2097,7 +2085,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 173,
+        "position": 172,
         "item": {
           "@type": "SoftwareApplication",
           "name": "openagents",
@@ -2109,7 +2097,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 174,
+        "position": 173,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Jev Social",
@@ -2121,7 +2109,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 175,
+        "position": 174,
         "item": {
           "@type": "SoftwareApplication",
           "name": "LiteLLM",
@@ -2129,6 +2117,18 @@
           "description": "One interface to 100+ LLMs; routing, caching, budgets. Not an agent framework—the pipe every agent framework uses.",
           "applicationCategory": "DeveloperApplication",
           "keywords": "provider-agnostic, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 175,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "deepagents",
+          "url": "https://github.com/langchain-ai/deepagents",
+          "description": "LangChain's Python+TypeScript agent harness on top of LangGraph: planning tool, virtual filesystem, shell sandbox, sub-agent spawning—the \"Claude Code-style\" harness as a reusable library.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, sandbox, python, typescript"
         }
       },
       {
@@ -2148,18 +2148,6 @@
         "position": 177,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "deepagents",
-          "url": "https://github.com/langchain-ai/deepagents",
-          "description": "LangChain's Python+TypeScript agent harness on top of LangGraph: planning tool, virtual filesystem, shell sandbox, sub-agent spawning—the \"Claude Code-style\" harness as a reusable library.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "multi-agent, sandbox, python, typescript"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 178,
-        "item": {
-          "@type": "SoftwareApplication",
           "name": "smolagents",
           "url": "https://github.com/huggingface/smolagents",
           "description": "Code-as-action agents: model outputs Python executed in sandbox (E2B, Modal, etc.); ~1k LOC core.",
@@ -2169,7 +2157,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 179,
+        "position": 178,
         "item": {
           "@type": "SoftwareApplication",
           "name": "vercel/ai",
@@ -2181,7 +2169,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 180,
+        "position": 179,
         "item": {
           "@type": "SoftwareApplication",
           "name": "pydantic-ai",
@@ -2193,7 +2181,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 181,
+        "position": 180,
         "item": {
           "@type": "SoftwareApplication",
           "name": "E2B",
@@ -2205,7 +2193,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 182,
+        "position": 181,
         "item": {
           "@type": "SoftwareApplication",
           "name": "strands-agents",
@@ -2217,7 +2205,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 183,
+        "position": 182,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Steel",
@@ -2229,7 +2217,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 184,
+        "position": 183,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Cloudflare Agents",
@@ -2241,7 +2229,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 185,
+        "position": 184,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Agent Sandbox",
@@ -2253,7 +2241,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 186,
+        "position": 185,
         "item": {
           "@type": "SoftwareApplication",
           "name": "openai-agents-js",
@@ -2265,7 +2253,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 187,
+        "position": 186,
         "item": {
           "@type": "SoftwareApplication",
           "name": "open-harness",
@@ -2277,7 +2265,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 188,
+        "position": 187,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Community-curated agent lists",
