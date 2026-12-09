@@ -9,7 +9,7 @@
     "feed_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/feed.json",
     "license": "CC-BY-SA-4.0",
     "stars_captured": "2026-12-06",
-    "project_count": 186,
+    "project_count": 187,
     "graveyard_count": 6,
     "tiers": [
       "super simple",
@@ -375,7 +375,7 @@
     {
       "kind": "derived",
       "q": "How many of these agent harnesses are open source?",
-      "a": "142 of 186 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.",
+      "a": "143 of 187 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.",
       "slug": "how-many-of-these-agent-harnesses-are-open-source"
     },
     {
@@ -422,7 +422,7 @@
     {
       "slug": "best-ai-agent-harnesses-2026",
       "title": "The best AI agent harnesses in 2026, ranked by category",
-      "summary": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 186 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-06, and the page regenerates with every refresh.",
+      "summary": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 187 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-06, and the page regenerates with every refresh.",
       "url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses/blob/main/comparisons/best-ai-agent-harnesses-2026.md",
       "raw_url": "https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses/main/comparisons/best-ai-agent-harnesses-2026.md"
     },
@@ -4825,6 +4825,40 @@
           "evidence": "https://raw.githubusercontent.com/thefalconry/talon/HEAD/README.md"
         }
       },
+      "archived": null
+    },
+    {
+      "name": "Hydor",
+      "github_id": "algoprog/hydor",
+      "url": "https://github.com/algoprog/hydor",
+      "slug": "hydor",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#hydor",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hydor/",
+      "description": "Self-hosted workspace that runs Claude Code, Codex, Gemini CLI and other agent CLIs through their official programs, or its own agent on any cloud or local model. The **harness** contribution is the layer around them: one memory (notes and a Markdown wiki) shared by every agent, subagents on cheaper models, a built-in browser, scheduled agents, goals the app re-checks with their own commands until they pass, and a detached runner per session so agents keep going through a server restart; a session that hits an account's usage limit moves to another account with its history. The web, desktop and phone apps are the shells.",
+      "category": "personal-agent-runtimes",
+      "category_title": "Personal agent runtimes",
+      "stars": 3,
+      "tier": "complex",
+      "tier_rank": 4,
+      "axis": "complex (self-hosted server, any agent CLI, shared memory — product suite)",
+      "autonomy": "headless",
+      "autonomy_rank": 4,
+      "recovery": "resumable",
+      "recovery_rank": 3,
+      "license_signal": "open-source",
+      "tags": [
+        "memory",
+        "multi-agent",
+        "browser",
+        "local",
+        "cli",
+        "typescript"
+      ],
+      "example": {
+        "label": "How a session runs",
+        "url": "https://github.com/algoprog/hydor/blob/main/docs/how-it-works.md#the-core"
+      },
+      "deep_dive": null,
       "archived": null
     },
     {

@@ -383,6 +383,9 @@ PROJECTS: dict[str, list[Project]] = {
         Project("Ouroboros (razzant)", "razzant/ouroboros",
                 "Self-modifying personal agent that keeps its identity, durable memory, and history across tasks and restarts. The **harness** owns the agent loop, tool execution, and specialist-subagent coordination, and it changes its own code only through review gates, with restart checks and rollback kept in git history; the desktop app and headless CLI are interfaces to the same runtime.",
                 "slightly complex (self-modifying runtime, desktop + headless)", labels=["python"]),
+        Project("Hydor", "algoprog/hydor",
+                "Self-hosted workspace that runs Claude Code, Codex, Gemini CLI and other agent CLIs through their official programs, or its own agent on any cloud or local model. The **harness** contribution is the layer around them: one memory (notes and a Markdown wiki) shared by every agent, subagents on cheaper models, a built-in browser, scheduled agents, goals the app re-checks with their own commands until they pass, and a detached runner per session so agents keep going through a server restart; a session that hits an account's usage limit moves to another account with its history. The web, desktop and phone apps are the shells.",
+                "complex (self-hosted server, any agent CLI, shared memory — product suite)", labels=["javascript"]),
     ],
     "frameworks": [
         Project("langgraph", "langchain-ai/langgraph",
@@ -851,6 +854,7 @@ META: dict[str, tuple[int, str, str]] = {
     "yc-software/qm": (16415, "https://www.youtube.com/watch?v=n9xKblqyQ28&t=2730s", "YC Paper Club talk (45:30)"),
     "open-jarvis/OpenJarvis": (20555, "https://www.youtube.com/watch?v=n9xKblqyQ28&t=2240s", "YC Paper Club talk (37:20)"),
     "NousResearch/hermes-agent": (268764, "https://github.com/NousResearch/hermes-agent/tree/main/skills", "Built-in skills"),
+    "algoprog/hydor": (3, "https://github.com/algoprog/hydor/blob/main/docs/how-it-works.md#the-core", "How a session runs"),
     "thefalconry/talon": (75, "https://github.com/thefalconry/talon#readme", "Multi-platform setup"),
     "razzant/ouroboros": (1765, "https://ouroboros-agent.ai/benchmarks/", "Benchmarks"),
     "openinterpreter/openinterpreter": (69035, "https://github.com/openinterpreter/openinterpreter#readme", "Quick start"),
@@ -1325,6 +1329,7 @@ AXES: "dict[str, tuple[str, str]]" = {
     "yc-software/qm": ("headless", "durable"),
     "open-jarvis/OpenJarvis": ("headless", "none"),
     "NousResearch/hermes-agent": ("headless", "resumable"),
+    "algoprog/hydor": ("headless", "resumable"),   # scheduled agents and goals run unattended; sessions resume from their transcripts
     "thefalconry/talon": ("headless", "resumable"),
     "razzant/ouroboros": ("headless", "resumable"),
     "openinterpreter/openinterpreter": ("bounded", "resumable"),
