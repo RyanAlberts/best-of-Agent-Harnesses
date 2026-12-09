@@ -11,7 +11,7 @@
     "name": "Ryan Alberts",
     "url": "https://github.com/RyanAlberts"
   },
-  "dateModified": "2026-11-29",
+  "dateModified": "2026-12-06",
   "keywords": [
     "agent harness",
     "AI agents",
@@ -421,7 +421,7 @@
         "item": {
           "@type": "SoftwareApplication",
           "name": "Tianshu Harness",
-          "url": "https://github.com/huiliyi37/Tianshu-harness",
+          "url": "https://github.com/Primordial-Order/Tianshu-harness",
           "description": "TypeScript coding-agent runtime shared by a terminal TUI, a desktop app, and a VS Code extension. The **harness** keeps each task's goal, scope, and success criteria in a task contract outside the chat history, blocks a claim of done until tests, a diff, or a verification command back it, and takes a git checkpoint before each turn's first edit. The main README is Chinese; an English README is linked.",
           "applicationCategory": "DeveloperApplication",
           "keywords": "cli, ide, tui, typescript"
@@ -804,6 +804,18 @@
         "position": 65,
         "item": {
           "@type": "SoftwareApplication",
+          "name": "OpenJarvis",
+          "url": "https://github.com/open-jarvis/OpenJarvis",
+          "description": "Stanford Hazy Research's local-first personal AI **harness**: on-device model inference (Ollama built in), agent execution, memory, and learning as shared primitives, with on-demand, scheduled, and continuous agents and evaluations that count energy, latency, and dollars alongside accuracy; a cloud model can tune the local configuration once so run time stays on your own hardware.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, local, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 66,
+        "item": {
+          "@type": "SoftwareApplication",
           "name": "Agent Zero",
           "url": "https://github.com/agent0ai/agent-zero",
           "description": "Organic, prompt-defined personal agent framework: hierarchical sub-agents, persistent memory, browser and code tools, and self-modifying behavior; runs in Docker with a web UI.",
@@ -813,7 +825,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 66,
+        "position": 67,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Eliza",
@@ -825,31 +837,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 67,
-        "item": {
-          "@type": "SoftwareApplication",
-          "name": "OpenJarvis",
-          "url": "https://github.com/open-jarvis/OpenJarvis",
-          "description": "Stanford Hazy Research's local-first personal AI **harness**: on-device model inference (Ollama built in), agent execution, memory, and learning as shared primitives, with on-demand, scheduled, and continuous agents and evaluations that count energy, latency, and dollars alongside accuracy; a cloud model can tune the local configuration once so run time stays on your own hardware.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "memory, local, python"
-        }
-      },
-      {
-        "@type": "ListItem",
         "position": 68,
-        "item": {
-          "@type": "SoftwareApplication",
-          "name": "OpenHarness (HKUDS)",
-          "url": "https://github.com/HKUDS/OpenHarness",
-          "description": "Open agent harness with a built-in personal agent (\"Ohmo\") that runs across Feishu, Slack, Telegram, and Discord; core tool-use, skills, memory, multi-agent coordination with auto-compaction for multi-day sessions.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "memory, multi-agent"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 69,
         "item": {
           "@type": "SoftwareApplication",
           "name": "QM",
@@ -857,6 +845,18 @@
           "description": "Y Combinator's multiplayer agent **harness** for work, open-sourced from months of internal use: every person and room gets scoped memory, files, credentials, permissions, crons, web apps, and a durable sandbox; sessions, memory, and the work queue live in Postgres, sandboxes are a resource the agent reaches for rather than the place it lives, and Pi, OpenCode, Codex, or Claude Code can drive the same core. Slack and the web app are the shells.",
           "applicationCategory": "DeveloperApplication",
           "keywords": "memory, sandbox, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 69,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "OpenHarness (HKUDS)",
+          "url": "https://github.com/HKUDS/OpenHarness",
+          "description": "Open agent harness with a built-in personal agent (\"Ohmo\") that runs across Feishu, Slack, Telegram, and Discord; core tool-use, skills, memory, multi-agent coordination with auto-compaction for multi-day sessions.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "memory, multi-agent"
         }
       },
       {
@@ -1320,18 +1320,6 @@
         "position": 108,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Microsoft Agent Framework",
-          "url": "https://github.com/microsoft/agent-framework",
-          "description": "Microsoft's convergence of AutoGen and Semantic Kernel: build, orchestrate, and deploy agents and multi-agent workflows in Python and .NET, with graph-based workflows and checkpointing — the designated successor harness for both lines.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "multi-agent, workflow, python"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 109,
-        "item": {
-          "@type": "SoftwareApplication",
           "name": "omnigent",
           "url": "https://github.com/omnigent-ai/omnigent",
           "description": "Open-source meta-**harness**: orchestrates Claude Code, Codex, Cursor, Pi, and custom agents behind one policy/sandboxing layer so teams swap harnesses without rewriting workflows.",
@@ -1341,7 +1329,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 110,
+        "position": 109,
         "item": {
           "@type": "SoftwareApplication",
           "name": "hive",
@@ -1353,7 +1341,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 111,
+        "position": 110,
         "item": {
           "@type": "SoftwareApplication",
           "name": "PraisonAI",
@@ -1365,7 +1353,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 112,
+        "position": 111,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Orkas",
@@ -1377,7 +1365,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 113,
+        "position": 112,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Open Multi-Agent",
@@ -1389,7 +1377,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 114,
+        "position": 113,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Raven",
@@ -1397,6 +1385,18 @@
           "description": "EverMind's host agent, with its loop split into memory, planning, capability, and action modules. The **harness** plans complex tasks as DAGs and orchestrates built-in research, coding, design, and on-call agents plus third-party agents (Claude Code, Codex, OpenClaw, Hermes Agent) over ACP, CLI, or OpenAI-compatible APIs, with long-term memory; labeled pre-alpha, with tagged releases since v0.1.0.",
           "applicationCategory": "DeveloperApplication",
           "keywords": "mcp, memory, multi-agent, cli, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 114,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Switch",
+          "url": "https://github.com/sandbox-quantum/switch",
+          "description": "Self-hosted AI teammates that join Slack, Teams, Discord, Telegram, or Mattermost channels over a WebSocket bridge, so people and several agents share one channel and its history. The **harness** contribution is the room layer (room tools over MCP, an ACP adapter for Cursor and Antigravity); each agent CLI still owns its loop.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, cli, ide"
         }
       },
       {
@@ -1416,18 +1416,6 @@
         "position": 116,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Switch",
-          "url": "https://github.com/sandbox-quantum/switch",
-          "description": "Self-hosted AI teammates that join Slack, Teams, Discord, Telegram, or Mattermost channels over a WebSocket bridge, so people and several agents share one channel and its history. The **harness** contribution is the room layer (room tools over MCP, an ACP adapter for Cursor and Antigravity); each agent CLI still owns its loop.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "mcp, cli, ide"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 117,
-        "item": {
-          "@type": "SoftwareApplication",
           "name": "HarnessRouter",
           "url": "https://github.com/HarnessRouter/harnessrouter",
           "description": "Self-hostable Community Edition of a unified interface for complete agent harnesses. The **harness** contribution is the layer around them: each task runs a full harness (Codex, Claude Code, Hermes, Pi, DeepSeek Harness, and others) in its own on-demand sandbox, the harness is a request parameter behind an OpenAI Responses-compatible API (the open Unified Harness Protocol), and the layer handles sessions, streaming, files, and traces.",
@@ -1437,7 +1425,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 118,
+        "position": 117,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Agent Teams AI",
@@ -1449,7 +1437,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 119,
+        "position": 118,
         "item": {
           "@type": "SoftwareApplication",
           "name": "zeroshot",
@@ -1461,7 +1449,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 120,
+        "position": 119,
         "item": {
           "@type": "SoftwareApplication",
           "name": "CUGA",
@@ -1473,7 +1461,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 121,
+        "position": 120,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Desplega Agent Swarm",
@@ -1485,7 +1473,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 122,
+        "position": 121,
         "item": {
           "@type": "SoftwareApplication",
           "name": "fractal",
@@ -1497,7 +1485,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 123,
+        "position": 122,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Claudexor",
@@ -1509,7 +1497,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 124,
+        "position": 123,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AgentRL",
@@ -1517,6 +1505,18 @@
           "description": "Multitask, multiturn RL for LLM agents; Ray-based scaling, rollout/actor workers—for teams that want to train agents, not just run them.",
           "applicationCategory": "DeveloperApplication",
           "keywords": "training, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 124,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Microsoft Agent Framework",
+          "url": "https://github.com/microsoft/agent-framework",
+          "description": "Microsoft's convergence of AutoGen and Semantic Kernel: build, orchestrate, and deploy agents and multi-agent workflows in Python and .NET, with graph-based workflows and checkpointing — the designated successor harness for both lines.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, workflow, python"
         }
       },
       {

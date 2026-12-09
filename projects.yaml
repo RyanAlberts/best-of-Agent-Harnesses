@@ -189,7 +189,7 @@ projects:
     labels: ["javascript"]
     category: "coding-agent-products"
   - name: Tianshu Harness
-    github_id: huiliyi37/Tianshu-harness
+    github_id: Primordial-Order/Tianshu-harness
     labels: ["javascript"]
     category: "coding-agent-products"
   - name: Orbi
