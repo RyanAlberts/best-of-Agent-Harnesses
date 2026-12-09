@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-    <a href="#contents" title="Project Count"><img src="https://img.shields.io/badge/projects-186-blue.svg?color=5ac4bf"></a>
+    <a href="#contents" title="Project Count"><img src="https://img.shields.io/badge/projects-187-blue.svg?color=5ac4bf"></a>
     <a href="#skills" title="Installable agent skills"><img src="https://img.shields.io/badge/skills-10-5ac4bf.svg"></a>
     <a href="#for-agents" title="Agents can query this list — MCP server, llms.txt & JSON"><img src="https://img.shields.io/badge/agents-query%20this%20list-5ac4bf.svg"></a>
     <a href="#contribution" title="Contributions welcome"><img src="https://img.shields.io/badge/contributions-welcome-green.svg"></a>
@@ -197,7 +197,7 @@ curl -fsSL https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses
 - [Progressive disclosure harnesses](#progressive-disclosure-harnesses) _8 projects_
 - [Coding agent products (IDEs, CLIs, full suites)](#coding-agent-products-ides-clis-full-suites) _30 projects_
 - [Coding harness configs and SDKs](#coding-harness-configs-and-sdks) _18 projects_
-- [Personal agent runtimes](#personal-agent-runtimes) _14 projects_
+- [Personal agent runtimes](#personal-agent-runtimes) _15 projects_
 - [Frameworks](#frameworks) _26 projects_
 - [Multi-agent and orchestration](#multi-agent-and-orchestration) _22 projects_
 - [Plugins, MCPs, CLI tools](#plugins-mcps-cli-tools) _19 projects_
@@ -327,6 +327,7 @@ _Always-on, self-hosted agents you run as a daemon and talk to from chat apps: g
 | 12 | <a name="ouroboros-2"></a>[**Ouroboros (razzant)**](https://github.com/razzant/ouroboros)&#8202;★ | [1.8k](https://github.com/razzant/ouroboros/stargazers) | Self-modifying personal agent that keeps its identity, durable memory, and history across tasks and restarts. The **harness** owns the agent loop, tool execution, and specialist-subagent coordination, and it changes its own code only through review gates, with restart checks and rollback kept in git history; the desktop app and headless CLI are interfaces to the same runtime. <sup>`memory` · `multi-agent` · `browser` · `cli` · `python`</sup> | ✅ | slightly complex (self-modifying runtime, desktop + headless) | [Benchmarks](https://ouroboros-agent.ai/benchmarks/) |
 | 13 | <a name="ailice"></a>[**AIlice**](https://github.com/myshell-ai/AIlice) | [1.4k](https://github.com/myshell-ai/AIlice/stargazers) | Fully autonomous general-purpose agent; one binary, Docker-ready, for when you want "set goal and walk away" without a framework. <sup>`sandbox` · `python`</sup> | ✅ | slightly complex (autonomous, one binary) | [Task showcase](https://github.com/myshell-ai/AIlice#cool-things-we-can-do) |
 | 14 | <a name="talon"></a>[**Talon**](https://github.com/thefalconry/talon)&#8202;★ | [75](https://github.com/thefalconry/talon/stargazers) | Multi-platform personal agent living in Telegram, Discord, Teams, and the terminal. The **harness** is a pluggable-backend loop (Claude, Kilo, OpenCode, Codex, OpenAI Agents) with full MCP tool access and persistent background agents (Goals, Heartbeat, Dream); the chat apps are shells. <sup>`mcp` · `memory` · `cli` · `typescript`</sup> | ✅ | slightly complex (multi-platform, pluggable backends, MCP) | [Multi-platform setup](https://github.com/thefalconry/talon#readme) |
+| 15 | <a name="hydor"></a>[**Hydor**](https://github.com/algoprog/hydor)&#8202;★ | [3](https://github.com/algoprog/hydor/stargazers) | Self-hosted workspace that runs Claude Code, Codex, Gemini CLI and other agent CLIs through their official programs, or its own agent on any cloud or local model. The **harness** contribution is the layer around them: one memory (notes and a Markdown wiki) shared by every agent, subagents on cheaper models, a built-in browser, scheduled agents, goals the app re-checks with their own commands until they pass, and a detached runner per session so agents keep going through a server restart; a session that hits an account's usage limit moves to another account with its history. The web, desktop and phone apps are the shells. <sup>`memory` · `multi-agent` · `browser` · `local` · `cli`</sup> | ✅ | complex (self-hosted server, any agent CLI, shared memory — product suite) | [How a session runs](https://github.com/algoprog/hydor/blob/main/docs/how-it-works.md#the-core) |
 
 ## Frameworks
 
@@ -585,7 +586,7 @@ Harnesses whose execution state persists across restarts: langgraph-bigtool, rpi
 
 ### How many of these agent harnesses are open source?
 
-142 of 186 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.
+143 of 187 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.
 
 ### What is an agent harness?
 
