@@ -29,7 +29,7 @@
   ],
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 186,
+    "numberOfItems": 187,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -2040,6 +2040,18 @@
         "position": 168,
         "item": {
           "@type": "SoftwareApplication",
+          "name": "Open Code Review",
+          "url": "https://github.com/alibaba/open-code-review",
+          "description": "Alibaba's task-specific code review **harness**: precise file selection, smart bundling of related changes into sub-agent review units that run tool-using agents in isolated contexts, per-group rule matching from a template engine, and external comment-positioning and reflection modules that verify and locate findings on the diff — the steps that must not go wrong are engineering logic, not the model. The CLI and TUI are the shell around the pipeline.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, sandbox, cli, tui"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 169,
+        "item": {
+          "@type": "SoftwareApplication",
           "name": "gpt-researcher",
           "url": "https://github.com/assafelovic/gpt-researcher",
           "description": "Autonomous deep-research agent: web + local sources, citation-grounded reports, multi-agent and deep-research modes. The reference open-source research harness.",
@@ -2049,7 +2061,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 169,
+        "position": 170,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AutoResearchClaw",
@@ -2061,7 +2073,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 170,
+        "position": 171,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MiroThinker",
@@ -2073,7 +2085,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 171,
+        "position": 172,
         "item": {
           "@type": "SoftwareApplication",
           "name": "openagents",
@@ -2085,7 +2097,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 172,
+        "position": 173,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Jev Social",
@@ -2097,7 +2109,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 173,
+        "position": 174,
         "item": {
           "@type": "SoftwareApplication",
           "name": "LiteLLM",
@@ -2109,7 +2121,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 174,
+        "position": 175,
         "item": {
           "@type": "SoftwareApplication",
           "name": "deepagents",
@@ -2121,7 +2133,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 175,
+        "position": 176,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Composio",
@@ -2133,7 +2145,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 176,
+        "position": 177,
         "item": {
           "@type": "SoftwareApplication",
           "name": "smolagents",
@@ -2145,7 +2157,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 177,
+        "position": 178,
         "item": {
           "@type": "SoftwareApplication",
           "name": "vercel/ai",
@@ -2157,7 +2169,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 178,
+        "position": 179,
         "item": {
           "@type": "SoftwareApplication",
           "name": "pydantic-ai",
@@ -2169,7 +2181,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 179,
+        "position": 180,
         "item": {
           "@type": "SoftwareApplication",
           "name": "E2B",
@@ -2181,7 +2193,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 180,
+        "position": 181,
         "item": {
           "@type": "SoftwareApplication",
           "name": "strands-agents",
@@ -2193,7 +2205,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 181,
+        "position": 182,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Steel",
@@ -2205,7 +2217,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 182,
+        "position": 183,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Cloudflare Agents",
@@ -2217,7 +2229,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 183,
+        "position": 184,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Agent Sandbox",
@@ -2229,7 +2241,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 184,
+        "position": 185,
         "item": {
           "@type": "SoftwareApplication",
           "name": "openai-agents-js",
@@ -2241,7 +2253,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 185,
+        "position": 186,
         "item": {
           "@type": "SoftwareApplication",
           "name": "open-harness",
@@ -2253,7 +2265,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 186,
+        "position": 187,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Community-curated agent lists",

@@ -1,13 +1,13 @@
 <!-- markdownlint-disable -->
 # Tags — cross-reference
 
-_Auto-generated from `scripts/generate.py`. 186 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
+_Auto-generated from `scripts/generate.py`. 187 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
 
 Tag chips appear next to each project in [README.md](README.md). This page lists every tag once with the projects that carry it, grouped by category and sorted by GitHub stars within each category.
 
 ## All tags
 
-[`mcp`](#mcp) (39) · [`memory`](#memory) (44) · [`multi-agent`](#multi-agent) (36) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (13) · [`sandbox`](#sandbox) (34) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (5) · [`training`](#training) (5) · [`workflow`](#workflow) (13) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (32) · [`ide`](#ide) (17) · [`tui`](#tui) (7) · [`rust`](#rust) (8) · [`python`](#python) (88) · [`typescript`](#typescript) (53)
+[`mcp`](#mcp) (39) · [`memory`](#memory) (44) · [`multi-agent`](#multi-agent) (37) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (13) · [`sandbox`](#sandbox) (35) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (5) · [`training`](#training) (5) · [`workflow`](#workflow) (13) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (33) · [`ide`](#ide) (17) · [`tui`](#tui) (8) · [`rust`](#rust) (8) · [`python`](#python) (88) · [`typescript`](#typescript) (53)
 
 ---
 
@@ -214,6 +214,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 **Research and task-specific harnesses**
 
 - [DeerFlow](https://github.com/bytedance/deer-flow) — ⭐86.2k — ByteDance's long-horizon research **harness**: a LangGraph-based agent loop that researches, codes, and creates using sandboxes, memory, tools, and subagents behind a message gateway—an alternative to the reference gpt-researcher stack for multi-hour tasks.
+- [Open Code Review](https://github.com/alibaba/open-code-review) — ⭐59k — Alibaba's task-specific code review **harness**: precise file selection, smart bundling of related changes into sub-agent review units that run tool-using agents in isolated contexts, per-group rule matching from a template engine, and external comment-positioning and reflection modules that verify and locate findings on the diff — the steps that must not go wrong are engineering logic, not the model. The CLI and TUI are the shell around the pipeline.
 - [gpt-researcher](https://github.com/assafelovic/gpt-researcher) — ⭐31.1k — Autonomous deep-research agent: web + local sources, citation-grounded reports, multi-agent and deep-research modes. The reference open-source research harness.
 - [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) — ⭐15k — Fully autonomous, self-evolving research **harness**: multi-agent debate and citation verification carry a project from idea to a written paper without a human in the loop.
 
@@ -385,6 +386,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 **Research and task-specific harnesses**
 
 - [DeerFlow](https://github.com/bytedance/deer-flow) — ⭐86.2k — ByteDance's long-horizon research **harness**: a LangGraph-based agent loop that researches, codes, and creates using sandboxes, memory, tools, and subagents behind a message gateway—an alternative to the reference gpt-researcher stack for multi-hour tasks.
+- [Open Code Review](https://github.com/alibaba/open-code-review) — ⭐59k — Alibaba's task-specific code review **harness**: precise file selection, smart bundling of related changes into sub-agent review units that run tool-using agents in isolated contexts, per-group rule matching from a template engine, and external comment-positioning and reflection modules that verify and locate findings on the diff — the steps that must not go wrong are engineering logic, not the model. The CLI and TUI are the shell around the pipeline.
 
 **Libraries and SDKs**
 
@@ -630,6 +632,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 
 **Research and task-specific harnesses**
 
+- [Open Code Review](https://github.com/alibaba/open-code-review) — ⭐59k — Alibaba's task-specific code review **harness**: precise file selection, smart bundling of related changes into sub-agent review units that run tool-using agents in isolated contexts, per-group rule matching from a template engine, and external comment-positioning and reflection modules that verify and locate findings on the diff — the steps that must not go wrong are engineering logic, not the model. The CLI and TUI are the shell around the pipeline.
 - [Jev Social](https://github.com/socai-io/jev-social) — ⭐230 — Local-first social media research agent for Instagram, TikTok, and LinkedIn. The **harness** is a bounded decide-act-observe loop: the agent picks a typed, read-only operation from the currently valid candidates, the socai CLI runs it in the user's own Chrome session and returns evidence, and the run ends on an explicit finish or a step cap, keeping partial evidence and recoverable checkpoints when access is blocked.
 
 ---
@@ -684,6 +687,10 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [Grok Build](https://github.com/xai-org/grok-build) — ⭐28.1k — SpaceXAI's terminal coding agent. The **harness** is a Rust agent runtime that edits files, runs shell commands, searches the web, and keeps workspace checkpoints; it runs in a full-screen TUI, headless for scripts and CI, or inside editors over the Agent Client Protocol. The public repo is synced from the company monorepo.
 - [Tianshu Harness](https://github.com/huiliyi37/Tianshu-harness) — ⭐1.4k — TypeScript coding-agent runtime shared by a terminal TUI, a desktop app, and a VS Code extension. The **harness** keeps each task's goal, scope, and success criteria in a task contract outside the chat history, blocks a claim of done until tests, a diff, or a verification command back it, and takes a git checkpoint before each turn's first edit. The main README is Chinese; an English README is linked.
 - [rpi](https://github.com/bigfish1913/pi-rust) — ⭐359 — Rust coding-agent runtime that began as a reimplementation of Pi and now develops on its own. The embeddable **harness** owns a provider-agnostic streaming agent loop, tool execution, JSONL sessions that resume after a crash from the last committed frame, and a native plugin ABI; the terminal TUI is a shell over the same crates, and a deterministic offline provider covers tests.
+
+**Research and task-specific harnesses**
+
+- [Open Code Review](https://github.com/alibaba/open-code-review) — ⭐59k — Alibaba's task-specific code review **harness**: precise file selection, smart bundling of related changes into sub-agent review units that run tool-using agents in isolated contexts, per-group rule matching from a template engine, and external comment-positioning and reflection modules that verify and locate findings on the diff — the steps that must not go wrong are engineering logic, not the model. The CLI and TUI are the shell around the pipeline.
 
 ---
 
