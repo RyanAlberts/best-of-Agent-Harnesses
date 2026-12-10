@@ -706,6 +706,9 @@ PROJECTS: dict[str, list[Project]] = {
         Project("Jev Social", "socai-io/jev-social",
                 "Local-first social media research agent for Instagram, TikTok, and LinkedIn. The **harness** is a bounded decide-act-observe loop: the agent picks a typed, read-only operation from the currently valid candidates, the socai CLI runs it in the user's own Chrome session and returns evidence, and the run ends on an explicit finish or a step cap, keeping partial evidence and recoverable checkpoints when access is blocked.",
                 "mostly simple (bounded loop, read-only actions, local browser session)", labels=["javascript"]),
+        Project("Open Code Review", "alibaba/open-code-review",
+                "Alibaba's task-specific code review **harness**: precise file selection, smart bundling of related changes into sub-agent review units that run tool-using agents in isolated contexts, per-group rule matching from a template engine, and external comment-positioning and reflection modules that verify and locate findings on the diff — the steps that must not go wrong are engineering logic, not the model. The CLI and TUI are the shell around the pipeline.",
+                "slightly complex (official CLI, Go binary, sub-agent review pipeline)"),
     ],
     "libraries-sdks": [
         Project("deepagents", "langchain-ai/deepagents",
@@ -934,6 +937,7 @@ META: dict[str, tuple[int, str, str]] = {
     "MiroMindAI/MiroThinker": (8464, "https://github.com/MiroMindAI/MiroThinker#readme", "Project README"),
     "aiming-lab/AutoResearchClaw": (15047, "https://github.com/aiming-lab/AutoResearchClaw#readme", "Project README"),
     "socai-io/jev-social": (230, "https://github.com/socai-io/jev-social/blob/main/docs/example-report.md", "Example report"),
+    "alibaba/open-code-review": (59023, "https://github.com/alibaba/open-code-review#core-design-deterministic-engineering--agent-hybrid", "Core Design section"),
     # libraries-sdks
     "langchain-ai/deepagents": (31825, "https://github.com/langchain-ai/deepagents/tree/main/examples/deep_research", "Deep research agent"),
     "pydantic/pydantic-ai": (21556, "https://github.com/pydantic/pydantic-ai/blob/main/examples/pydantic_ai_examples/bank_support.py", "Bank support agent"),
@@ -1406,6 +1410,7 @@ AXES: "dict[str, tuple[str, str]]" = {
     "MiroMindAI/MiroThinker": ("headless", "retry"),
     "aiming-lab/AutoResearchClaw": ("n/a", "n/a"),
     "socai-io/jev-social": ("bounded", "resumable"),
+    "alibaba/open-code-review": ("headless", "resumable"),
     # libraries-sdks
     "daytonaio/daytona": ("n/a", "n/a"),
     "kubernetes-sigs/agent-sandbox": ("n/a", "n/a"),

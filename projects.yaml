@@ -709,6 +709,9 @@ projects:
     github_id: socai-io/jev-social
     labels: ["javascript"]
     category: "research-task"
+  - name: Open Code Review
+    github_id: alibaba/open-code-review
+    category: "research-task"
   # Libraries and SDKs
   - name: deepagents
     github_id: langchain-ai/deepagents
