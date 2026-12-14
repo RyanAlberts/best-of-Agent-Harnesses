@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-    <a href="#contents" title="Project Count"><img src="https://img.shields.io/badge/projects-186-blue.svg?color=5ac4bf"></a>
+    <a href="#contents" title="Project Count"><img src="https://img.shields.io/badge/projects-187-blue.svg?color=5ac4bf"></a>
     <a href="#skills" title="Installable agent skills"><img src="https://img.shields.io/badge/skills-10-5ac4bf.svg"></a>
     <a href="#for-agents" title="Agents can query this list — MCP server, llms.txt & JSON"><img src="https://img.shields.io/badge/agents-query%20this%20list-5ac4bf.svg"></a>
     <a href="#contribution" title="Contributions welcome"><img src="https://img.shields.io/badge/contributions-welcome-green.svg"></a>
@@ -205,7 +205,7 @@ curl -fsSL https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses
 - [Evaluation and benchmarking harnesses](#evaluation-and-benchmarking-harnesses) _19 projects_
 - [Observability and eval-ops](#observability-and-eval-ops) _4 projects_
 - [Research and task-specific harnesses](#research-and-task-specific-harnesses) _6 projects_
-- [Libraries and SDKs](#libraries-and-sdks) _14 projects_
+- [Libraries and SDKs](#libraries-and-sdks) _15 projects_
 
 ## Guide to rankings
 
@@ -514,7 +514,8 @@ _Lightweight runtimes, tool loops, and provider-agnostic harness primitives._
 | 11 | <a name="agent-sandbox"></a>[**Agent Sandbox**](https://github.com/kubernetes-sigs/agent-sandbox) | [4.9k](https://github.com/kubernetes-sigs/agent-sandbox/stargazers) | Kubernetes-native sandbox primitive for agent runtimes: a Sandbox resource plus warm pools and claims for fast-start, isolated, stateful workloads. The self-hosted answer to hosted sandbox APIs, from the Kubernetes SIGs org. <sup>`memory` · `sandbox` · `local`</sup> | ✅ | slightly complex (Kubernetes resource, warm pools) | [Sandbox resource quickstart](https://github.com/kubernetes-sigs/agent-sandbox#readme) |
 | 12 | <a name="openai-agents-js"></a>[**openai-agents-js**](https://github.com/openai/openai-agents-js) | [4.1k](https://github.com/openai/openai-agents-js/stargazers) | Official OpenAI Agents SDK for Node/TS: handoffs, guardrails, voice; the JS counterpart to openai-agents-python. <sup>`multi-agent` · `voice` · `typescript`</sup> | ✅ | slightly complex (handoffs, guardrails, voice) | [Financial research agent](https://github.com/openai/openai-agents-js/tree/main/examples/financial-research-agent) |
 | 13 | <a name="open-harness"></a>[**open-harness**](https://github.com/MaxGfeller/open-harness) | [627](https://github.com/MaxGfeller/open-harness/stargazers) | TypeScript Agent class on Vercel AI SDK; streaming events, filesystem/bash tools, MCP, and subagent delegation. <sup>`mcp` · `multi-agent` · `typescript`</sup> | ✅ | slightly complex (streaming, tools, subagents) | [Terminal CLI agent](https://github.com/MaxGfeller/open-harness/tree/main/examples/cli) |
-| 14 | <a name="awesome-ai-agents"></a>[**Community-curated agent lists**](https://github.com/brandonhimpfen/awesome-ai-agents) | [19](https://github.com/brandonhimpfen/awesome-ai-agents/stargazers) | Broader directories: e.g. [brandonhimpfen/awesome-ai-agents](https://github.com/brandonhimpfen/awesome-ai-agents), [axioma-ai-labs/awesome-ai-agent-frameworks](https://github.com/axioma-ai-labs/awesome-ai-agent-frameworks), [mb-mal/awesome-ai-agents-frameworks](https://github.com/mb-mal/awesome-ai-agents-frameworks)—differ by scope and update cadence. | ❓ | super simple (curated lists) | [Frameworks section](https://github.com/brandonhimpfen/awesome-ai-agents#frameworks) |
+| 14 | <a name="teamlead"></a>[**teamlead**](https://github.com/LittleChenLiya/teamlead) | [72](https://github.com/LittleChenLiya/teamlead/stargazers) | Runs installed CLI agents (Claude Code, Codex, OpenCode) as dependency-aware parallel task lines. The **harness** contribution is the durable run record: each line must produce its declared artifact before it counts as done, state is on disk so an interrupted run resumes only unfinished lines, and the run ends with one merged report. <sup>`cli` · `typescript`</sup> | ✅ | slightly complex (persisted run state, artifact checks, call/token caps) | [Read-only demo](https://github.com/LittleChenLiya/teamlead#readme) |
+| 15 | <a name="awesome-ai-agents"></a>[**Community-curated agent lists**](https://github.com/brandonhimpfen/awesome-ai-agents) | [19](https://github.com/brandonhimpfen/awesome-ai-agents/stargazers) | Broader directories: e.g. [brandonhimpfen/awesome-ai-agents](https://github.com/brandonhimpfen/awesome-ai-agents), [axioma-ai-labs/awesome-ai-agent-frameworks](https://github.com/axioma-ai-labs/awesome-ai-agent-frameworks), [mb-mal/awesome-ai-agents-frameworks](https://github.com/mb-mal/awesome-ai-agents-frameworks)—differ by scope and update cadence. | ❓ | super simple (curated lists) | [Frameworks section](https://github.com/brandonhimpfen/awesome-ai-agents#frameworks) |
 
 ## ⚰️ Graveyard
 
@@ -583,7 +584,7 @@ Harnesses whose execution state persists across restarts: langgraph-bigtool, rpi
 
 ### How many of these agent harnesses are open source?
 
-142 of 186 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.
+143 of 187 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.
 
 ### What is an agent harness?
 
