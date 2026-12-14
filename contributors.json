@@ -80,16 +80,6 @@
     ]
   },
   {
-    "login": "jmthomasofficial",
-    "contributions": [
-      {
-        "kind": "pr",
-        "number": 40,
-        "title": "feat: add JMT x402 Agent Tools"
-      }
-    ]
-  },
-  {
     "login": "ShukantPal",
     "contributions": [
       {
@@ -666,6 +656,11 @@
         "kind": "pr",
         "number": 144,
         "title": "Add Browser Use Cloud to browser infrastructure comparison"
+      },
+      {
+        "kind": "pr",
+        "number": 188,
+        "title": "browser-infrastructure: correct Browser Use Cloud price ($0.06/hr) and link the open Stealth Bench repo"
       }
     ]
   },
@@ -1001,6 +996,151 @@
         "kind": "issue",
         "number": 182,
         "title": "Browser infrastructure comparison: distinguish saved profiles from CDP reconnection"
+      }
+    ]
+  },
+  {
+    "login": "benedictloweke",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 185,
+        "title": "OpenCode reader silently returns 0 sessions on opencode 2.4.2 (v2 schema); background-run results never reach the engine — patch attached"
+      }
+    ]
+  },
+  {
+    "login": "jays-beep",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 186,
+        "title": "Eval platforms comparison: add Future AGI"
+      }
+    ]
+  },
+  {
+    "login": "yoits9090",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 187,
+        "title": "Sandbox comparison: separate awake time from consumed CPU hours"
+      }
+    ]
+  },
+  {
+    "login": "radarsu",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 189,
+        "title": "Add project: intentic"
+      }
+    ]
+  },
+  {
+    "login": "sestriel",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 190,
+        "title": "Add project: Orca"
+      }
+    ]
+  },
+  {
+    "login": "algoprog",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 191,
+        "title": "Add project: Hydor"
+      }
+    ]
+  },
+  {
+    "login": "hanhaiqingchuan",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 192,
+        "title": "Add project: Open Code Review"
+      },
+      {
+        "kind": "pr",
+        "number": 193,
+        "title": "Add Open Code Review to Research and task-specific harnesses"
+      }
+    ]
+  },
+  {
+    "login": "badmonster0",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 194,
+        "title": "Add project: cocomem"
+      }
+    ]
+  },
+  {
+    "login": "jy7lsna",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 195,
+        "title": "Add project: Ailoy"
+      }
+    ]
+  },
+  {
+    "login": "tutuo-ai",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 196,
+        "title": "Suggest adding Octuo (multi-agent orchestration / coordinator)"
+      }
+    ]
+  },
+  {
+    "login": "The-Best-Codes",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 197,
+        "title": "Add project: AgentOne"
+      }
+    ]
+  },
+  {
+    "login": "summers-julia",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 198,
+        "title": "Add project: Hub"
+      }
+    ]
+  },
+  {
+    "login": "plbuu127",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 199,
+        "title": "Add project: OpenAgentForum (SwarmRelay)"
+      }
+    ]
+  },
+  {
+    "login": "KeithZhai",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 200,
+        "title": "browser-infrastructure: add TinyFish column"
       }
     ]
   }

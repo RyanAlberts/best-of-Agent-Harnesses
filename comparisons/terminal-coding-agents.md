@@ -6,7 +6,7 @@ Why the pick matters: these tools edit your files and run commands on your machi
 
 | | [opencode](https://github.com/anomalyco/opencode) | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [Codex](https://github.com/openai/codex) | [goose](https://github.com/aaif-goose/goose) | [crush](https://github.com/charmbracelet/crush) |
 |---|---|---|---|---|---|
-| ⭐ Stars | 231k | 110k | 137k | 57.4k | 29.3k |
+| ⭐ Stars | 233k | 110k | 138k | 57.6k | 29.7k |
 | Steward | Anomaly (company, formerly SST) | Google (first-party) | OpenAI (first-party) | Linux Foundation AAIF (Agentic AI Foundation) | Charm |
 | License | MIT | Apache-2.0 | Apache-2.0 | Apache-2.0 | ⚠️ FSL-1.1-MIT (Functional Source License; each release converts to MIT after two years) |
 | Core language | TypeScript | TypeScript | Rust | Rust | Go |

@@ -2,6 +2,146 @@
  "description": "Week-by-week changes to best-of-Agent-Harnesses, newest first.",
  "weeks": [
   {
+   "date": "2026-12-13",
+   "since": "2026-12-06",
+   "project_count": 186,
+   "added": [],
+   "removed": [],
+   "gainers": [
+    {
+     "github_id": "mksglu/context-mode",
+     "name": "context-mode",
+     "category": "Progressive disclosure harnesses",
+     "stars": 39356,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/context-mode/",
+     "delta": 4444
+    },
+    {
+     "github_id": "obra/superpowers",
+     "name": "superpowers",
+     "category": "Coding harness configs and SDKs",
+     "stars": 337426,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/superpowers/",
+     "delta": 3576
+    },
+    {
+     "github_id": "deepseek-ai/deepseek-harness",
+     "name": "DeepSeek Harness",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 294594,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deepseek-harness/",
+     "delta": 3036
+    },
+    {
+     "github_id": "NousResearch/hermes-agent",
+     "name": "Hermes",
+     "category": "Personal agent runtimes",
+     "stars": 271773,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hermes-agent/",
+     "delta": 3009
+    },
+    {
+     "github_id": "anthropics/skills",
+     "name": "Anthropic Skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 207827,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/skills/",
+     "delta": 2718
+    },
+    {
+     "github_id": "ChromeDevTools/chrome-devtools-mcp",
+     "name": "chrome-devtools-mcp",
+     "category": "Plugins, MCPs, CLI tools",
+     "stars": 63583,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/chrome-devtools-mcp/",
+     "delta": 2277
+    },
+    {
+     "github_id": "addyosmani/agent-skills",
+     "name": "addyosmani/agent-skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 124624,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-skills/",
+     "delta": 1576
+    },
+    {
+     "github_id": "anomalyco/opencode",
+     "name": "opencode",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 232898,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/opencode/",
+     "delta": 1493
+    },
+    {
+     "github_id": "garrytan/gstack",
+     "name": "GStack",
+     "category": "Coding harness configs and SDKs",
+     "stars": 143915,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/gstack/",
+     "delta": 1213
+    },
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 21724,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "delta": 1169
+    }
+   ],
+   "fastest": [
+    {
+     "github_id": "mksglu/context-mode",
+     "name": "context-mode",
+     "category": "Progressive disclosure harnesses",
+     "stars": 39356,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/context-mode/",
+     "previous_stars": 34912,
+     "pct": 12.7
+    },
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 21724,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "previous_stars": 20555,
+     "pct": 5.7
+    },
+    {
+     "github_id": "MervinPraison/PraisonAI",
+     "name": "PraisonAI",
+     "category": "Multi-agent and orchestration",
+     "stars": 10371,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/praisonai/",
+     "previous_stars": 9868,
+     "pct": 5.1
+    },
+    {
+     "github_id": "vshulcz/deja-vu",
+     "name": "deja",
+     "category": "Memory and state",
+     "stars": 1839,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deja-vu/",
+     "previous_stars": 1752,
+     "pct": 5.0
+    },
+    {
+     "github_id": "harbor-framework/terminal-bench",
+     "name": "Terminal-Bench",
+     "category": "Evaluation and benchmarking harnesses",
+     "stars": 1249,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/terminal-bench/",
+     "previous_stars": 1202,
+     "pct": 3.9
+    }
+   ],
+   "archived": [],
+   "new_guides": [],
+   "new_skills": [],
+   "new_templates": []
+  },
+  {
    "date": "2026-12-06",
    "since": "2026-11-29",
    "project_count": 186,
