@@ -1,13 +1,13 @@
 <!-- markdownlint-disable -->
 # Tags — cross-reference
 
-_Auto-generated from `scripts/generate.py`. 186 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
+_Auto-generated from `scripts/generate.py`. 187 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
 
 Tag chips appear next to each project in [README.md](README.md). This page lists every tag once with the projects that carry it, grouped by category and sorted by GitHub stars within each category.
 
 ## All tags
 
-[`mcp`](#mcp) (39) · [`memory`](#memory) (44) · [`multi-agent`](#multi-agent) (36) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (13) · [`sandbox`](#sandbox) (34) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (5) · [`training`](#training) (5) · [`workflow`](#workflow) (13) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (32) · [`ide`](#ide) (17) · [`tui`](#tui) (7) · [`rust`](#rust) (8) · [`python`](#python) (88) · [`typescript`](#typescript) (53)
+[`mcp`](#mcp) (39) · [`memory`](#memory) (44) · [`multi-agent`](#multi-agent) (36) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (13) · [`sandbox`](#sandbox) (34) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (5) · [`training`](#training) (5) · [`workflow`](#workflow) (13) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (32) · [`ide`](#ide) (17) · [`tui`](#tui) (7) · [`rust`](#rust) (8) · [`python`](#python) (88) · [`typescript`](#typescript) (54)
 
 ---
 
@@ -867,6 +867,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [Eliza](https://github.com/elizaOS/eliza) — ⭐20k — Open "agentic operating system" (elizaOS): persistent multi-agent runtime with character files, a plugin ecosystem, and social/platform integrations — the harness behind a large share of autonomous social agents.
 - [QM](https://github.com/yc-software/qm) — ⭐16.6k — Y Combinator's multiplayer agent **harness** for work, open-sourced from months of internal use: every person and room gets scoped memory, files, credentials, permissions, crons, web apps, and a durable sandbox; sessions, memory, and the work queue live in Postgres, sandboxes are a resource the agent reaches for rather than the place it lives, and Pi, OpenCode, Codex, or Claude Code can drive the same core. Slack and the web app are the shells.
 - [Talon](https://github.com/thefalconry/talon) — ⭐75 — Multi-platform personal agent living in Telegram, Discord, Teams, and the terminal. The **harness** is a pluggable-backend loop (Claude, Kilo, OpenCode, Codex, OpenAI Agents) with full MCP tool access and persistent background agents (Goals, Heartbeat, Dream); the chat apps are shells.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) — ⭐14 — Open-source workspace where agents run a team's business operations from shared tables, files, and knowledge. The **harness** is an agent loop with server-enforced checks on integration access, data permissions, and action approvals, plus Temporal-backed workflows that survive restarts; the web app, Inbox, and Slack are the shells.
 
 **Frameworks**
 
@@ -1085,6 +1086,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [Eliza](https://github.com/elizaOS/eliza) — ⭐20k — Open "agentic operating system" (elizaOS): persistent multi-agent runtime with character files, a plugin ecosystem, and social/platform integrations — the harness behind a large share of autonomous social agents.
 - [QM](https://github.com/yc-software/qm) — ⭐16.6k — Y Combinator's multiplayer agent **harness** for work, open-sourced from months of internal use: every person and room gets scoped memory, files, credentials, permissions, crons, web apps, and a durable sandbox; sessions, memory, and the work queue live in Postgres, sandboxes are a resource the agent reaches for rather than the place it lives, and Pi, OpenCode, Codex, or Claude Code can drive the same core. Slack and the web app are the shells.
 - [Talon](https://github.com/thefalconry/talon) — ⭐75 — Multi-platform personal agent living in Telegram, Discord, Teams, and the terminal. The **harness** is a pluggable-backend loop (Claude, Kilo, OpenCode, Codex, OpenAI Agents) with full MCP tool access and persistent background agents (Goals, Heartbeat, Dream); the chat apps are shells.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) — ⭐14 — Open-source workspace where agents run a team's business operations from shared tables, files, and knowledge. The **harness** is an agent loop with server-enforced checks on integration access, data permissions, and action approvals, plus Temporal-backed workflows that survive restarts; the web app, Inbox, and Slack are the shells.
 
 **Frameworks**
 
