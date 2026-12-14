@@ -1,13 +1,13 @@
 <!-- markdownlint-disable -->
 # Tags — cross-reference
 
-_Auto-generated from `scripts/generate.py`. 186 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
+_Auto-generated from `scripts/generate.py`. 187 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
 
 Tag chips appear next to each project in [README.md](README.md). This page lists every tag once with the projects that carry it, grouped by category and sorted by GitHub stars within each category.
 
 ## All tags
 
-[`mcp`](#mcp) (39) · [`memory`](#memory) (44) · [`multi-agent`](#multi-agent) (36) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (13) · [`sandbox`](#sandbox) (34) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (5) · [`training`](#training) (5) · [`workflow`](#workflow) (13) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (32) · [`ide`](#ide) (17) · [`tui`](#tui) (7) · [`rust`](#rust) (8) · [`python`](#python) (88) · [`typescript`](#typescript) (53)
+[`mcp`](#mcp) (39) · [`memory`](#memory) (44) · [`multi-agent`](#multi-agent) (36) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (13) · [`sandbox`](#sandbox) (34) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (5) · [`training`](#training) (5) · [`workflow`](#workflow) (13) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (33) · [`ide`](#ide) (17) · [`tui`](#tui) (7) · [`rust`](#rust) (8) · [`python`](#python) (88) · [`typescript`](#typescript) (54)
 
 ---
 
@@ -632,6 +632,10 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 
 - [Jev Social](https://github.com/socai-io/jev-social) — ⭐247 — Local-first social media research agent for Instagram, TikTok, and LinkedIn. The **harness** is a bounded decide-act-observe loop: the agent picks a typed, read-only operation from the currently valid candidates, the socai CLI runs it in the user's own Chrome session and returns evidence, and the run ends on an explicit finish or a step cap, keeping partial evidence and recoverable checkpoints when access is blocked.
 
+**Libraries and SDKs**
+
+- [teamlead](https://github.com/LittleChenLiya/teamlead) — ⭐72 — Runs installed CLI agents (Claude Code, Codex, OpenCode) as dependency-aware parallel task lines. The **harness** contribution is the durable run record: each line must produce its declared artifact before it counts as done, state is on disk so an interrupted run resumes only unfinished lines, and the run ends with one merged report.
+
 ---
 
 ## `ide`
@@ -917,6 +921,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [Cloudflare Agents](https://github.com/cloudflare/agents) — ⭐6.3k — Persistent, stateful agents on Durable Objects: state, websockets, scheduling, and AI chat baked in. The serverless answer to "where does the agent live?"
 - [openai-agents-js](https://github.com/openai/openai-agents-js) — ⭐4.1k — Official OpenAI Agents SDK for Node/TS: handoffs, guardrails, voice; the JS counterpart to openai-agents-python.
 - [open-harness](https://github.com/MaxGfeller/open-harness) — ⭐627 — TypeScript Agent class on Vercel AI SDK; streaming events, filesystem/bash tools, MCP, and subagent delegation.
+- [teamlead](https://github.com/LittleChenLiya/teamlead) — ⭐72 — Runs installed CLI agents (Claude Code, Codex, OpenCode) as dependency-aware parallel task lines. The **harness** contribution is the durable run record: each line must produce its declared artifact before it counts as done, state is on disk so an interrupted run resumes only unfinished lines, and the run ends with one merged report.
 
 ---
 
@@ -1135,3 +1140,4 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [Cloudflare Agents](https://github.com/cloudflare/agents) — ⭐6.3k — Persistent, stateful agents on Durable Objects: state, websockets, scheduling, and AI chat baked in. The serverless answer to "where does the agent live?"
 - [openai-agents-js](https://github.com/openai/openai-agents-js) — ⭐4.1k — Official OpenAI Agents SDK for Node/TS: handoffs, guardrails, voice; the JS counterpart to openai-agents-python.
 - [open-harness](https://github.com/MaxGfeller/open-harness) — ⭐627 — TypeScript Agent class on Vercel AI SDK; streaming events, filesystem/bash tools, MCP, and subagent delegation.
+- [teamlead](https://github.com/LittleChenLiya/teamlead) — ⭐72 — Runs installed CLI agents (Claude Code, Codex, OpenCode) as dependency-aware parallel task lines. The **harness** contribution is the durable run record: each line must produce its declared artifact before it counts as done, state is on disk so an interrupted run resumes only unfinished lines, and the run ends with one merged report.

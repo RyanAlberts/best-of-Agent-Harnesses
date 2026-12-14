@@ -753,6 +753,9 @@ PROJECTS: dict[str, list[Project]] = {
         Project("Community-curated agent lists", "brandonhimpfen/awesome-ai-agents",
                 "Broader directories: e.g. [brandonhimpfen/awesome-ai-agents](https://github.com/brandonhimpfen/awesome-ai-agents), [axioma-ai-labs/awesome-ai-agent-frameworks](https://github.com/axioma-ai-labs/awesome-ai-agent-frameworks), [mb-mal/awesome-ai-agents-frameworks](https://github.com/mb-mal/awesome-ai-agents-frameworks)—differ by scope and update cadence.",
                 "super simple (curated lists)", oss="❓"),
+        Project("teamlead", "LittleChenLiya/teamlead",
+                "Runs installed CLI agents (Claude Code, Codex, OpenCode) as dependency-aware parallel task lines. The **harness** contribution is the durable run record: each line must produce its declared artifact before it counts as done, state is on disk so an interrupted run resumes only unfinished lines, and the run ends with one merged report.",
+                "slightly complex (persisted run state, artifact checks, call/token caps)", labels=["javascript"]),
     ],
 }
 
@@ -883,6 +886,7 @@ META: dict[str, tuple[int, str, str]] = {
     "777genius/agent-teams-ai": (2655, "https://agentteams.live/", "Product tour"),
     "open-multi-agent/open-multi-agent": (7110, "https://open-multi-agent.com/getting-started/quick-start/", "Quick start"),
     "Orkas-AI/Orkas": (7436, "https://github.com/Orkas-AI/Orkas#readme", "Project README"),
+    "LittleChenLiya/teamlead": (72, "https://github.com/LittleChenLiya/teamlead#readme", "Read-only demo"),
     "plasma-ai/fractal": (804, "https://docs.plasma.ai/fractal/guide/getting-started.html", "Getting started"),
     "razzant/claudexor": (537, "https://github.com/razzant/claudexor#quickstart", "Quickstart"),
     "scgopi/GraphCode": (168, "https://graphcode.app/#loops", "Loop types"),
@@ -1357,6 +1361,7 @@ AXES: "dict[str, tuple[str, str]]" = {
     "HarnessRouter/harnessrouter": ("n/a", "n/a"),
     "desplega-ai/agent-swarm": ("n/a", "n/a"),
     "aai-labs/agent-barn": ("n/a", "n/a"),
+    "LittleChenLiya/teamlead": ("n/a", "n/a"),
     "open-multi-agent/open-multi-agent": ("checkpoint-gated", "durable"),
     "Orkas-AI/Orkas": ("bounded", "resumable"),
     # README documents unattended Raven-Oncall runs but no resume after a

@@ -9,7 +9,7 @@
     "feed_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/feed.json",
     "license": "CC-BY-SA-4.0",
     "stars_captured": "2026-12-13",
-    "project_count": 186,
+    "project_count": 187,
     "graveyard_count": 6,
     "tiers": [
       "super simple",
@@ -375,7 +375,7 @@
     {
       "kind": "derived",
       "q": "How many of these agent harnesses are open source?",
-      "a": "142 of 186 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.",
+      "a": "143 of 187 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.",
       "slug": "how-many-of-these-agent-harnesses-are-open-source"
     },
     {
@@ -422,7 +422,7 @@
     {
       "slug": "best-ai-agent-harnesses-2026",
       "title": "The best AI agent harnesses in 2026, ranked by category",
-      "summary": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 186 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-13, and the page regenerates with every refresh.",
+      "summary": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 187 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-13, and the page regenerates with every refresh.",
       "url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses/blob/main/comparisons/best-ai-agent-harnesses-2026.md",
       "raw_url": "https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses/main/comparisons/best-ai-agent-harnesses-2026.md"
     },
@@ -9555,6 +9555,36 @@
       "example": {
         "label": "Terminal CLI agent",
         "url": "https://github.com/MaxGfeller/open-harness/tree/main/examples/cli"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
+      "name": "teamlead",
+      "github_id": "LittleChenLiya/teamlead",
+      "url": "https://github.com/LittleChenLiya/teamlead",
+      "slug": "teamlead",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#teamlead",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/teamlead/",
+      "description": "Runs installed CLI agents (Claude Code, Codex, OpenCode) as dependency-aware parallel task lines. The **harness** contribution is the durable run record: each line must produce its declared artifact before it counts as done, state is on disk so an interrupted run resumes only unfinished lines, and the run ends with one merged report.",
+      "category": "libraries-sdks",
+      "category_title": "Libraries and SDKs",
+      "stars": 72,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (persisted run state, artifact checks, call/token caps)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "open-source",
+      "tags": [
+        "cli",
+        "typescript"
+      ],
+      "example": {
+        "label": "Read-only demo",
+        "url": "https://github.com/LittleChenLiya/teamlead#readme"
       },
       "deep_dive": null,
       "archived": null

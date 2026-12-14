@@ -762,3 +762,7 @@ projects:
   - name: Community-curated agent lists
     github_id: brandonhimpfen/awesome-ai-agents
     category: "libraries-sdks"
+  - name: teamlead
+    github_id: LittleChenLiya/teamlead
+    labels: ["javascript"]
+    category: "libraries-sdks"

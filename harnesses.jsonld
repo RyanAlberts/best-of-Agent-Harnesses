@@ -29,7 +29,7 @@
   ],
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 186,
+    "numberOfItems": 187,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -2254,6 +2254,18 @@
       {
         "@type": "ListItem",
         "position": 186,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "teamlead",
+          "url": "https://github.com/LittleChenLiya/teamlead",
+          "description": "Runs installed CLI agents (Claude Code, Codex, OpenCode) as dependency-aware parallel task lines. The **harness** contribution is the durable run record: each line must produce its declared artifact before it counts as done, state is on disk so an interrupted run resumes only unfinished lines, and the run ends with one merged report.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "cli, typescript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 187,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Community-curated agent lists",
