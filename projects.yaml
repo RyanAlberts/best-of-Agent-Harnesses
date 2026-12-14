@@ -598,6 +598,9 @@ projects:
   - name: deja
     github_id: vshulcz/deja-vu
     category: "memory"
+  - name: ClickHouse Loom
+    github_id: ClickHouse/loom
+    category: "memory"
   # Evaluation and benchmarking harnesses
   - name: agent-qa
     github_id: vostride/agent-qa

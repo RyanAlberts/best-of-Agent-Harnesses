@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-    <a href="#contents" title="Project Count"><img src="https://img.shields.io/badge/projects-186-blue.svg?color=5ac4bf"></a>
+    <a href="#contents" title="Project Count"><img src="https://img.shields.io/badge/projects-187-blue.svg?color=5ac4bf"></a>
     <a href="#skills" title="Installable agent skills"><img src="https://img.shields.io/badge/skills-10-5ac4bf.svg"></a>
     <a href="#for-agents" title="Agents can query this list — MCP server, llms.txt & JSON"><img src="https://img.shields.io/badge/agents-query%20this%20list-5ac4bf.svg"></a>
     <a href="#contribution" title="Contributions welcome"><img src="https://img.shields.io/badge/contributions-welcome-green.svg"></a>
@@ -201,7 +201,7 @@ curl -fsSL https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses
 - [Frameworks](#frameworks) _26 projects_
 - [Multi-agent and orchestration](#multi-agent-and-orchestration) _22 projects_
 - [Plugins, MCPs, CLI tools](#plugins-mcps-cli-tools) _19 projects_
-- [Memory and state](#memory-and-state) _6 projects_
+- [Memory and state](#memory-and-state) _7 projects_
 - [Evaluation and benchmarking harnesses](#evaluation-and-benchmarking-harnesses) _19 projects_
 - [Observability and eval-ops](#observability-and-eval-ops) _4 projects_
 - [Research and task-specific harnesses](#research-and-task-specific-harnesses) _6 projects_
@@ -436,6 +436,7 @@ _Persistent memory layers that give agents recall across turns and sessions: kno
 | 4 | <a name="graphiti"></a>[**Graphiti (Zep)**](https://github.com/getzep/graphiti) | [33.5k](https://github.com/getzep/graphiti/stargazers) | Zep's open-source memory engine: real-time temporal knowledge graphs that track how facts about users and entities change over time, so agents can answer "what was true when." The layer behind Zep's hosted memory platform. <sup>`memory` · `rag` · `workflow` · `python`</sup> | ✅ | slightly complex (temporal knowledge graph) | [Temporal graph quickstart](https://github.com/getzep/graphiti#readme) |
 | 5 | <a name="beads"></a>[**beads**](https://github.com/gastownhall/beads) | [29.6k](https://github.com/gastownhall/beads/stargazers) | Portable persistent-memory layer for coding agents: tracks decisions and task state outside the harness's own context window so it survives session resets and model swaps. <sup>`memory`</sup> | ❓ | mostly simple (portable memory store) | [Project README](https://github.com/gastownhall/beads#readme) |
 | 6 | <a name="deja-vu"></a>[**deja**](https://github.com/vshulcz/deja-vu) | [1.8k](https://github.com/vshulcz/deja-vu/stargazers) | Memory layer built from the session transcripts that Claude Code, Codex, Cursor, and 39 other agents already write to disk, so recall starts with history from before it was installed. It wires recall into each **harness** the way that harness supports: hooks at session start, before an edit or command, and after a command fails, plus an MCP tool; local BM25 search in one Go binary, with credentials redacted as the index is built. <sup>`mcp` · `ide`</sup> | ✅ | mostly simple (single Go binary, local index, hooks + MCP) | [Project README](https://github.com/vshulcz/deja-vu#readme) |
+| 7 | <a name="loom"></a>[**ClickHouse Loom**](https://github.com/ClickHouse/loom) | [323](https://github.com/ClickHouse/loom/stargazers) | Self-hosted memory server that several coding agents share (Claude Code, Codex, Cursor, any MCP client). A lesson that names a function or file is linked to that code and flagged when the code moves or changes; the Claude Code and Codex plugins hook into each **harness** to show a file's lessons before an edit. <sup>`mcp` · `memory` · `local` · `ide`</sup> | ✅ | slightly complex (self-hosted server, code index + MCP) | [Memory linked to code guide](https://loom.clickhouse.com/docs/use-cases/memory-linked-to-code) |
 
 ## Evaluation and benchmarking harnesses
 
@@ -583,7 +584,7 @@ Harnesses whose execution state persists across restarts: langgraph-bigtool, rpi
 
 ### How many of these agent harnesses are open source?
 
-142 of 186 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.
+143 of 187 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.
 
 ### What is an agent harness?
 

@@ -29,7 +29,7 @@
   ],
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 186,
+    "numberOfItems": 187,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -1752,6 +1752,18 @@
         "position": 144,
         "item": {
           "@type": "SoftwareApplication",
+          "name": "ClickHouse Loom",
+          "url": "https://github.com/ClickHouse/loom",
+          "description": "Self-hosted memory server that several coding agents share (Claude Code, Codex, Cursor, any MCP client). A lesson that names a function or file is linked to that code and flagged when the code moves or changes; the Claude Code and Codex plugins hook into each **harness** to show a file's lessons before an edit.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, memory, local, ide"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 145,
+        "item": {
+          "@type": "SoftwareApplication",
           "name": "Agent Lightning",
           "url": "https://github.com/microsoft/agent-lightning",
           "description": "Microsoft's training-oriented harness: optimization loops for agent behavior—when you need to improve policies over rollouts, not only score a fixed prompt.",
@@ -1761,7 +1773,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 145,
+        "position": 146,
         "item": {
           "@type": "SoftwareApplication",
           "name": "SWE-bench",
@@ -1773,7 +1785,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 146,
+        "position": 147,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AgentBench",
@@ -1785,7 +1797,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 147,
+        "position": 148,
         "item": {
           "@type": "SoftwareApplication",
           "name": "inspect_ai",
@@ -1797,7 +1809,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 148,
+        "position": 149,
         "item": {
           "@type": "SoftwareApplication",
           "name": "WebArena",
@@ -1809,7 +1821,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 149,
+        "position": 150,
         "item": {
           "@type": "SoftwareApplication",
           "name": "ClawBench",
@@ -1821,7 +1833,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 150,
+        "position": 151,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Terminal-Bench",
@@ -1833,7 +1845,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 151,
+        "position": 152,
         "item": {
           "@type": "SoftwareApplication",
           "name": "WebVoyager",
@@ -1845,7 +1857,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 152,
+        "position": 153,
         "item": {
           "@type": "SoftwareApplication",
           "name": "swe-smith",
@@ -1857,7 +1869,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 153,
+        "position": 154,
         "item": {
           "@type": "SoftwareApplication",
           "name": "agent-qa",
@@ -1869,7 +1881,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 154,
+        "position": 155,
         "item": {
           "@type": "SoftwareApplication",
           "name": "inspect_evals",
@@ -1881,7 +1893,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 155,
+        "position": 156,
         "item": {
           "@type": "SoftwareApplication",
           "name": "SWE-Gym",
@@ -1893,7 +1905,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 156,
+        "position": 157,
         "item": {
           "@type": "SoftwareApplication",
           "name": "ARC-AGI-2",
@@ -1905,7 +1917,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 157,
+        "position": 158,
         "item": {
           "@type": "SoftwareApplication",
           "name": "arc-agi-benchmarking",
@@ -1917,7 +1929,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 158,
+        "position": 159,
         "item": {
           "@type": "SoftwareApplication",
           "name": "VitaBench",
@@ -1929,7 +1941,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 159,
+        "position": 160,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AgencyBench",
@@ -1941,7 +1953,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 160,
+        "position": 161,
         "item": {
           "@type": "SoftwareApplication",
           "name": "letta-evals",
@@ -1953,7 +1965,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 161,
+        "position": 162,
         "item": {
           "@type": "SoftwareApplication",
           "name": "SUPER",
@@ -1965,7 +1977,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 162,
+        "position": 163,
         "item": {
           "@type": "SoftwareApplication",
           "name": "TRAIL",
@@ -1977,7 +1989,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 163,
+        "position": 164,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Langfuse",
@@ -1989,7 +2001,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 164,
+        "position": 165,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MLflow",
@@ -2001,7 +2013,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 165,
+        "position": 166,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Opik",
@@ -2013,7 +2025,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 166,
+        "position": 167,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Arize Phoenix",
@@ -2025,7 +2037,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 167,
+        "position": 168,
         "item": {
           "@type": "SoftwareApplication",
           "name": "DeerFlow",
@@ -2037,7 +2049,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 168,
+        "position": 169,
         "item": {
           "@type": "SoftwareApplication",
           "name": "gpt-researcher",
@@ -2049,7 +2061,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 169,
+        "position": 170,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AutoResearchClaw",
@@ -2061,7 +2073,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 170,
+        "position": 171,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MiroThinker",
@@ -2073,7 +2085,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 171,
+        "position": 172,
         "item": {
           "@type": "SoftwareApplication",
           "name": "openagents",
@@ -2085,7 +2097,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 172,
+        "position": 173,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Jev Social",
@@ -2097,7 +2109,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 173,
+        "position": 174,
         "item": {
           "@type": "SoftwareApplication",
           "name": "LiteLLM",
@@ -2109,7 +2121,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 174,
+        "position": 175,
         "item": {
           "@type": "SoftwareApplication",
           "name": "deepagents",
@@ -2121,7 +2133,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 175,
+        "position": 176,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Composio",
@@ -2133,7 +2145,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 176,
+        "position": 177,
         "item": {
           "@type": "SoftwareApplication",
           "name": "smolagents",
@@ -2145,7 +2157,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 177,
+        "position": 178,
         "item": {
           "@type": "SoftwareApplication",
           "name": "vercel/ai",
@@ -2157,7 +2169,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 178,
+        "position": 179,
         "item": {
           "@type": "SoftwareApplication",
           "name": "pydantic-ai",
@@ -2169,7 +2181,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 179,
+        "position": 180,
         "item": {
           "@type": "SoftwareApplication",
           "name": "E2B",
@@ -2181,7 +2193,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 180,
+        "position": 181,
         "item": {
           "@type": "SoftwareApplication",
           "name": "strands-agents",
@@ -2193,7 +2205,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 181,
+        "position": 182,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Steel",
@@ -2205,7 +2217,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 182,
+        "position": 183,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Cloudflare Agents",
@@ -2217,7 +2229,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 183,
+        "position": 184,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Agent Sandbox",
@@ -2229,7 +2241,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 184,
+        "position": 185,
         "item": {
           "@type": "SoftwareApplication",
           "name": "openai-agents-js",
@@ -2241,7 +2253,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 185,
+        "position": 186,
         "item": {
           "@type": "SoftwareApplication",
           "name": "open-harness",
@@ -2253,7 +2265,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 186,
+        "position": 187,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Community-curated agent lists",

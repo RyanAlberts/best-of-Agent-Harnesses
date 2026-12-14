@@ -613,6 +613,9 @@ PROJECTS: dict[str, list[Project]] = {
         Project("deja", "vshulcz/deja-vu",
                 "Memory layer built from the session transcripts that Claude Code, Codex, Cursor, and 39 other agents already write to disk, so recall starts with history from before it was installed. It wires recall into each **harness** the way that harness supports: hooks at session start, before an edit or command, and after a command fails, plus an MCP tool; local BM25 search in one Go binary, with credentials redacted as the index is built.",
                 "mostly simple (single Go binary, local index, hooks + MCP)"),
+        Project("ClickHouse Loom", "ClickHouse/loom",
+                "Self-hosted memory server that several coding agents share (Claude Code, Codex, Cursor, any MCP client). A lesson that names a function or file is linked to that code and flagged when the code moves or changes; the Claude Code and Codex plugins hook into each **harness** to show a file's lessons before an edit.",
+                "slightly complex (self-hosted server, code index + MCP)"),
     ],
     "evaluation": [
         Project("agent-qa", "vostride/agent-qa",
@@ -956,6 +959,7 @@ META: dict[str, tuple[int, str, str]] = {
     "getzep/graphiti": (33528, "https://github.com/getzep/graphiti#readme", "Temporal graph quickstart"),
     "gastownhall/beads": (29628, "https://github.com/gastownhall/beads#readme", "Project README"),
     "vshulcz/deja-vu": (1839, "https://github.com/vshulcz/deja-vu#readme", "Project README"),
+    "ClickHouse/loom": (323, "https://loom.clickhouse.com/docs/use-cases/memory-linked-to-code", "Memory linked to code guide"),
     # observability
     "langfuse/langfuse": (38562, "https://langfuse.com/docs", "Docs"),
     "mlflow/mlflow": (29217, "https://mlflow.org", "Docs"),
@@ -1428,6 +1432,7 @@ AXES: "dict[str, tuple[str, str]]" = {
     "getzep/graphiti": ("n/a", "n/a"),
     "gastownhall/beads": ("n/a", "n/a"),
     "vshulcz/deja-vu": ("n/a", "n/a"),
+    "ClickHouse/loom": ("n/a", "n/a"),
     # observability (tracing/eval-ops infra — no agent loop of their own)
     "langfuse/langfuse": ("n/a", "n/a"),
     "mlflow/mlflow": ("n/a", "n/a"),

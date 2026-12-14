@@ -9,7 +9,7 @@
     "feed_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/feed.json",
     "license": "CC-BY-SA-4.0",
     "stars_captured": "2026-12-13",
-    "project_count": 186,
+    "project_count": 187,
     "graveyard_count": 6,
     "tiers": [
       "super simple",
@@ -375,7 +375,7 @@
     {
       "kind": "derived",
       "q": "How many of these agent harnesses are open source?",
-      "a": "142 of 186 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.",
+      "a": "143 of 187 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.",
       "slug": "how-many-of-these-agent-harnesses-are-open-source"
     },
     {
@@ -422,7 +422,7 @@
     {
       "slug": "best-ai-agent-harnesses-2026",
       "title": "The best AI agent harnesses in 2026, ranked by category",
-      "summary": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 186 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-13, and the page regenerates with every refresh.",
+      "summary": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 187 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-13, and the page regenerates with every refresh.",
       "url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses/blob/main/comparisons/best-ai-agent-harnesses-2026.md",
       "raw_url": "https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses/main/comparisons/best-ai-agent-harnesses-2026.md"
     },
@@ -8216,6 +8216,38 @@
       "example": {
         "label": "Project README",
         "url": "https://github.com/vshulcz/deja-vu#readme"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
+      "name": "ClickHouse Loom",
+      "github_id": "ClickHouse/loom",
+      "url": "https://github.com/ClickHouse/loom",
+      "slug": "loom",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#loom",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/loom/",
+      "description": "Self-hosted memory server that several coding agents share (Claude Code, Codex, Cursor, any MCP client). A lesson that names a function or file is linked to that code and flagged when the code moves or changes; the Claude Code and Codex plugins hook into each **harness** to show a file's lessons before an edit.",
+      "category": "memory",
+      "category_title": "Memory and state",
+      "stars": 323,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (self-hosted server, code index + MCP)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "open-source",
+      "tags": [
+        "mcp",
+        "memory",
+        "local",
+        "ide"
+      ],
+      "example": {
+        "label": "Memory linked to code guide",
+        "url": "https://loom.clickhouse.com/docs/use-cases/memory-linked-to-code"
       },
       "deep_dive": null,
       "archived": null
