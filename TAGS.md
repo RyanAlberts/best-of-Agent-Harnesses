@@ -1,13 +1,13 @@
 <!-- markdownlint-disable -->
 # Tags — cross-reference
 
-_Auto-generated from `scripts/generate.py`. 186 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
+_Auto-generated from `scripts/generate.py`. 187 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
 
 Tag chips appear next to each project in [README.md](README.md). This page lists every tag once with the projects that carry it, grouped by category and sorted by GitHub stars within each category.
 
 ## All tags
 
-[`mcp`](#mcp) (39) · [`memory`](#memory) (44) · [`multi-agent`](#multi-agent) (36) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (13) · [`sandbox`](#sandbox) (34) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (5) · [`training`](#training) (5) · [`workflow`](#workflow) (13) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (32) · [`ide`](#ide) (17) · [`tui`](#tui) (7) · [`rust`](#rust) (8) · [`python`](#python) (88) · [`typescript`](#typescript) (53)
+[`mcp`](#mcp) (40) · [`memory`](#memory) (45) · [`multi-agent`](#multi-agent) (36) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (13) · [`sandbox`](#sandbox) (34) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (5) · [`training`](#training) (5) · [`workflow`](#workflow) (13) · [`typed`](#typed) (3) · [`local`](#local) (8) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (32) · [`ide`](#ide) (18) · [`tui`](#tui) (7) · [`rust`](#rust) (8) · [`python`](#python) (88) · [`typescript`](#typescript) (53)
 
 ---
 
@@ -71,6 +71,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 **Memory and state**
 
 - [deja](https://github.com/vshulcz/deja-vu) — ⭐1.8k — Memory layer built from the session transcripts that Claude Code, Codex, Cursor, and 39 other agents already write to disk, so recall starts with history from before it was installed. It wires recall into each **harness** the way that harness supports: hooks at session start, before an edit or command, and after a command fails, plus an MCP tool; local BM25 search in one Go binary, with credentials redacted as the index is built.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) — ⭐323 — Self-hosted memory server that several coding agents share (Claude Code, Codex, Cursor, any MCP client). A lesson that names a function or file is linked to that code and flagged when the code moves or changes; the Claude Code and Codex plugins hook into each **harness** to show a file's lessons before an edit.
 
 **Evaluation and benchmarking harnesses**
 
@@ -147,6 +148,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [cognee](https://github.com/topoteretes/cognee) — ⭐34k — Open-source memory layer for agents: an extract–cognify–load pipeline that turns your data into a queryable knowledge graph plus vector store, so agents recall facts and relationships across sessions instead of re-reading context.
 - [Graphiti (Zep)](https://github.com/getzep/graphiti) — ⭐33.5k — Zep's open-source memory engine: real-time temporal knowledge graphs that track how facts about users and entities change over time, so agents can answer "what was true when." The layer behind Zep's hosted memory platform.
 - [beads](https://github.com/gastownhall/beads) — ⭐29.6k — Portable persistent-memory layer for coding agents: tracks decisions and task state outside the harness's own context window so it survives session resets and model swaps.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) — ⭐323 — Self-hosted memory server that several coding agents share (Claude Code, Codex, Cursor, any MCP client). A lesson that names a function or file is linked to that code and flagged when the code moves or changes; the Claude Code and Codex plugins hook into each **harness** to show a file's lessons before an edit.
 
 **Evaluation and benchmarking harnesses**
 
@@ -539,6 +541,10 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 
 - [n8n](https://github.com/n8n-io/n8n) — ⭐214k — Fair-code workflow engine with 400+ nodes and native AI nodes; the self-hosted Zapier that actually does agents and LangChain.
 
+**Memory and state**
+
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) — ⭐323 — Self-hosted memory server that several coding agents share (Claude Code, Codex, Cursor, any MCP client). A lesson that names a function or file is linked to that code and flagged when the code moves or changes; the Claude Code and Codex plugins hook into each **harness** to show a file's lessons before an edit.
+
 **Libraries and SDKs**
 
 - [Steel](https://github.com/steel-dev/steel-browser) — ⭐8.1k — Open-source browser API for agents: cloud or self-hosted Chrome sessions with stealth, residential proxies, CAPTCHA solving, and persistent profiles. The only open-source core in the hosted browser-infrastructure lane (Browserbase and Hyperbrowser are closed).
@@ -670,6 +676,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 **Memory and state**
 
 - [deja](https://github.com/vshulcz/deja-vu) — ⭐1.8k — Memory layer built from the session transcripts that Claude Code, Codex, Cursor, and 39 other agents already write to disk, so recall starts with history from before it was installed. It wires recall into each **harness** the way that harness supports: hooks at session start, before an edit or command, and after a command fails, plus an MCP tool; local BM25 search in one Go binary, with credentials redacted as the index is built.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) — ⭐323 — Self-hosted memory server that several coding agents share (Claude Code, Codex, Cursor, any MCP client). A lesson that names a function or file is linked to that code and flagged when the code moves or changes; the Claude Code and Codex plugins hook into each **harness** to show a file's lessons before an edit.
 
 ---
 
