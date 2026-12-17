@@ -1,13 +1,13 @@
 <!-- markdownlint-disable -->
 # Tags — cross-reference
 
-_Auto-generated from `scripts/generate.py`. 186 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
+_Auto-generated from `scripts/generate.py`. 187 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
 
 Tag chips appear next to each project in [README.md](README.md). This page lists every tag once with the projects that carry it, grouped by category and sorted by GitHub stars within each category.
 
 ## All tags
 
-[`mcp`](#mcp) (39) · [`memory`](#memory) (44) · [`multi-agent`](#multi-agent) (36) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (13) · [`sandbox`](#sandbox) (34) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (5) · [`training`](#training) (5) · [`workflow`](#workflow) (13) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (32) · [`ide`](#ide) (17) · [`tui`](#tui) (7) · [`rust`](#rust) (8) · [`python`](#python) (88) · [`typescript`](#typescript) (53)
+[`mcp`](#mcp) (39) · [`memory`](#memory) (45) · [`multi-agent`](#multi-agent) (37) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (13) · [`sandbox`](#sandbox) (34) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (5) · [`training`](#training) (5) · [`workflow`](#workflow) (13) · [`typed`](#typed) (3) · [`local`](#local) (8) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (33) · [`ide`](#ide) (17) · [`tui`](#tui) (7) · [`rust`](#rust) (8) · [`python`](#python) (88) · [`typescript`](#typescript) (53)
 
 ---
 
@@ -118,6 +118,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [QM](https://github.com/yc-software/qm) — ⭐16.6k — Y Combinator's multiplayer agent **harness** for work, open-sourced from months of internal use: every person and room gets scoped memory, files, credentials, permissions, crons, web apps, and a durable sandbox; sessions, memory, and the work queue live in Postgres, sandboxes are a resource the agent reaches for rather than the place it lives, and Pi, OpenCode, Codex, or Claude Code can drive the same core. Slack and the web app are the shells.
 - [OpenHarness (HKUDS)](https://github.com/HKUDS/OpenHarness) — ⭐16.3k — Open agent harness with a built-in personal agent ("Ohmo") that runs across Feishu, Slack, Telegram, and Discord; core tool-use, skills, memory, multi-agent coordination with auto-compaction for multi-day sessions.
 - [Ouroboros (razzant)](https://github.com/razzant/ouroboros) — ⭐1.8k — Self-modifying personal agent that keeps its identity, durable memory, and history across tasks and restarts. The **harness** owns the agent loop, tool execution, and specialist-subagent coordination, and it changes its own code only through review gates, with restart checks and rollback kept in git history; the desktop app and headless CLI are interfaces to the same runtime.
+- [Mainplane](https://github.com/mainplane-ai/mainplane) — ⭐1.1k — Open-source agent **harness** and multi-machine workspace: bring your own Claude, Codex, or OpenCode Go subscriptions and your own machines. Any Mac, Windows, or Linux machine joins as a worker that agents can use, and they keep working when your laptop closes. One orchestrator bot per project hands work to subagents and keeps a dashboard, and all agents share memory and files on a drive mounted on every machine. The terminal UI, web UI, and phone are the shells.
 - [Talon](https://github.com/thefalconry/talon) — ⭐75 — Multi-platform personal agent living in Telegram, Discord, Teams, and the terminal. The **harness** is a pluggable-backend loop (Claude, Kilo, OpenCode, Codex, OpenAI Agents) with full MCP tool access and persistent background agents (Goals, Heartbeat, Dream); the chat apps are shells.
 
 **Frameworks**
@@ -187,6 +188,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [Eliza](https://github.com/elizaOS/eliza) — ⭐20k — Open "agentic operating system" (elizaOS): persistent multi-agent runtime with character files, a plugin ecosystem, and social/platform integrations — the harness behind a large share of autonomous social agents.
 - [OpenHarness (HKUDS)](https://github.com/HKUDS/OpenHarness) — ⭐16.3k — Open agent harness with a built-in personal agent ("Ohmo") that runs across Feishu, Slack, Telegram, and Discord; core tool-use, skills, memory, multi-agent coordination with auto-compaction for multi-day sessions.
 - [Ouroboros (razzant)](https://github.com/razzant/ouroboros) — ⭐1.8k — Self-modifying personal agent that keeps its identity, durable memory, and history across tasks and restarts. The **harness** owns the agent loop, tool execution, and specialist-subagent coordination, and it changes its own code only through review gates, with restart checks and rollback kept in git history; the desktop app and headless CLI are interfaces to the same runtime.
+- [Mainplane](https://github.com/mainplane-ai/mainplane) — ⭐1.1k — Open-source agent **harness** and multi-machine workspace: bring your own Claude, Codex, or OpenCode Go subscriptions and your own machines. Any Mac, Windows, or Linux machine joins as a worker that agents can use, and they keep working when your laptop closes. One orchestrator bot per project hands work to subagents and keeps a dashboard, and all agents share memory and files on a drive mounted on every machine. The terminal UI, web UI, and phone are the shells.
 
 **Frameworks**
 
@@ -534,6 +536,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 
 - [nanobot](https://github.com/HKUDS/nanobot) — ⭐50.7k — Ultra-lightweight, self-hosted personal agent framework: the **harness** is a Python daemon wiring tools, memory, and MCP into chat/webhook front ends (Telegram, Discord, web); minimal footprint alternative to heavier personal-runtime stacks.
 - [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) — ⭐21.7k — Stanford Hazy Research's local-first personal AI **harness**: on-device model inference (Ollama built in), agent execution, memory, and learning as shared primitives, with on-demand, scheduled, and continuous agents and evaluations that count energy, latency, and dollars alongside accuracy; a cloud model can tune the local configuration once so run time stays on your own hardware.
+- [Mainplane](https://github.com/mainplane-ai/mainplane) — ⭐1.1k — Open-source agent **harness** and multi-machine workspace: bring your own Claude, Codex, or OpenCode Go subscriptions and your own machines. Any Mac, Windows, or Linux machine joins as a worker that agents can use, and they keep working when your laptop closes. One orchestrator bot per project hands work to subagents and keeps a dashboard, and all agents share memory and files on a drive mounted on every machine. The terminal UI, web UI, and phone are the shells.
 
 **Frameworks**
 
@@ -609,6 +612,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 **Personal agent runtimes**
 
 - [Ouroboros (razzant)](https://github.com/razzant/ouroboros) — ⭐1.8k — Self-modifying personal agent that keeps its identity, durable memory, and history across tasks and restarts. The **harness** owns the agent loop, tool execution, and specialist-subagent coordination, and it changes its own code only through review gates, with restart checks and rollback kept in git history; the desktop app and headless CLI are interfaces to the same runtime.
+- [Mainplane](https://github.com/mainplane-ai/mainplane) — ⭐1.1k — Open-source agent **harness** and multi-machine workspace: bring your own Claude, Codex, or OpenCode Go subscriptions and your own machines. Any Mac, Windows, or Linux machine joins as a worker that agents can use, and they keep working when your laptop closes. One orchestrator bot per project hands work to subagents and keeps a dashboard, and all agents share memory and files on a drive mounted on every machine. The terminal UI, web UI, and phone are the shells.
 - [Talon](https://github.com/thefalconry/talon) — ⭐75 — Multi-platform personal agent living in Telegram, Discord, Teams, and the terminal. The **harness** is a pluggable-backend loop (Claude, Kilo, OpenCode, Codex, OpenAI Agents) with full MCP tool access and persistent background agents (Goals, Heartbeat, Dream); the chat apps are shells.
 
 **Multi-agent and orchestration**
