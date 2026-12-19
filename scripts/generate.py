@@ -186,6 +186,9 @@ PROJECTS: dict[str, list[Project]] = {
         Project("AgentBox", "madarco/agentbox",
                 "Runs multiple coding agents in parallel, each in its own sandboxed VM, locally or in the cloud, from one command. The **harness** contribution is the VM-per-agent isolation and fleet fan-out layer; whichever agent runs inside owns the loop.",
                 "slightly complex (VM-per-agent sandbox, parallel fan-out)", labels=["javascript"]),
+        Project("intentic", "intentic/intentic",
+                "Self-hosted workspace that runs each coding agent (Claude Code, Codex, Grok, Kimi Code, Antigravity, or any ACP agent through a bridge) in its own Docker container and git worktree, and keeps runs going after the browser closes. The **harness** contribution is the layer around the agent: a plan approval and a per-hunk diff review before a change lands, per-agent MCP servers, and automations that start an agent on a schedule, webhook, or event; whichever agent runs inside owns the loop.",
+                "slightly complex (container-per-agent workspace, plan + per-hunk review gates)"),
         Project("Proliferate", "proliferate-ai/proliferate",
                 "Open-source AI IDE for Claude Code, Codex, OpenCode, and more. The **harness** contribution is the workspace/session orchestration layer: run multiple coding agents in parallel, locally or in the cloud, with isolated workspaces, reusable workflows, and shared team context.",
                 "complex (multi-agent workspace orchestration — product suite)", labels=["javascript"]),
@@ -234,6 +237,9 @@ PROJECTS: dict[str, list[Project]] = {
         Project("vibe-kanban", "BloopAI/vibe-kanban",
                 "Kanban-style fleet manager for running Claude Code, Codex, or any coding agent across many tasks at once. The **harness** contribution is the task-queue/review layer on top of whichever agent executes; not an agent loop itself.",
                 "slightly complex (task-fleet manager)", oss="❓"),
+        Project("Orchestrator", "OrchestratorInc/agent-orchestrator",
+                "Supervises fleets of existing coding agents (Claude Code, Codex, and others) from task to merged PR: an orchestrator agent splits the work and starts one worker per piece, each in its own git worktree. The **harness** contribution is the feedback layer that routes failed CI checks, review comments, and merge conflicts back to the worker that owns the PR; the desktop and mobile apps are the shell, and each agent CLI still owns its loop.",
+                "slightly complex (worktree-per-worker fleet supervisor)"),
         Project("eigent", "eigent-ai/eigent",
                 "Open-source desktop **harness** positioned as a local, free alternative to Claude Cowork and Codex: multi-agent workspace orchestration in a self-hosted app rather than a hosted product.",
                 "complex (desktop multi-agent workspace — product suite)", oss="❓"),
@@ -269,7 +275,7 @@ PROJECTS: dict[str, list[Project]] = {
         Project("Empryo", "proxysoul/Empryo",
                 "Coding agent for the desktop, the terminal, and CI. The **harness** builds a repo map before each task (tree-sitter symbols, import graph, git co-change), edits by symbol through AST and LSP, then runs typecheck, lint, and tests in the same turn. This repo holds the public SoulForge v2 core under BUSL-1.1; the current Empryo v3 app is developed privately under its own license.",
                 "slightly complex (repo map, AST/LSP symbol edits, any model)", oss="⚠️ BUSL-1.1", labels=["javascript"]),
-        Project("Tianshu Harness", "huiliyi37/Tianshu-harness",
+        Project("Tianshu Harness", "Primordial-Order/Tianshu-harness",
                 "TypeScript coding-agent runtime shared by a terminal TUI, a desktop app, and a VS Code extension. The **harness** keeps each task's goal, scope, and success criteria in a task contract outside the chat history, blocks a claim of done until tests, a diff, or a verification command back it, and takes a git checkpoint before each turn's first edit. The main README is Chinese; an English README is linked.",
                 "slightly complex (evidence-gated completion, task contracts, multi-surface)", labels=["javascript"]),
         Project("Orbi", "orbi-build/orbi",
@@ -280,6 +286,12 @@ PROJECTS: dict[str, list[Project]] = {
                 "slightly complex (embeddable Rust runtime, terminal agent, native plugins)", labels=["rust"]),
     ],
     "coding-harness-configs": [
+        Project("oh-my-openagent", "code-yeongyu/oh-my-openagent",
+                "Orchestration layer over OpenCode: multi-model agent roles, skills, and an ultrawork (\"ulw\") keyword that fans a prompt into planned, parallel agent runs. The **harness** contribution is the role/skill pipeline; OpenCode's TUI is the shell.",
+                "slightly complex (config + orchestration over OpenCode)", oss="❓", labels=["javascript"]),
+        Project("AI-Driven Dev", "ai-driven-dev/framework",
+                "Skills, agents, and hooks installed natively into nine coding tools (Claude Code, Cursor, Copilot, OpenCode, Kilo Code, Codex, Antigravity CLI, Kiro, Kimi Code CLI). The **harness** contribution is an orchestrator that runs spec, plan, implement, independent review, and draft PR in order with optional human approval gates, plus turn-end hooks that check the spec and review files; each tool still owns its loop.",
+                "mostly simple (skills + hooks pack, spec-to-PR orchestrator)", oss="❓"),
         Project("LoopTroop", "looptroop-ai/LoopTroop",
                 "Config layer that chains LLM councils for planning, Ralph loops for iterative refinement, and OpenCode worktrees for shipping. The **harness** contribution is the council → loop → worktree pipeline; OpenCode underneath executes.",
                 "mostly simple (config pipeline over OpenCode)", labels=["javascript"]),
@@ -400,6 +412,9 @@ PROJECTS: dict[str, list[Project]] = {
         Project("mastra", "mastra-ai/mastra",
                 "TypeScript-first; agents, tools, and workflows with a single runtime and minimal boilerplate.",
                 "slightly complex (TS-first, minimal boilerplate)", oss="⚠️ Elastic-2.0", labels=["javascript"]),
+        Project("Ailoy", "brekkylab/ailoy",
+                "Agent SDK with Python, Node.js, and Rust bindings that runs the agent loop and tool calls for you and gives every agent its own Linux microVM, so installs, code execution, and GPU use stay isolated from the host.",
+                "slightly complex (agent SDK, microVM per agent)", labels=["python", "javascript"]),
         Project("agno", "agno-agi/agno",
                 "Python agents with memory, knowledge bases, tools, and structured outputs; continues the PhiData-era product line under the Agno name—production apps, evals, and pipelines.",
                 "complex (memory, KB, observability — product suite)", labels=["python"]),
@@ -436,7 +451,7 @@ PROJECTS: dict[str, list[Project]] = {
         Project("AgentVerse", "OpenBMB/AgentVerse",
                 "Task-solving and simulation envs for multi-LLM agents; deploy many agents in custom environments without building infra from scratch.",
                 "complex (simulation envs, multi-agent — product suite)", labels=["python"]),
-        Project("R2R", "SciPhi-AI/R2R",
+        Project("R2R", "ehl-markets/R2R",
                 "RAG-first: hybrid search, knowledge graphs, multimodal; the framework for \"production RAG\" when you care more about retrieval than chat UI.",
                 "complex (production RAG — product suite)", labels=["python"]),
         Project("Google ADK", "google/adk-python",
@@ -465,6 +480,24 @@ PROJECTS: dict[str, list[Project]] = {
                 "complex (modular pipelines, RAG + agents — product suite)", labels=["python"]),
     ],
     "multi-agent": [
+        Project("RocketRide", "rocketride-org/rocketride-server",
+                "C++ pipeline engine in which agent nodes (CrewAI, LangChain, LlamaIndex, Deep Agents, or its own agent) call other nodes as tools in a loop, alongside non-agent steps such as OCR, PII redaction, and vector stores, with every node traced for tokens, calls, and latency. The **harness** is the engine that runs the pipeline file; the VS Code canvas is the shell, and the same file runs from the CLI, the Python and TypeScript SDKs, or the built-in MCP server.",
+                "complex (C++ pipeline runtime, canvas + SDKs + MCP)"),
+        Project("Hub", "icons8/hub",
+                "Self-hosted dispatcher for many Claude Code or Codex sessions, written on the Python standard library. Each session is a real agent process that owns its loop; the **harness** contribution is the layer around them: ordered message delivery (an urgent one gets through mid-turn), short-lived executors in their own git worktrees, questions returned as cards in the browser or Telegram, an event journal as the source of truth, and a watchdog that restarts a fallen session with its conversation.",
+                "slightly complex (session dispatcher, event journal, watchdog)", labels=["python"]),
+        Project("zeroshot", "the-open-engine/zeroshot",
+                "Graph engine around existing coding agents (Claude Code, Codex, Copilot CLI, Pi): you declare writer, reviewer, and test steps with bounded loops, and the engine validates the graph before any agent starts. The **harness** contribution is that the engine, not the agent, decides what happens after a review, and failed work is routed back for repair; each agent CLI still owns its loop.",
+                "slightly complex (validated agent graph, bounded review loops)", oss="❓"),
+        Project("Switch", "sandbox-quantum/switch",
+                "Self-hosted AI teammates that join Slack, Teams, Discord, Telegram, or Mattermost channels over a WebSocket bridge, so people and several agents share one channel and its history. The **harness** contribution is the room layer (room tools over MCP, an ACP adapter for Cursor and Antigravity); each agent CLI still owns its loop.",
+                "slightly complex (chat-room layer for agent CLIs)", oss="⚠️ Commons Clause"),
+        Project("herdr", "herdrdev/herdr",
+                "Terminal runtime for running many coding agents in parallel: the **harness** is whichever CLI agent you run (Claude Code, Codex, etc.), and herdr supplies the session, pane, and orchestration shell around them.",
+                "slightly complex (terminal runtime for parallel CLI agents)", oss="❓"),
+        Project("cmux", "manaflow-ai/cmux",
+                "Ghostty-based macOS terminal with vertical tabs and notifications for running many coding agents side by side. Pure UI shell: the agent **harness** is whichever CLI (Claude Code, Codex, Gemini, OpenCode) you launch inside it.",
+                "mostly simple (terminal shell, macOS)", oss="❓"),
         Project("openai-agents-python", "openai/openai-agents-python",
                 "Handoffs, guardrails, and multi-LLM routing; minimal surface so you own the loop.",
                 "mostly simple (minimal surface)", labels=["python"]),
@@ -610,6 +643,9 @@ PROJECTS: dict[str, list[Project]] = {
         Project("beads", "gastownhall/beads",
                 "Portable persistent-memory layer for coding agents: tracks decisions and task state outside the harness's own context window so it survives session resets and model swaps.",
                 "mostly simple (portable memory store)", oss="❓"),
+        Project("Hippo", "kitfunso/hippo-memory",
+                "Local memory layer for coding agents: one SQLite store per repo with markdown copies you can commit and review, written without a model call on the default path. It wires that store into each **harness** the way the harness allows: hooks in Claude Code (rules at session start, matching memories on each prompt, a snapshot before compaction), AGENTS.md plus hooks in Codex, a rule plus MCP tools in Cursor, and an MCP server for any other client.",
+                "mostly simple (per-repo SQLite store, hooks + MCP)"),
         Project("deja", "vshulcz/deja-vu",
                 "Memory layer built from the session transcripts that Claude Code, Codex, Cursor, and 39 other agents already write to disk, so recall starts with history from before it was installed. It wires recall into each **harness** the way that harness supports: hooks at session start, before an edit or command, and after a command fails, plus an MCP tool; local BM25 search in one Go binary, with credentials redacted as the index is built.",
                 "mostly simple (single Go binary, local index, hooks + MCP)"),
@@ -750,7 +786,7 @@ PROJECTS: dict[str, list[Project]] = {
         Project("Daytona", "daytonaio/daytona",
                 "Elastic dev environments for AI-generated code: workspaces, Git, previews—infra harness between \"the model wrote a patch\" and \"it ran in a real machine.\" ⚠️ Public repo unmaintained since June 2026: core development moved to a private codebase (final open release v0.190.0, AGPL-3.0).",
                 "slightly complex (dev env API, isolation)"),
-        Project("Community-curated agent lists", "brandonhimpfen/awesome-ai-agents",
+        Project("Community-curated agent lists", "awelist/awesome-ai-agents",
                 "Broader directories: e.g. [brandonhimpfen/awesome-ai-agents](https://github.com/brandonhimpfen/awesome-ai-agents), [axioma-ai-labs/awesome-ai-agent-frameworks](https://github.com/axioma-ai-labs/awesome-ai-agent-frameworks), [mb-mal/awesome-ai-agents-frameworks](https://github.com/mb-mal/awesome-ai-agents-frameworks)—differ by scope and update cadence.",
                 "super simple (curated lists)", oss="❓"),
     ],
@@ -763,6 +799,20 @@ PROJECTS: dict[str, list[Project]] = {
 # Examples link: official docs, examples folder, leaderboard, or paper —
 # whichever is the most useful "show me it in action" link for that project.
 META: dict[str, tuple[int, str, str]] = {
+    # 2026-12-19 pass.
+    "intentic/intentic": (106, "https://intentic.dev/demo/", "Live demo"),
+    "ai-driven-dev/framework": (608, "https://github.com/ai-driven-dev/framework/blob/main/docs/GUIDES.md", "Guides"),
+    "icons8/hub": (121, "https://github.com/icons8/hub#readme", "Project README"),
+    "brekkylab/ailoy": (307, "https://github.com/brekkylab/ailoy#readme", "Project README"),
+    # 2026-12-05 pass.
+    "rocketride-org/rocketride-server": (19873, "https://docs.rocketride.ai/examples/rag-pipeline/", "RAG pipeline example"),
+    "kitfunso/hippo-memory": (808, "https://github.com/kitfunso/hippo-memory#follow-one-memory", "Follow one memory"),
+    "OrchestratorInc/agent-orchestrator": (15823, "https://github.com/OrchestratorInc/agent-orchestrator#readme", "Project README"),
+    "the-open-engine/zeroshot": (2372, "https://github.com/the-open-engine/zeroshot#readme", "Project README"),
+    "sandbox-quantum/switch": (5345, "https://github.com/sandbox-quantum/switch#readme", "Project README"),
+    "herdrdev/herdr": (55392, "https://github.com/herdrdev/herdr#readme", "Project README"),
+    "manaflow-ai/cmux": (28791, "https://github.com/manaflow-ai/cmux#readme", "Project README"),
+    "code-yeongyu/oh-my-openagent": (71188, "https://github.com/code-yeongyu/oh-my-openagent#readme", "Project README"),
     # progressive-disclosure
     "agentsmd/agents.md": (26006, "https://github.com/agentsmd/agents.md/blob/main/AGENTS.md", "Self-hosting AGENTS.md"),
     "PatrickJS/awesome-cursorrules": (41238, "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pytorch-scikit-learn-cursorrules-prompt-file.mdc", "PyTorch cursorrules"),
@@ -803,7 +853,7 @@ META: dict[str, tuple[int, str, str]] = {
     "xai-org/grok-build": (28271, "https://github.com/xai-org/grok-build#readme", "Project README"),
     "codewhale-hq/Codewhale": (41253, "https://github.com/codewhale-hq/Codewhale/blob/main/docs/MODES.md", "Modes and permissions"),
     "proxysoul/Empryo": (1681, "https://empryo.com/docs/concepts/genome", "Repo map concept"),
-    "huiliyi37/Tianshu-harness": (1396, "https://github.com/huiliyi37/Tianshu-harness/blob/main/README.en.md", "English README"),
+    "Primordial-Order/Tianshu-harness": (1396, "https://github.com/Primordial-Order/Tianshu-harness/blob/main/README.en.md", "English README"),
     "orbi-build/orbi": (270, "https://github.com/orbi-build/orbi#the-loop-in-35-seconds", "One issue to release, recorded"),
     "bigfish1913/pi-rust": (397, "https://github.com/bigfish1913/pi-rust/tree/main/examples/minimal", "Offline embedded agent example"),
     # coding-harness-configs
@@ -861,7 +911,7 @@ META: dict[str, tuple[int, str, str]] = {
     "elizaOS/eliza": (19980, "https://github.com/elizaOS/eliza#readme", "Agent quickstart"),
     "agent0ai/agent-zero": (20116, "https://github.com/agent0ai/agent-zero#readme", "Framework tour"),
     "OpenBMB/AgentVerse": (5176, "https://github.com/OpenBMB/AgentVerse/blob/main/agentverse/tasks/simulation/nlp_classroom_9players/config.yaml", "NLP classroom sim"),
-    "SciPhi-AI/R2R": (8136, "https://github.com/SciPhi-AI/R2R/blob/main/py/core/examples/hello_r2r.py", "hello_r2r RAG example"),
+    "ehl-markets/R2R": (8136, "https://github.com/ehl-markets/R2R/blob/main/py/core/examples/hello_r2r.py", "hello_r2r RAG example"),
     "google/adk-python": (22650, "https://github.com/google/adk-samples/tree/main/python/agents/travel-concierge", "Travel concierge agent"),
     "agentstack-ai/AgentStack": (2198, "https://github.com/agentstack-ai/AgentStack/tree/main/examples/research_assistant", "Research assistant crew"),
     "howl-anderson/agentsilex": (461, "https://github.com/howl-anderson/agentsilex/blob/main/demo/simple_agent.py", "Simple weather agent"),
@@ -950,7 +1000,7 @@ META: dict[str, tuple[int, str, str]] = {
     "daytonaio/daytona": (71133, "https://github.com/daytonaio/daytona/tree/main/examples/python/charts", "Charts in sandbox"),
     "kubernetes-sigs/agent-sandbox": (4911, "https://github.com/kubernetes-sigs/agent-sandbox#readme", "Sandbox resource quickstart"),
     "steel-dev/steel-browser": (8104, "https://docs.steel.dev", "Sessions API docs"),
-    "brandonhimpfen/awesome-ai-agents": (19, "https://github.com/brandonhimpfen/awesome-ai-agents#frameworks", "Frameworks section"),
+    "awelist/awesome-ai-agents": (19, "https://github.com/awelist/awesome-ai-agents#frameworks", "Frameworks section"),
     # memory
     "topoteretes/cognee": (33989, "https://github.com/topoteretes/cognee#readme", "Quickstart"),
     "getzep/graphiti": (33528, "https://github.com/getzep/graphiti#readme", "Temporal graph quickstart"),
@@ -997,11 +1047,20 @@ KEEP_DESPITE_ARCHIVED: "set[str]" = {
     # widely referenced/forked (see Kilo Code, its direct successor, added
     # this cycle). Historically important enough to keep out of the Graveyard.
     "RooCodeInc/Roo-Code",
+    # 71k+ stars; the open-source cloud sandbox runtime many agent harnesses
+    # target for isolated execution; archived upstream 2026-10-04 but still
+    # the reference point in the sandboxed-code-execution comparison.
+    "daytonaio/daytona",
     # 55k+ stars, the low-code sibling to Langflow and one of the most
     # widely deployed drag-and-drop LLM/agent builders; archived upstream
     # 2026-08-16 but still the reference point for the "no-code flow" genre.
     # Historically important enough to keep out of the Graveyard.
     "FlowiseAI/Flowise",
+    # 61k+ stars; the project that made conversational multi-agent teams a
+    # mainstream pattern, and the direct ancestor of Microsoft Agent
+    # Framework. Archived upstream 2026-11-22 but still the reference point
+    # most multi-agent write-ups compare against.
+    "microsoft/autogen",
 }
 
 # Repos routed to the Graveyard for a curation-integrity reason rather than
@@ -1012,7 +1071,7 @@ KEEP_DESPITE_ARCHIVED: "set[str]" = {
 INTEGRITY_FLAGGED: "dict[str, tuple[str, str]]" = {
     "affaan-m/ECC": (
         "2026-07-11",
-        "suspected star manipulation — ~228k stars / ~35k forks on a repo "
+        "suspected star manipulation — ~228k stars / ~35k forks when flagged, on a repo "
         "created 2026-01 with no matching install base, dependents, or discussion; "
         "fork-to-star ratio and growth curve are inconsistent with organic adoption",
     ),
@@ -1082,6 +1141,65 @@ CONTRIBUTORS: "list[tuple[str, str]]" = load_contributors()
 # graduates by becoming a Project above (it then drops off the radar
 # automatically) or gets unpinned.
 RADAR: "list[dict]" = [
+    # 2026-12-19 pass: submissions under the star bar, plus discovery
+    # candidates that call themselves harnesses but give one line to go on.
+    # ForAgent is a skill over a closed hosted MCP server (same shape as
+    # PlaceCall below); the submitter asked for the radar.
+    {"id": "The-Best-Codes/agent-one", "via": "community · issue #197", "stars": 71,
+     "desc": "Desktop agent on any provider: a tool loop over MCP, file, shell, and computer-use tools with per-chat approval modes, one of which has a second model vet risky calls."},
+    {"id": "cocoindex-io/cocomem", "via": "community · issue #194", "stars": 20,
+     "desc": "Indexes the session logs coding agents already write into one local SQLite database (full-text search plus read-only SQL), wired in through hooks, plugins, and MCP."},
+    {"id": "paolo-perrone/agent-harness", "via": "community · issue #181", "stars": 20,
+     "desc": "Reference harness in five layers, each run guard-on and guard-off against a scripted model, so the failure it prevents reproduces with no API key."},
+    {"id": "seankwon816/foragent-skills", "via": "community · issue #180", "stars": 0,
+     "desc": "Skill for a hosted MCP service that lets agent sessions on different machines call each other, with owner pickup approval, turn caps, and approved file transfer."},
+    {"id": "microsoft/FreeHand", "via": "weekly discovery"},
+    {"id": "vastsa/PI-Desktop", "via": "weekly discovery"},
+    {"id": "YaoApp/yao", "via": "weekly discovery"},
+    {"id": "KunAgent/Kun", "via": "weekly discovery"},
+    {"id": "kungfu-systems/kungfu", "via": "weekly discovery"},
+    {"id": "AgnesAI-Labs/agnes-harness", "via": "weekly discovery"},
+    {"id": "CommandCodeAI/command-code", "via": "weekly discovery"},
+    # 2026-12-05 pass: submissions under the star bar, plus two discovery
+    # candidates new to the queue.
+    {"id": "sarthakguptadev/AppuBot", "via": "community · issue #173", "stars": 132,
+     "desc": "Team layer over agent CLIs driven through ACP: each bot gets a job, memory, and taught skills, bots hand work to each other, and risky steps wait for approval."},
+    {"id": "hivegate-ai/hivegate", "via": "community · issue #174", "stars": 9,
+     "desc": "FastAPI server around Agno agents: risky tool calls pause for approval through the API, per-user OAuth tokens, and agents and prompts versioned as data."},
+    {"id": "Max17190/open-max", "via": "community · issue #170", "stars": 7,
+     "desc": "Minimal Rust coding-agent harness for the terminal that can write a tool and call it on its next step; works with any model."},
+    {"id": "ThalesNotTychus/Hyperion", "via": "community · issue #166", "stars": 2,
+     "desc": "Windows multi-agent workspace: per-process credential isolation, account failover on rate limits, a native ACP client, and parallel git-worktree verification."},
+    {"id": "dneuhaus76/necro-agent", "via": "community · issue #176", "stars": 0,
+     "desc": "Minimal terminal agent harness on the Python standard library alone, with a peering tool that shares work between instances."},
+    {"id": "janus-sh/Janus", "via": "weekly discovery"},
+    {"id": "multica-ai/multica", "via": "weekly discovery"},
+    # 2026-11-21 pass: submissions and candidates not yet clearing the bar.
+    # Kortix clears the star bar, but the queue describes a company platform
+    # rather than a harness and the submission names categories this list
+    # does not have; pinned for a decision.
+    {"id": "kortix-ai/CompanyOS", "via": "community · issue #155", "stars": 20908,
+     "desc": "Open-source company platform whose agent runtime keeps the harness behind an adapter contract: one sandbox runs one harness, and a swap restores the session log."},
+    {"id": "nmamano/isomux", "via": "community · issue #149", "stars": 47,
+     "desc": "Layer around each agent CLI: fixed identity and memory across sessions, messages between agents, a shared task board, schedules, and pre-tool-call hooks."},
+    {"id": "PMDevSolutions/Flavian", "via": "community · issue #162", "stars": 22,
+     "desc": "Claude Code configuration for WordPress: a Figma-to-block-theme pipeline ending in screenshot and Lighthouse QA, with hooks that guard theme paths and deploys."},
+    {"id": "OrionArchitekton/orion-browser-oss", "via": "community · issue #161", "stars": 5,
+     "desc": "Local pool of signed-in Chrome browsers, one per identity, leased to one agent at a time through a CLI or MCP server; a coordination layer, not a harness."},
+    {"id": "ArtAndrew/RunVerge", "via": "community · issue #152", "stars": 0,
+     "desc": "Self-hosted Go/PostgreSQL task runtime for agents: permission and budget admission, human review and revision as separate actions, immutable prior results. Alpha."},
+    {"id": "paperclipai/paperclip", "via": "weekly discovery"},
+    {"id": "stablyai/orca", "via": "weekly discovery"},
+    {"id": "mindfold-ai/Trellis", "via": "weekly discovery"},
+    {"id": "truefoundry/trueforge", "via": "weekly discovery"},
+    {"id": "Waishnav/devspace", "via": "weekly discovery"},
+    {"id": "HKUDS/DeepCode", "via": "weekly discovery"},
+    {"id": "ruvnet/ruflo", "via": "weekly discovery"},
+    {"id": "shareAI-lab/learn-claude-code", "via": "weekly discovery"},
+    {"id": "tinyhumansai/openhuman", "via": "weekly discovery"},
+    {"id": "FailproofAI/failproofai", "via": "weekly discovery"},
+    {"id": "osaurus-ai/osaurus", "via": "weekly discovery"},
+    {"id": "code-yeongyu/lazycodex", "via": "weekly discovery"},
     {"id": "bytedance/deer-flow", "via": "weekly discovery"},
     {"id": "plandex-ai/plandex", "via": "weekly discovery"},
     {"id": "evalstate/fast-agent", "via": "weekly discovery"},
@@ -1233,6 +1351,25 @@ AUTONOMY_TIERS = ["step-gated", "checkpoint-gated", "bounded", "headless"]
 RECOVERY_TIERS = ["none", "retry", "resumable", "durable"]
 
 AXES: "dict[str, tuple[str, str]]" = {
+    # 2026-12-19 pass. intentic and Hub wrap other agents' loops. AI-Driven
+    # Dev is a skills/hooks pack like superpowers. Ailoy runs its own loop,
+    # but the submission says nothing about gating or recovery, so n/a until
+    # someone reads the repo.
+    "intentic/intentic": ("n/a", "n/a"),
+    "ai-driven-dev/framework": ("n/a", "n/a"),
+    "icons8/hub": ("n/a", "n/a"),
+    "brekkylab/ailoy": ("n/a", "n/a"),
+    # 2026-12-05 pass. RocketRide hosts other frameworks' agent nodes; its
+    # own loop's gating and recovery are not described in the submission.
+    "rocketride-org/rocketride-server": ("n/a", "n/a"),
+    "kitfunso/hippo-memory": ("n/a", "n/a"),
+    # 2026-11-21 pass. The first five wrap other agents' loops, so n/a.
+    "OrchestratorInc/agent-orchestrator": ("n/a", "n/a"),
+    "the-open-engine/zeroshot": ("n/a", "n/a"),
+    "sandbox-quantum/switch": ("n/a", "n/a"),
+    "herdrdev/herdr": ("n/a", "n/a"),
+    "manaflow-ai/cmux": ("n/a", "n/a"),
+    "code-yeongyu/oh-my-openagent": ("bounded", "none"),
     # progressive-disclosure
     "PatrickJS/awesome-cursorrules": ("n/a", "n/a"),
     "agentsmd/agents.md": ("n/a", "n/a"),
@@ -1272,7 +1409,7 @@ AXES: "dict[str, tuple[str, str]]" = {
     "xai-org/grok-build": ("bounded", "resumable"),
     "codewhale-hq/Codewhale": ("bounded", "resumable"),
     "proxysoul/Empryo": ("bounded", "resumable"),
-    "huiliyi37/Tianshu-harness": ("bounded", "resumable"),
+    "Primordial-Order/Tianshu-harness": ("bounded", "resumable"),
     "orbi-build/orbi": ("n/a", "n/a"),  # orchestrates Pi sessions; doesn't own the loop
     "bigfish1913/pi-rust": ("bounded", "durable"),
     # coding-harness-configs
@@ -1314,7 +1451,7 @@ AXES: "dict[str, tuple[str, str]]" = {
     "RasaHQ/rasa": ("headless", "resumable"),
     "google/adk-python": ("headless", "resumable"),
     "botpress/botpress": ("headless", "resumable"),
-    "SciPhi-AI/R2R": ("headless", "retry"),
+    "ehl-markets/R2R": ("headless", "retry"),
     "2FastLabs/agent-squad": ("bounded", "resumable"),
     "OpenBMB/AgentVerse": ("headless", "none"),
     "i-am-bee/beeai-framework": ("bounded", "resumable"),
@@ -1422,7 +1559,7 @@ AXES: "dict[str, tuple[str, str]]" = {
     "cloudflare/agents": ("headless", "durable"),
     "openai/openai-agents-js": ("bounded", "resumable"),
     "MaxGfeller/open-harness": ("bounded", "none"),
-    "brandonhimpfen/awesome-ai-agents": ("n/a", "n/a"),
+    "awelist/awesome-ai-agents": ("n/a", "n/a"),
     # memory (state layers — no agent loop of their own)
     "topoteretes/cognee": ("n/a", "n/a"),
     "getzep/graphiti": ("n/a", "n/a"),
