@@ -9,8 +9,8 @@
     "feed_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/feed.json",
     "license": "CC-BY-SA-4.0",
     "stars_captured": "2026-12-13",
-    "project_count": 186,
-    "graveyard_count": 6,
+    "project_count": 200,
+    "graveyard_count": 4,
     "tiers": [
       "super simple",
       "mostly simple",
@@ -375,7 +375,7 @@
     {
       "kind": "derived",
       "q": "How many of these agent harnesses are open source?",
-      "a": "142 of 186 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.",
+      "a": "150 of 200 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.",
       "slug": "how-many-of-these-agent-harnesses-are-open-source"
     },
     {
@@ -422,7 +422,7 @@
     {
       "slug": "best-ai-agent-harnesses-2026",
       "title": "The best AI agent harnesses in 2026, ranked by category",
-      "summary": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 186 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-13, and the page regenerates with every refresh.",
+      "summary": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 200 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-13, and the page regenerates with every refresh.",
       "url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses/blob/main/comparisons/best-ai-agent-harnesses-2026.md",
       "raw_url": "https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses/main/comparisons/best-ai-agent-harnesses-2026.md"
     },
@@ -2810,6 +2810,35 @@
       "archived": null
     },
     {
+      "name": "Orchestrator",
+      "github_id": "OrchestratorInc/agent-orchestrator",
+      "url": "https://github.com/OrchestratorInc/agent-orchestrator",
+      "slug": "agent-orchestrator",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#agent-orchestrator",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-orchestrator/",
+      "description": "Supervises fleets of existing coding agents (Claude Code, Codex, and others) from task to merged PR: an orchestrator agent splits the work and starts one worker per piece, each in its own git worktree. The **harness** contribution is the feedback layer that routes failed CI checks, review comments, and merge conflicts back to the worker that owns the PR; the desktop and mobile apps are the shell, and each agent CLI still owns its loop.",
+      "category": "coding-agent-products",
+      "category_title": "Coding agent products (IDEs, CLIs, full suites)",
+      "stars": 15823,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (worktree-per-worker fleet supervisor)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "open-source",
+      "tags": [
+        "cli"
+      ],
+      "example": {
+        "label": "Project README",
+        "url": "https://github.com/OrchestratorInc/agent-orchestrator#readme"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
       "name": "Empryo",
       "github_id": "proxysoul/Empryo",
       "url": "https://github.com/proxysoul/Empryo",
@@ -2842,8 +2871,8 @@
     },
     {
       "name": "Tianshu Harness",
-      "github_id": "huiliyi37/Tianshu-harness",
-      "url": "https://github.com/huiliyi37/Tianshu-harness",
+      "github_id": "Primordial-Order/Tianshu-harness",
+      "url": "https://github.com/Primordial-Order/Tianshu-harness",
       "slug": "tianshu-harness",
       "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#tianshu-harness",
       "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/tianshu-harness/",
@@ -2867,7 +2896,7 @@
       ],
       "example": {
         "label": "English README",
-        "url": "https://github.com/huiliyi37/Tianshu-harness/blob/main/README.en.md"
+        "url": "https://github.com/Primordial-Order/Tianshu-harness/blob/main/README.en.md"
       },
       "deep_dive": null,
       "archived": null
@@ -3125,6 +3154,37 @@
       "archived": null
     },
     {
+      "name": "intentic",
+      "github_id": "intentic/intentic",
+      "url": "https://github.com/intentic/intentic",
+      "slug": "intentic",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#intentic",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/intentic/",
+      "description": "Self-hosted workspace that runs each coding agent (Claude Code, Codex, Grok, Kimi Code, Antigravity, or any ACP agent through a bridge) in its own Docker container and git worktree, and keeps runs going after the browser closes. The **harness** contribution is the layer around the agent: a plan approval and a per-hunk diff review before a change lands, per-agent MCP servers, and automations that start an agent on a schedule, webhook, or event; whichever agent runs inside owns the loop.",
+      "category": "coding-agent-products",
+      "category_title": "Coding agent products (IDEs, CLIs, full suites)",
+      "stars": 106,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (container-per-agent workspace, plan + per-hunk review gates)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "open-source",
+      "tags": [
+        "mcp",
+        "browser",
+        "sandbox"
+      ],
+      "example": {
+        "label": "Live demo",
+        "url": "https://intentic.dev/demo/"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
       "name": "YYLO",
       "github_id": "yylo-dev/yylo",
       "url": "https://github.com/yylo-dev/yylo",
@@ -3363,6 +3423,36 @@
       "example": {
         "label": "Project README",
         "url": "https://github.com/addyosmani/agent-skills#readme"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
+      "name": "oh-my-openagent",
+      "github_id": "code-yeongyu/oh-my-openagent",
+      "url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "slug": "oh-my-openagent",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#oh-my-openagent",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/oh-my-openagent/",
+      "description": "Orchestration layer over OpenCode: multi-model agent roles, skills, and an ultrawork (\"ulw\") keyword that fans a prompt into planned, parallel agent runs. The **harness** contribution is the role/skill pipeline; OpenCode's TUI is the shell.",
+      "category": "coding-harness-configs",
+      "category_title": "Coding harness configs and SDKs",
+      "stars": 71188,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (config + orchestration over OpenCode)",
+      "autonomy": "bounded",
+      "autonomy_rank": 3,
+      "recovery": "none",
+      "recovery_rank": 1,
+      "license_signal": "unknown",
+      "tags": [
+        "tui",
+        "typescript"
+      ],
+      "example": {
+        "label": "Project README",
+        "url": "https://github.com/code-yeongyu/oh-my-openagent#readme"
       },
       "deep_dive": null,
       "archived": null
@@ -3886,6 +3976,36 @@
       "example": {
         "label": "Project README",
         "url": "https://github.com/stanford-iris-lab/meta-harness#readme"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
+      "name": "AI-Driven Dev",
+      "github_id": "ai-driven-dev/framework",
+      "url": "https://github.com/ai-driven-dev/framework",
+      "slug": "framework",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#framework",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/framework/",
+      "description": "Skills, agents, and hooks installed natively into nine coding tools (Claude Code, Cursor, Copilot, OpenCode, Kilo Code, Codex, Antigravity CLI, Kiro, Kimi Code CLI). The **harness** contribution is an orchestrator that runs spec, plan, implement, independent review, and draft PR in order with optional human approval gates, plus turn-end hooks that check the spec and review files; each tool still owns its loop.",
+      "category": "coding-harness-configs",
+      "category_title": "Coding harness configs and SDKs",
+      "stars": 608,
+      "tier": "mostly simple",
+      "tier_rank": 2,
+      "axis": "mostly simple (skills + hooks pack, spec-to-PR orchestrator)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "unknown",
+      "tags": [
+        "cli",
+        "ide"
+      ],
+      "example": {
+        "label": "Guides",
+        "url": "https://github.com/ai-driven-dev/framework/blob/main/docs/GUIDES.md"
       },
       "deep_dive": null,
       "archived": null
@@ -5885,8 +6005,8 @@
     },
     {
       "name": "R2R",
-      "github_id": "SciPhi-AI/R2R",
-      "url": "https://github.com/SciPhi-AI/R2R",
+      "github_id": "ehl-markets/R2R",
+      "url": "https://github.com/ehl-markets/R2R",
       "slug": "r2r",
       "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#r2r",
       "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/r2r/",
@@ -5910,7 +6030,7 @@
       ],
       "example": {
         "label": "hello_r2r RAG example",
-        "url": "https://github.com/SciPhi-AI/R2R/blob/main/py/core/examples/hello_r2r.py"
+        "url": "https://github.com/ehl-markets/R2R/blob/main/py/core/examples/hello_r2r.py"
       },
       "deep_dive": {
         "researched": "2026-07-19",
@@ -6314,6 +6434,38 @@
       "archived": null
     },
     {
+      "name": "Ailoy",
+      "github_id": "brekkylab/ailoy",
+      "url": "https://github.com/brekkylab/ailoy",
+      "slug": "ailoy",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#ailoy",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/ailoy/",
+      "description": "Agent SDK with Python, Node.js, and Rust bindings that runs the agent loop and tool calls for you and gives every agent its own Linux microVM, so installs, code execution, and GPU use stay isolated from the host.",
+      "category": "frameworks",
+      "category_title": "Frameworks",
+      "stars": 307,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (agent SDK, microVM per agent)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "open-source",
+      "tags": [
+        "sandbox",
+        "rust",
+        "python",
+        "typescript"
+      ],
+      "example": {
+        "label": "Project README",
+        "url": "https://github.com/brekkylab/ailoy#readme"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
       "name": "SuperAgentX",
       "github_id": "superagentxai/superagentx",
       "url": "https://github.com/superagentxai/superagentx",
@@ -6436,6 +6588,68 @@
         }
       },
       "archived": null
+    },
+    {
+      "name": "autogen",
+      "github_id": "microsoft/autogen",
+      "url": "https://github.com/microsoft/autogen",
+      "slug": "autogen",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#autogen",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/autogen/",
+      "description": "Conversable agents and group chats; code execution and human-in-the-loop; Microsoft origin, AG2 ecosystem. ⚠️ In maintenance mode since late 2025: no new features, and Microsoft directs new users to Agent Framework.",
+      "category": "multi-agent",
+      "category_title": "Multi-agent and orchestration",
+      "stars": 62000,
+      "tier": "complex",
+      "tier_rank": 4,
+      "axis": "complex (group chat, code exec, AG2 — product suite)",
+      "autonomy": "bounded",
+      "autonomy_rank": 3,
+      "recovery": "resumable",
+      "recovery_rank": 3,
+      "license_signal": "open-source",
+      "tags": [
+        "multi-agent",
+        "python"
+      ],
+      "example": {
+        "label": "Distributed group chat",
+        "url": "https://github.com/microsoft/autogen/tree/main/python/samples/core_distributed-group-chat"
+      },
+      "deep_dive": {
+        "researched": "2026-07-19",
+        "tooling_sandboxing": {
+          "rating": "strong",
+          "rank": 3,
+          "detail": "DockerCommandLineCodeExecutor (autogen-ext[docker]) creates a Docker container and runs all generated code/shell commands inside it, and is the documented recommendation for production over the host-executing LocalCommandLineCodeExecutor.",
+          "evidence": "https://microsoft.github.io/autogen/stable//user-guide/core-user-guide/components/command-line-code-executors.html"
+        },
+        "context_memory": {
+          "rating": "strong",
+          "rank": 3,
+          "detail": "ChromaDBVectorMemory persists agent memory to a local folder (persistence_path/PersistentChromaDBVectorMemoryConfig) or a remote ChromaDB server, retrievable by similarity across sessions, in addition to in-process ListMemory.",
+          "evidence": "https://microsoft.github.io/autogen/dev//reference/python/autogen_ext.memory.chromadb.html"
+        },
+        "lifecycle_hooks": {
+          "rating": "full",
+          "rank": 3,
+          "detail": "The core-user-guide's Intervention Handler implements on_send to catch FunctionCall messages between the tool-use agent and tool executor and, on user denial, raises a ToolException that prevents the tool from ever executing -- a genuine pre-execution veto, not just logging.",
+          "evidence": "https://microsoft.github.io/autogen/stable//user-guide/core-user-guide/cookbook/tool-use-with-intervention.html"
+        },
+        "prompt_optimization": {
+          "rating": "configurable",
+          "rank": 2,
+          "detail": "Agents take a first-class system_message parameter for custom instructions (e.g. system_message='You are a math expert'); no automatic prompt-tuning loop is documented.",
+          "evidence": "https://raw.githubusercontent.com/microsoft/autogen/main/README.md"
+        },
+        "build_vs_buy": {
+          "tier": 2,
+          "label": "blueprint",
+          "detail": "Self-hosted, pip-installed multi-agent conversation framework (group chats, code execution, human-in-the-loop) you configure and run locally; the README itself states AutoGen is 'now in maintenance mode' with Microsoft Agent Framework recommended for new projects, and AutoGen Studio is a local no-code GUI, not a managed cloud service.",
+          "evidence": "https://raw.githubusercontent.com/microsoft/autogen/main/README.md"
+        }
+      },
+      "archived": "2026-11-22"
     },
     {
       "name": "crewAI",
@@ -6561,6 +6775,35 @@
       "archived": null
     },
     {
+      "name": "herdr",
+      "github_id": "herdrdev/herdr",
+      "url": "https://github.com/herdrdev/herdr",
+      "slug": "herdr",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#herdr",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/herdr/",
+      "description": "Terminal runtime for running many coding agents in parallel: the **harness** is whichever CLI agent you run (Claude Code, Codex, etc.), and herdr supplies the session, pane, and orchestration shell around them.",
+      "category": "multi-agent",
+      "category_title": "Multi-agent and orchestration",
+      "stars": 55392,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (terminal runtime for parallel CLI agents)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "unknown",
+      "tags": [
+        "cli"
+      ],
+      "example": {
+        "label": "Project README",
+        "url": "https://github.com/herdrdev/herdr#readme"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
       "name": "ChatDev",
       "github_id": "OpenBMB/ChatDev",
       "url": "https://github.com/OpenBMB/ChatDev",
@@ -6680,6 +6923,68 @@
           "evidence": "https://raw.githubusercontent.com/openai/openai-agents-python/main/README.md"
         }
       },
+      "archived": null
+    },
+    {
+      "name": "cmux",
+      "github_id": "manaflow-ai/cmux",
+      "url": "https://github.com/manaflow-ai/cmux",
+      "slug": "cmux",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#cmux",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/cmux/",
+      "description": "Ghostty-based macOS terminal with vertical tabs and notifications for running many coding agents side by side. Pure UI shell: the agent **harness** is whichever CLI (Claude Code, Codex, Gemini, OpenCode) you launch inside it.",
+      "category": "multi-agent",
+      "category_title": "Multi-agent and orchestration",
+      "stars": 28791,
+      "tier": "mostly simple",
+      "tier_rank": 2,
+      "axis": "mostly simple (terminal shell, macOS)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "unknown",
+      "tags": [
+        "cli"
+      ],
+      "example": {
+        "label": "Project README",
+        "url": "https://github.com/manaflow-ai/cmux#readme"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
+      "name": "RocketRide",
+      "github_id": "rocketride-org/rocketride-server",
+      "url": "https://github.com/rocketride-org/rocketride-server",
+      "slug": "rocketride-server",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#rocketride-server",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/rocketride-server/",
+      "description": "C++ pipeline engine in which agent nodes (CrewAI, LangChain, LlamaIndex, Deep Agents, or its own agent) call other nodes as tools in a loop, alongside non-agent steps such as OCR, PII redaction, and vector stores, with every node traced for tokens, calls, and latency. The **harness** is the engine that runs the pipeline file; the VS Code canvas is the shell, and the same file runs from the CLI, the Python and TypeScript SDKs, or the built-in MCP server.",
+      "category": "multi-agent",
+      "category_title": "Multi-agent and orchestration",
+      "stars": 19873,
+      "tier": "complex",
+      "tier_rank": 4,
+      "axis": "complex (C++ pipeline runtime, canvas + SDKs + MCP)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "open-source",
+      "tags": [
+        "mcp",
+        "cli",
+        "ide",
+        "python",
+        "typescript"
+      ],
+      "example": {
+        "label": "RAG pipeline example",
+        "url": "https://docs.rocketride.ai/examples/rag-pipeline/"
+      },
+      "deep_dive": null,
       "archived": null
     },
     {
@@ -6934,6 +7239,37 @@
       "archived": null
     },
     {
+      "name": "Switch",
+      "github_id": "sandbox-quantum/switch",
+      "url": "https://github.com/sandbox-quantum/switch",
+      "slug": "switch",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#switch",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/switch/",
+      "description": "Self-hosted AI teammates that join Slack, Teams, Discord, Telegram, or Mattermost channels over a WebSocket bridge, so people and several agents share one channel and its history. The **harness** contribution is the room layer (room tools over MCP, an ACP adapter for Cursor and Antigravity); each agent CLI still owns its loop.",
+      "category": "multi-agent",
+      "category_title": "Multi-agent and orchestration",
+      "stars": 5345,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (chat-room layer for agent CLIs)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "restricted (Commons Clause)",
+      "tags": [
+        "mcp",
+        "cli",
+        "ide"
+      ],
+      "example": {
+        "label": "Project README",
+        "url": "https://github.com/sandbox-quantum/switch#readme"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
       "name": "AG2",
       "github_id": "ag2ai/ag2",
       "url": "https://github.com/ag2ai/ag2",
@@ -7021,6 +7357,36 @@
       "example": {
         "label": "Product tour",
         "url": "https://agentteams.live/"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
+      "name": "zeroshot",
+      "github_id": "the-open-engine/zeroshot",
+      "url": "https://github.com/the-open-engine/zeroshot",
+      "slug": "zeroshot",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#zeroshot",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/zeroshot/",
+      "description": "Graph engine around existing coding agents (Claude Code, Codex, Copilot CLI, Pi): you declare writer, reviewer, and test steps with bounded loops, and the engine validates the graph before any agent starts. The **harness** contribution is that the engine, not the agent, decides what happens after a review, and failed work is routed back for repair; each agent CLI still owns its loop.",
+      "category": "multi-agent",
+      "category_title": "Multi-agent and orchestration",
+      "stars": 2372,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (validated agent graph, bounded review loops)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "unknown",
+      "tags": [
+        "workflow",
+        "cli"
+      ],
+      "example": {
+        "label": "Project README",
+        "url": "https://github.com/the-open-engine/zeroshot#readme"
       },
       "deep_dive": null,
       "archived": null
@@ -7303,6 +7669,37 @@
       "example": {
         "label": "Loop types",
         "url": "https://graphcode.app/#loops"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
+      "name": "Hub",
+      "github_id": "icons8/hub",
+      "url": "https://github.com/icons8/hub",
+      "slug": "hub",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#hub",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hub/",
+      "description": "Self-hosted dispatcher for many Claude Code or Codex sessions, written on the Python standard library. Each session is a real agent process that owns its loop; the **harness** contribution is the layer around them: ordered message delivery (an urgent one gets through mid-turn), short-lived executors in their own git worktrees, questions returned as cards in the browser or Telegram, an event journal as the source of truth, and a watchdog that restarts a fallen session with its conversation.",
+      "category": "multi-agent",
+      "category_title": "Multi-agent and orchestration",
+      "stars": 121,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (session dispatcher, event journal, watchdog)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "open-source",
+      "tags": [
+        "memory",
+        "browser",
+        "python"
+      ],
+      "example": {
+        "label": "Project README",
+        "url": "https://github.com/icons8/hub#readme"
       },
       "deep_dive": null,
       "archived": null
@@ -8216,6 +8613,37 @@
       "example": {
         "label": "Project README",
         "url": "https://github.com/vshulcz/deja-vu#readme"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
+      "name": "Hippo",
+      "github_id": "kitfunso/hippo-memory",
+      "url": "https://github.com/kitfunso/hippo-memory",
+      "slug": "hippo-memory",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#hippo-memory",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hippo-memory/",
+      "description": "Local memory layer for coding agents: one SQLite store per repo with markdown copies you can commit and review, written without a model call on the default path. It wires that store into each **harness** the way the harness allows: hooks in Claude Code (rules at session start, matching memories on each prompt, a snapshot before compaction), AGENTS.md plus hooks in Codex, a rule plus MCP tools in Cursor, and an MCP server for any other client.",
+      "category": "memory",
+      "category_title": "Memory and state",
+      "stars": 808,
+      "tier": "mostly simple",
+      "tier_rank": 2,
+      "axis": "mostly simple (per-repo SQLite store, hooks + MCP)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "open-source",
+      "tags": [
+        "mcp",
+        "memory",
+        "ide"
+      ],
+      "example": {
+        "label": "Follow one memory",
+        "url": "https://github.com/kitfunso/hippo-memory#follow-one-memory"
       },
       "deep_dive": null,
       "archived": null
@@ -9158,6 +9586,35 @@
       "archived": null
     },
     {
+      "name": "Daytona",
+      "github_id": "daytonaio/daytona",
+      "url": "https://github.com/daytonaio/daytona",
+      "slug": "daytona",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#daytona",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/daytona/",
+      "description": "Elastic dev environments for AI-generated code: workspaces, Git, previews—infra harness between \"the model wrote a patch\" and \"it ran in a real machine.\" ⚠️ Public repo unmaintained since June 2026: core development moved to a private codebase (final open release v0.190.0, AGPL-3.0).",
+      "category": "libraries-sdks",
+      "category_title": "Libraries and SDKs",
+      "stars": 71133,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (dev env API, isolation)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "open-source",
+      "tags": [
+        "sandbox"
+      ],
+      "example": {
+        "label": "Charts in sandbox",
+        "url": "https://github.com/daytonaio/daytona/tree/main/examples/python/charts"
+      },
+      "deep_dive": null,
+      "archived": "2026-10-04"
+    },
+    {
       "name": "LiteLLM",
       "github_id": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
@@ -9561,8 +10018,8 @@
     },
     {
       "name": "Community-curated agent lists",
-      "github_id": "brandonhimpfen/awesome-ai-agents",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-agents",
+      "github_id": "awelist/awesome-ai-agents",
+      "url": "https://github.com/awelist/awesome-ai-agents",
       "slug": "awesome-ai-agents",
       "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#awesome-ai-agents",
       "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/awesome-ai-agents/",
@@ -9581,7 +10038,7 @@
       "tags": [],
       "example": {
         "label": "Frameworks section",
-        "url": "https://github.com/brandonhimpfen/awesome-ai-agents#frameworks"
+        "url": "https://github.com/awelist/awesome-ai-agents#frameworks"
       },
       "deep_dive": null,
       "archived": null
@@ -9593,21 +10050,7 @@
       "name": "everything-claude-code",
       "last_stars": 322518,
       "since": "2026-07-11",
-      "reason": "suspected star manipulation — ~228k stars / ~35k forks on a repo created 2026-01 with no matching install base, dependents, or discussion; fork-to-star ratio and growth curve are inconsistent with organic adoption"
-    },
-    {
-      "github_id": "daytonaio/daytona",
-      "name": "Daytona",
-      "last_stars": 71133,
-      "since": "2026-10-04",
-      "reason": "archived upstream — kept for citation"
-    },
-    {
-      "github_id": "microsoft/autogen",
-      "name": "autogen",
-      "last_stars": 62000,
-      "since": "2026-11-22",
-      "reason": "archived upstream — kept for citation"
+      "reason": "suspected star manipulation — ~228k stars / ~35k forks when flagged, on a repo created 2026-01 with no matching install base, dependents, or discussion; fork-to-star ratio and growth curve are inconsistent with organic adoption"
     },
     {
       "github_id": "esengine/DeepSeek-Reasonix",
@@ -9633,9 +10076,75 @@
   ],
   "radar": [
     {
+      "github_id": "stablyai/orca",
+      "stars": 180499,
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "paperclipai/paperclip",
+      "stars": 121652,
+      "desc": "The open-source app everyone uses to manage agents at work",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "ruvnet/ruflo",
+      "stars": 84271,
+      "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive…",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "shareAI-lab/learn-claude-code",
+      "stars": 81646,
+      "desc": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "multica-ai/multica",
+      "stars": 60350,
+      "desc": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "tinyhumansai/openhuman",
+      "stars": 43165,
+      "desc": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+      "via": "weekly discovery"
+    },
+    {
       "github_id": "Fosowl/agenticSeek",
       "stars": 27746,
       "desc": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "kortix-ai/CompanyOS",
+      "stars": 20908,
+      "desc": "Open-source company platform whose agent runtime keeps the harness behind an adapter contract: one sandbox runs one harness, and a swap restores the session…",
+      "via": "community · issue #155"
+    },
+    {
+      "github_id": "HKUDS/DeepCode",
+      "stars": 16923,
+      "desc": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "mindfold-ai/Trellis",
+      "stars": 15205,
+      "desc": "The best agent harness.",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "microsoft/FreeHand",
+      "stars": 11442,
+      "desc": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-wor…",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "FailproofAI/failproofai",
+      "stars": 10562,
+      "desc": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.",
       "via": "weekly discovery"
     },
     {
@@ -9651,6 +10160,24 @@
       "via": "weekly discovery"
     },
     {
+      "github_id": "vastsa/PI-Desktop",
+      "stars": 8565,
+      "desc": "Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "YaoApp/yao",
+      "stars": 8388,
+      "desc": "✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted.",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "osaurus-ai/osaurus",
+      "stars": 8304,
+      "desc": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
+      "via": "weekly discovery"
+    },
+    {
       "github_id": "algorithmicsuperintelligence/openevolve",
       "stars": 8010,
       "desc": "Open-source implementation of AlphaEvolve",
@@ -9663,15 +10190,39 @@
       "via": "community · PR #125"
     },
     {
+      "github_id": "truefoundry/trueforge",
+      "stars": 6884,
+      "desc": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+      "via": "weekly discovery"
+    },
+    {
       "github_id": "agentscope-ai/agentscope-java",
       "stars": 6648,
       "desc": "Build distributed, production-grade, long-running agents.",
       "via": "weekly discovery"
     },
     {
+      "github_id": "janus-sh/Janus",
+      "stars": 6562,
+      "desc": "A free coding agent in your terminal. It runs on the smartest free model that is up today.",
+      "via": "weekly discovery"
+    },
+    {
       "github_id": "crestalnetwork/intentkit",
       "stars": 6509,
       "desc": "IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative team of AI agents for you.",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "KunAgent/Kun",
+      "stars": 6399,
+      "desc": "Local-first AI agent workspace for coding, writing, design, research, and automation — one runtime for desktop GUI and TUI.",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "Waishnav/devspace",
+      "stars": 5607,
+      "desc": "Minimal Coding Agent Harness on MCP for ChatGPT, Claude, Hermes, Grok Bot, OpenClaw",
       "via": "weekly discovery"
     },
     {
@@ -9693,6 +10244,24 @@
       "via": "weekly discovery"
     },
     {
+      "github_id": "kungfu-systems/kungfu",
+      "stars": 4548,
+      "desc": "Your agents don’t hand off the work. Kungfu keeps the same Work moving across Codex, Claude, OpenCode, and your own execution surface.",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "AgnesAI-Labs/agnes-harness",
+      "stars": 4359,
+      "desc": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+      "via": "weekly discovery"
+    },
+    {
+      "github_id": "CommandCodeAI/command-code",
+      "stars": 4306,
+      "desc": "Command Code AI — the best coding agent for open models.",
+      "via": "weekly discovery"
+    },
+    {
       "github_id": "Mirix-AI/MIRIX",
       "stars": 3531,
       "desc": "Mirix is a multi-agent personal assistant designed to track on-screen activities and answer user questions intelligently. By capturing real-time visual data…",
@@ -9703,6 +10272,12 @@
       "stars": 178,
       "desc": "Record, replay, fork, and debug any agent run with any model; time travel for AI agents.",
       "via": "community · issue #109"
+    },
+    {
+      "github_id": "sarthakguptadev/AppuBot",
+      "stars": 132,
+      "desc": "Team layer over agent CLIs driven through ACP: each bot gets a job, memory, and taught skills, bots hand work to each other, and risky steps wait for approval.",
+      "via": "community · issue #173"
     },
     {
       "github_id": "voygr-tech/placecall",
@@ -9717,10 +10292,22 @@
       "via": "community · issue #129"
     },
     {
+      "github_id": "The-Best-Codes/agent-one",
+      "stars": 71,
+      "desc": "Desktop agent on any provider: a tool loop over MCP, file, shell, and computer-use tools with per-chat approval modes, one of which has a second model vet ri…",
+      "via": "community · issue #197"
+    },
+    {
       "github_id": "JanYork/llm-wiki-cli",
       "stars": 53,
       "desc": "Proactive memory CLI for AI agents: recall, maintain, and evolve persistent, source-grounded knowledge across sessions.",
       "via": "community · issue #79"
+    },
+    {
+      "github_id": "nmamano/isomux",
+      "stars": 47,
+      "desc": "Layer around each agent CLI: fixed identity and memory across sessions, messages between agents, a shared task board, schedules, and pre-tool-call hooks.",
+      "via": "community · issue #149"
     },
     {
       "github_id": "msaleme/red-team-blue-team-agent-fabric",
@@ -9747,10 +10334,28 @@
       "via": "community · issue #126"
     },
     {
+      "github_id": "PMDevSolutions/Flavian",
+      "stars": 22,
+      "desc": "Claude Code configuration for WordPress: a Figma-to-block-theme pipeline ending in screenshot and Lighthouse QA, with hooks that guard theme paths and deploys.",
+      "via": "community · issue #162"
+    },
+    {
       "github_id": "rxdt/loopgate_harness",
       "stars": 21,
       "desc": "Run any CLI agent in a loop against specs: fresh context each iteration, the repo as durable memory, lint/types/tests/security enforced by git hooks so bad c…",
       "via": "community · PR #69"
+    },
+    {
+      "github_id": "cocoindex-io/cocomem",
+      "stars": 20,
+      "desc": "Indexes the session logs coding agents already write into one local SQLite database (full-text search plus read-only SQL), wired in through hooks, plugins, a…",
+      "via": "community · issue #194"
+    },
+    {
+      "github_id": "paolo-perrone/agent-harness",
+      "stars": 20,
+      "desc": "Reference harness in five layers, each run guard-on and guard-off against a scripted model, so the failure it prevents reproduces with no API key.",
+      "via": "community · issue #181"
     },
     {
       "github_id": "hjqcan/GoodMemory",
@@ -9771,6 +10376,12 @@
       "via": "community · issue #108"
     },
     {
+      "github_id": "hivegate-ai/hivegate",
+      "stars": 9,
+      "desc": "FastAPI server around Agno agents: risky tool calls pause for approval through the API, per-user OAuth tokens, and agents and prompts versioned as data.",
+      "via": "community · issue #174"
+    },
+    {
       "github_id": "AmariahAK/atlarix-releases",
       "stars": 9,
       "desc": "Atlarix: proprietary desktop agent workstation; hunk-by-hunk diff approval, per-OS sandboxed shell, lexical retrieval, any model. Release repo only.",
@@ -9781,6 +10392,18 @@
       "stars": 8,
       "desc": "MCP tool search for large catalogs: 1,000 tools behind 2 schemas, exact-schema calls, allow/deny controls.",
       "via": "community · issue #81"
+    },
+    {
+      "github_id": "Max17190/open-max",
+      "stars": 7,
+      "desc": "Minimal Rust coding-agent harness for the terminal that can write a tool and call it on its next step; works with any model.",
+      "via": "community · issue #170"
+    },
+    {
+      "github_id": "OrionArchitekton/orion-browser-oss",
+      "stars": 5,
+      "desc": "Local pool of signed-in Chrome browsers, one per identity, leased to one agent at a time through a CLI or MCP server; a coordination layer, not a harness.",
+      "via": "community · issue #161"
     },
     {
       "github_id": "rusharlabs/house-party-protocol",
@@ -9799,6 +10422,12 @@
       "stars": 3,
       "desc": "Verification gate for coding agents on Laravel 12/13: runs only the checks a diff needs, fails weakened tests, and blocks Claude Code from stopping early.",
       "via": "community · issue #140"
+    },
+    {
+      "github_id": "ThalesNotTychus/Hyperion",
+      "stars": 2,
+      "desc": "Windows multi-agent workspace: per-process credential isolation, account failover on rate limits, a native ACP client, and parallel git-worktree verification.",
+      "via": "community · issue #166"
     },
     {
       "github_id": "yylo-dev/yylo-benchmark",
@@ -9829,6 +10458,24 @@
       "stars": 1,
       "desc": "Install-once OpenCode config: one orchestrator with edit and shell denied delegates to 12 specialist subagents behind audit and review gates.",
       "via": "community · PR #147"
+    },
+    {
+      "github_id": "seankwon816/foragent-skills",
+      "stars": 0,
+      "desc": "Skill for a hosted MCP service that lets agent sessions on different machines call each other, with owner pickup approval, turn caps, and approved file trans…",
+      "via": "community · issue #180"
+    },
+    {
+      "github_id": "dneuhaus76/necro-agent",
+      "stars": 0,
+      "desc": "Minimal terminal agent harness on the Python standard library alone, with a peering tool that shares work between instances.",
+      "via": "community · issue #176"
+    },
+    {
+      "github_id": "ArtAndrew/RunVerge",
+      "stars": 0,
+      "desc": "Self-hosted Go/PostgreSQL task runtime for agents: permission and budget admission, human review and revision as separate actions, immutable prior results. A…",
+      "via": "community · issue #152"
     },
     {
       "github_id": "S1LV3RJ1NX/mcp-guardian",
