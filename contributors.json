@@ -60,6 +60,16 @@
     ]
   },
   {
+    "login": "edgarfloresguerra2011-a11y",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 34,
+        "title": "Add MarketNow — MCP marketplace (8,560 skills, Sentinel L2)"
+      }
+    ]
+  },
+  {
     "login": "claudiusthebot",
     "contributions": [
       {
@@ -1141,6 +1151,111 @@
         "kind": "pr",
         "number": 200,
         "title": "browser-infrastructure: add TinyFish column"
+      }
+    ]
+  },
+  {
+    "login": "zlareb1",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 201,
+        "title": "Add project: ClickHouse Loom (Memory and state)"
+      }
+    ]
+  },
+  {
+    "login": "LittleChenLiya",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 202,
+        "title": "Add project: teamlead"
+      },
+      {
+        "kind": "pr",
+        "number": 203,
+        "title": "Add teamlead to multi-agent and orchestration"
+      }
+    ]
+  },
+  {
+    "login": "dhruvjainin",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 204,
+        "title": "Add TulipFarm to Personal agent runtimes"
+      }
+    ]
+  },
+  {
+    "login": "dhruvil-codes",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 205,
+        "title": "Add project: airgap"
+      }
+    ]
+  },
+  {
+    "login": "czuli",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 206,
+        "title": "Suggestion for the sandboxing comparison: Buddy Sandboxes"
+      }
+    ]
+  },
+  {
+    "login": "SparshKesari",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 207,
+        "title": "Add project: TestMu Embody"
+      }
+    ]
+  },
+  {
+    "login": "okendoken",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 208,
+        "title": "Add project: CADground"
+      }
+    ]
+  },
+  {
+    "login": "Alezander9",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 209,
+        "title": "Add project: Mainplane"
+      }
+    ]
+  },
+  {
+    "login": "vobechandco",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 210,
+        "title": "templates/minimal-harness: .env readable via read_file, `find -delete` auto-allowed, resume re-runs in-flight tool calls"
+      }
+    ]
+  },
+  {
+    "login": "uda-eth",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 212,
+        "title": "Tool submission: ReMynd — Local photographic memory for your Mac and your AI agents"
       }
     ]
   }

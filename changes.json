@@ -2,6 +2,161 @@
  "description": "Week-by-week changes to best-of-Agent-Harnesses, newest first.",
  "weeks": [
   {
+   "date": "2026-12-20",
+   "since": "2026-12-13",
+   "project_count": 184,
+   "added": [],
+   "removed": [
+    {
+     "github_id": "langchain-ai/langgraph-bigtool",
+     "name": "langgraph-bigtool",
+     "category": "Progressive disclosure harnesses",
+     "stars": 564,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/langgraph-bigtool/"
+    },
+    {
+     "github_id": "docker/mcp-gateway",
+     "name": "Docker MCP Gateway",
+     "category": "Plugins, MCPs, CLI tools",
+     "stars": 1671,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/mcp-gateway/"
+    }
+   ],
+   "gainers": [
+    {
+     "github_id": "obra/superpowers",
+     "name": "superpowers",
+     "category": "Coding harness configs and SDKs",
+     "stars": 341237,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/superpowers/",
+     "delta": 3811
+    },
+    {
+     "github_id": "mksglu/context-mode",
+     "name": "context-mode",
+     "category": "Progressive disclosure harnesses",
+     "stars": 43144,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/context-mode/",
+     "delta": 3788
+    },
+    {
+     "github_id": "deepseek-ai/deepseek-harness",
+     "name": "DeepSeek Harness",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 297905,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deepseek-harness/",
+     "delta": 3311
+    },
+    {
+     "github_id": "NousResearch/hermes-agent",
+     "name": "Hermes",
+     "category": "Personal agent runtimes",
+     "stars": 274808,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hermes-agent/",
+     "delta": 3035
+    },
+    {
+     "github_id": "anthropics/skills",
+     "name": "Anthropic Skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 210160,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/skills/",
+     "delta": 2333
+    },
+    {
+     "github_id": "anomalyco/opencode",
+     "name": "opencode",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 234744,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/opencode/",
+     "delta": 1846
+    },
+    {
+     "github_id": "addyosmani/agent-skills",
+     "name": "addyosmani/agent-skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 125893,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-skills/",
+     "delta": 1269
+    },
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 22980,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "delta": 1256
+    },
+    {
+     "github_id": "garrytan/gstack",
+     "name": "GStack",
+     "category": "Coding harness configs and SDKs",
+     "stars": 145111,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/gstack/",
+     "delta": 1196
+    },
+    {
+     "github_id": "openai/codex",
+     "name": "Codex",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 139323,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/codex/",
+     "delta": 995
+    }
+   ],
+   "fastest": [
+    {
+     "github_id": "mksglu/context-mode",
+     "name": "context-mode",
+     "category": "Progressive disclosure harnesses",
+     "stars": 43144,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/context-mode/",
+     "previous_stars": 39356,
+     "pct": 9.6
+    },
+    {
+     "github_id": "vshulcz/deja-vu",
+     "name": "deja",
+     "category": "Memory and state",
+     "stars": 1958,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deja-vu/",
+     "previous_stars": 1839,
+     "pct": 6.5
+    },
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 22980,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "previous_stars": 21724,
+     "pct": 5.8
+    },
+    {
+     "github_id": "harbor-framework/terminal-bench",
+     "name": "Terminal-Bench",
+     "category": "Evaluation and benchmarking harnesses",
+     "stars": 1309,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/terminal-bench/",
+     "previous_stars": 1249,
+     "pct": 4.8
+    },
+    {
+     "github_id": "razzant/claudexor",
+     "name": "Claudexor",
+     "category": "Multi-agent and orchestration",
+     "stars": 549,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/claudexor/",
+     "previous_stars": 537,
+     "pct": 2.2
+    }
+   ],
+   "archived": [],
+   "new_guides": [],
+   "new_skills": [],
+   "new_templates": []
+  },
+  {
    "date": "2026-12-13",
    "since": "2026-12-06",
    "project_count": 186,

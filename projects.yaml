@@ -66,10 +66,6 @@ projects:
   - name: MCP-Zero
     github_id: xfey/MCP-Zero
     category: "progressive-disclosure"
-  - name: langgraph-bigtool
-    github_id: langchain-ai/langgraph-bigtool
-    labels: ["python"]
-    category: "progressive-disclosure"
   - name: ToolGen
     github_id: Reason-Wang/ToolGen
     labels: ["python"]
@@ -538,9 +534,6 @@ projects:
     category: "plugins-mcp-cli"
   - name: MCP Registry
     github_id: modelcontextprotocol/registry
-    category: "plugins-mcp-cli"
-  - name: Docker MCP Gateway
-    github_id: docker/mcp-gateway
     category: "plugins-mcp-cli"
   - name: puppeteer-real-browser-mcp
     github_id: withLinda/puppeteer-real-browser-mcp-server
