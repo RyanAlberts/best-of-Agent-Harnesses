@@ -29,7 +29,7 @@
   ],
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 184,
+    "numberOfItems": 185,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -2004,6 +2004,18 @@
         "position": 165,
         "item": {
           "@type": "SoftwareApplication",
+          "name": "traceroot",
+          "url": "https://github.com/traceroot-ai/traceroot",
+          "description": "Open-source platform that traces every model and tool call in a production agent, runs LLM-judge detectors that flag failing runs, and runs evals against datasets; a coding agent reads the results through its MCP server or CLI to work on fixes.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "mcp, evals, cli, python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 166,
+        "item": {
+          "@type": "SoftwareApplication",
           "name": "DeerFlow",
           "url": "https://github.com/bytedance/deer-flow",
           "description": "ByteDance's long-horizon research **harness**: a LangGraph-based agent loop that researches, codes, and creates using sandboxes, memory, tools, and subagents behind a message gateway—an alternative to the reference gpt-researcher stack for multi-hour tasks.",
@@ -2013,7 +2025,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 166,
+        "position": 167,
         "item": {
           "@type": "SoftwareApplication",
           "name": "gpt-researcher",
@@ -2025,7 +2037,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 167,
+        "position": 168,
         "item": {
           "@type": "SoftwareApplication",
           "name": "AutoResearchClaw",
@@ -2037,7 +2049,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 168,
+        "position": 169,
         "item": {
           "@type": "SoftwareApplication",
           "name": "MiroThinker",
@@ -2049,7 +2061,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 169,
+        "position": 170,
         "item": {
           "@type": "SoftwareApplication",
           "name": "openagents",
@@ -2061,7 +2073,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 170,
+        "position": 171,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Jev Social",
@@ -2073,7 +2085,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 171,
+        "position": 172,
         "item": {
           "@type": "SoftwareApplication",
           "name": "LiteLLM",
@@ -2085,7 +2097,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 172,
+        "position": 173,
         "item": {
           "@type": "SoftwareApplication",
           "name": "deepagents",
@@ -2097,7 +2109,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 173,
+        "position": 174,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Composio",
@@ -2109,7 +2121,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 174,
+        "position": 175,
         "item": {
           "@type": "SoftwareApplication",
           "name": "smolagents",
@@ -2121,7 +2133,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 175,
+        "position": 176,
         "item": {
           "@type": "SoftwareApplication",
           "name": "vercel/ai",
@@ -2133,7 +2145,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 176,
+        "position": 177,
         "item": {
           "@type": "SoftwareApplication",
           "name": "pydantic-ai",
@@ -2145,7 +2157,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 177,
+        "position": 178,
         "item": {
           "@type": "SoftwareApplication",
           "name": "E2B",
@@ -2157,7 +2169,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 178,
+        "position": 179,
         "item": {
           "@type": "SoftwareApplication",
           "name": "strands-agents",
@@ -2169,7 +2181,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 179,
+        "position": 180,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Steel",
@@ -2181,7 +2193,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 180,
+        "position": 181,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Cloudflare Agents",
@@ -2193,7 +2205,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 181,
+        "position": 182,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Agent Sandbox",
@@ -2205,7 +2217,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 182,
+        "position": 183,
         "item": {
           "@type": "SoftwareApplication",
           "name": "openai-agents-js",
@@ -2217,7 +2229,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 183,
+        "position": 184,
         "item": {
           "@type": "SoftwareApplication",
           "name": "open-harness",
@@ -2229,7 +2241,7 @@
       },
       {
         "@type": "ListItem",
-        "position": 184,
+        "position": 185,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Community-curated agent lists",

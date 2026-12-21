@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-    <a href="#contents" title="Project Count"><img src="https://img.shields.io/badge/projects-184-blue.svg?color=5ac4bf"></a>
+    <a href="#contents" title="Project Count"><img src="https://img.shields.io/badge/projects-185-blue.svg?color=5ac4bf"></a>
     <a href="#skills" title="Installable agent skills"><img src="https://img.shields.io/badge/skills-10-5ac4bf.svg"></a>
     <a href="#for-agents" title="Agents can query this list — MCP server, llms.txt & JSON"><img src="https://img.shields.io/badge/agents-query%20this%20list-5ac4bf.svg"></a>
     <a href="#contribution" title="Contributions welcome"><img src="https://img.shields.io/badge/contributions-welcome-green.svg"></a>
@@ -203,7 +203,7 @@ curl -fsSL https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses
 - [Plugins, MCPs, CLI tools](#plugins-mcps-cli-tools) _18 projects_
 - [Memory and state](#memory-and-state) _6 projects_
 - [Evaluation and benchmarking harnesses](#evaluation-and-benchmarking-harnesses) _19 projects_
-- [Observability and eval-ops](#observability-and-eval-ops) _4 projects_
+- [Observability and eval-ops](#observability-and-eval-ops) _5 projects_
 - [Research and task-specific harnesses](#research-and-task-specific-harnesses) _6 projects_
 - [Libraries and SDKs](#libraries-and-sdks) _14 projects_
 
@@ -475,6 +475,7 @@ _Tracing, monitoring, and production evaluation for live agent runs: capture eve
 | 2 | <a name="mlflow"></a>[**MLflow**](https://github.com/mlflow/mlflow) | [29.3k](https://github.com/mlflow/mlflow/stargazers) | Mature ML platform now covering GenAI: MLflow Tracing captures every agent step, tool call, and token, with built-in LLM evals and prompt versioning—observability for teams already standardized on MLflow. <sup>`evals` · `python`</sup> | ✅ | complex (full ML + GenAI platform) | [Docs](https://mlflow.org) |
 | 3 | <a name="opik"></a>[**Opik**](https://github.com/comet-ml/opik) | [23.7k](https://github.com/comet-ml/opik/stargazers) | Comet's open-source agent observability and evaluation platform: tracing, scoring, and experiment comparison with the whole core feature set free to self-host under Apache-2.0. <sup>`evals` · `python`</sup> | ✅ | slightly complex (tracing + evals platform) | [Docs](https://www.comet.com/docs/opik/) |
 | 4 | <a name="phoenix"></a>[**Arize Phoenix**](https://github.com/Arize-ai/phoenix) | [12.7k](https://github.com/Arize-ai/phoenix/stargazers) | Arize's source-available, local-first tracing and eval layer: run it on your laptop or your own infra, and graduate to the managed Arize AX platform only when you need it. <sup>`evals` · `python`</sup> | ⚠️ Elastic-2.0 | slightly complex (local-first tracing + evals) | [Docs](https://arize.com/docs/phoenix) |
+| 5 | <a name="traceroot"></a>[**traceroot**](https://github.com/traceroot-ai/traceroot) | [1.7k](https://github.com/traceroot-ai/traceroot/stargazers) | Open-source platform that traces every model and tool call in a production agent, runs LLM-judge detectors that flag failing runs, and runs evals against datasets; a coding agent reads the results through its MCP server or CLI to work on fixes. <sup>`mcp` · `evals` · `cli` · `python`</sup> | ✅ | slightly complex (tracing + detectors + evals platform) | [Docs](https://traceroot.ai/docs) |
 
 ## Research and task-specific harnesses
 
@@ -583,7 +584,7 @@ Harnesses whose execution state persists across restarts: rpi, Ouroboros (Q00), 
 
 ### How many of these agent harnesses are open source?
 
-140 of 184 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.
+141 of 185 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.
 
 ### What is an agent harness?
 
