@@ -10308,6 +10308,12 @@
       "via": "community · issue #81"
     },
     {
+      "github_id": "ish-harness/ish-harness",
+      "stars": 7,
+      "desc": "Rust-powered agent runtime and durable workflow engine with generated SDKs for Rust, Python, TypeScript, Go, C#, and Java; SQLite WAL state and MCP/ACP/A2A.",
+      "via": "community · PR"
+    },
+    {
       "github_id": "Max17190/open-max",
       "stars": 7,
       "desc": "Minimal Rust coding-agent harness for the terminal that can write a tool and call it on its next step; works with any model.",
