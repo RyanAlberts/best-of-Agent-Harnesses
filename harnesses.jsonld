@@ -398,7 +398,7 @@
           "@type": "SoftwareApplication",
           "name": "Empryo",
           "url": "https://github.com/proxysoul/Empryo",
-          "description": "Coding agent for the desktop, the terminal, and CI. The **harness** builds a repo map before each task (tree-sitter symbols, import graph, git co-change), edits by symbol through AST and LSP, then runs typecheck, lint, and tests in the same turn. This repo holds the public SoulForge v2 core under BUSL-1.1; the current Empryo v3 app is developed privately under its own license.",
+          "description": "Coding agent for the desktop, the terminal, and CI. The **harness** builds a repo map before each task (tree-sitter symbols, import graph, git co-change), edits by symbol through AST and LSP, then runs typecheck, lint, and tests in the same turn. A lead agent (Mito) runs many of them side by side.",
           "applicationCategory": "DeveloperApplication",
           "keywords": "workflow, cli, typescript"
         }
