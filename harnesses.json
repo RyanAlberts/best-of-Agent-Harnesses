@@ -2782,7 +2782,7 @@
       "slug": "empryo",
       "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#empryo",
       "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/empryo/",
-      "description": "Coding agent for the desktop, the terminal, and CI. The **harness** builds a repo map before each task (tree-sitter symbols, import graph, git co-change), edits by symbol through AST and LSP, then runs typecheck, lint, and tests in the same turn. A lead agent (Mito) runs many of them side by side. This repo holds the public SoulForge v2 core; Empryo 4 is proprietary, free for personal and internal business use, and is developed privately.",
+      "description": "Coding agent for the desktop, the terminal, and CI. The **harness** builds a repo map before each task (tree-sitter symbols, import graph, git co-change), edits by symbol through AST and LSP, then runs typecheck, lint, and tests in the same turn. A lead agent (Mito) runs many of them side by side.",
       "category": "coding-agent-products",
       "category_title": "Coding agent products (IDEs, CLIs, full suites)",
       "stars": 1691,
@@ -2793,7 +2793,7 @@
       "autonomy_rank": 3,
       "recovery": "resumable",
       "recovery_rank": 3,
-      "license_signal": "restricted (proprietary)",
+      "license_signal": "restricted (Empryo License 1.0, free for personal and work use)",
       "tags": [
         "workflow",
         "cli",
