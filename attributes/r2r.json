@@ -1,5 +1,5 @@
 {
-  "github_id": "SciPhi-AI/R2R",
+  "github_id": "ehl-markets/R2R",
   "researched": "2026-07-19",
   "tooling_sandboxing": {"rating": "unknown", "detail": "The research agent ships a python_executor tool (alongside rag/reasoning/critique) per r2r.toml, but no source file or doc describing its isolation mechanism (container/subprocess/none) could be located; the r2r-docs.sciphi.ai docs site returns 404 site-wide.", "evidence": ""},
   "context_memory": {"rating": "strong", "detail": "Core function is persistent vector/knowledge-graph retrieval over ingested documents (search_file_knowledge tool) plus a Conversations API that threads and retrieves multi-turn chat by conversation_id, backed by the Postgres service in its Docker compose stack.", "evidence": "https://github.com/SciPhi-AI/R2R/blob/main/py/r2r/r2r.toml"},
