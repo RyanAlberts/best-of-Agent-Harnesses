@@ -1143,6 +1143,8 @@ CONTRIBUTORS: "list[tuple[str, str]]" = load_contributors()
 # graduates by becoming a Project above (it then drops off the radar
 # automatically) or gets unpinned.
 RADAR: "list[dict]" = [
+    {"id": "ish-harness/ish-harness", "via": "community · PR", "stars": 7,
+     "desc": "Rust-powered agent runtime and durable workflow engine with generated SDKs for Rust, Python, TypeScript, Go, C#, and Java; SQLite WAL state and MCP/ACP/A2A."},
     # 2026-12-19 pass: submissions under the star bar, plus discovery
     # candidates that call themselves harnesses but give one line to go on.
     # ForAgent is a skill over a closed hosted MCP server (same shape as
