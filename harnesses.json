@@ -9,7 +9,7 @@
     "feed_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/feed.json",
     "license": "CC-BY-SA-4.0",
     "stars_captured": "2026-12-20",
-    "project_count": 198,
+    "project_count": 199,
     "graveyard_count": 6,
     "tiers": [
       "super simple",
@@ -374,7 +374,7 @@
     {
       "kind": "derived",
       "q": "How many of these agent harnesses are open source?",
-      "a": "148 of 198 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.",
+      "a": "149 of 199 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.",
       "slug": "how-many-of-these-agent-harnesses-are-open-source"
     },
     {
@@ -421,7 +421,7 @@
     {
       "slug": "best-ai-agent-harnesses-2026",
       "title": "The best AI agent harnesses in 2026, ranked by category",
-      "summary": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 198 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-20, and the page regenerates with every refresh.",
+      "summary": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 199 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-20, and the page regenerates with every refresh.",
       "url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses/blob/main/comparisons/best-ai-agent-harnesses-2026.md",
       "raw_url": "https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses/main/comparisons/best-ai-agent-harnesses-2026.md"
     },
@@ -9245,6 +9245,38 @@
       "example": {
         "label": "Docs",
         "url": "https://arize.com/docs/phoenix"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
+      "name": "traceroot",
+      "github_id": "traceroot-ai/traceroot",
+      "url": "https://github.com/traceroot-ai/traceroot",
+      "slug": "traceroot",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#traceroot",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/traceroot/",
+      "description": "Open-source platform that traces every model and tool call in a production agent, runs LLM-judge detectors that flag failing runs, and runs evals against datasets; a coding agent reads the results through its MCP server or CLI to work on fixes.",
+      "category": "observability",
+      "category_title": "Observability and eval-ops",
+      "stars": 1698,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (tracing + detectors + evals platform)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "open-source",
+      "tags": [
+        "mcp",
+        "evals",
+        "cli",
+        "python"
+      ],
+      "example": {
+        "label": "Docs",
+        "url": "https://traceroot.ai/docs"
       },
       "deep_dive": null,
       "archived": null

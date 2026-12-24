@@ -1,13 +1,13 @@
 <!-- markdownlint-disable -->
 # Tags — cross-reference
 
-_Auto-generated from `scripts/generate.py`. 198 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
+_Auto-generated from `scripts/generate.py`. 199 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
 
 Tag chips appear next to each project in [README.md](README.md). This page lists every tag once with the projects that carry it, grouped by category and sorted by GitHub stars within each category.
 
 ## All tags
 
-[`mcp`](#mcp) (42) · [`memory`](#memory) (46) · [`multi-agent`](#multi-agent) (37) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (15) · [`sandbox`](#sandbox) (36) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (4) · [`training`](#training) (5) · [`workflow`](#workflow) (14) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (38) · [`ide`](#ide) (21) · [`tui`](#tui) (8) · [`rust`](#rust) (9) · [`python`](#python) (91) · [`typescript`](#typescript) (56)
+[`mcp`](#mcp) (43) · [`memory`](#memory) (46) · [`multi-agent`](#multi-agent) (37) · [`evals`](#evals) (23) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (15) · [`sandbox`](#sandbox) (36) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (4) · [`training`](#training) (5) · [`workflow`](#workflow) (14) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (39) · [`ide`](#ide) (21) · [`tui`](#tui) (8) · [`rust`](#rust) (9) · [`python`](#python) (92) · [`typescript`](#typescript) (56)
 
 ---
 
@@ -78,6 +78,10 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 **Evaluation and benchmarking harnesses**
 
 - [agent-qa](https://github.com/vostride/agent-qa) — ⭐843 — Self-improving QA **harness** for web and mobile apps: natural-language tests, memory-backed self-healing, dashboard/CLI, MCP and skills support, plus sandboxed hooks for production regression checks.
+
+**Observability and eval-ops**
+
+- [traceroot](https://github.com/traceroot-ai/traceroot) — ⭐1.7k — Open-source platform that traces every model and tool call in a production agent, runs LLM-judge detectors that flag failing runs, and runs evals against datasets; a coding agent reads the results through its MCP server or CLI to work on fixes.
 
 **Libraries and SDKs**
 
@@ -266,6 +270,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [MLflow](https://github.com/mlflow/mlflow) — ⭐29.3k — Mature ML platform now covering GenAI: MLflow Tracing captures every agent step, tool call, and token, with built-in LLM evals and prompt versioning—observability for teams already standardized on MLflow.
 - [Opik](https://github.com/comet-ml/opik) — ⭐23.7k — Comet's open-source agent observability and evaluation platform: tracing, scoring, and experiment comparison with the whole core feature set free to self-host under Apache-2.0.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) — ⭐12.7k — Arize's source-available, local-first tracing and eval layer: run it on your laptop or your own infra, and graduate to the managed Arize AX platform only when you need it.
+- [traceroot](https://github.com/traceroot-ai/traceroot) — ⭐1.7k — Open-source platform that traces every model and tool call in a production agent, runs LLM-judge detectors that flag failing runs, and runs evals against datasets; a coding agent reads the results through its MCP server or CLI to work on fixes.
 
 **Research and task-specific harnesses**
 
@@ -647,6 +652,10 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [Terminal-Bench](https://github.com/harbor-framework/terminal-bench) — ⭐1.3k — The terminal-task benchmark coding agents now cite next to SWE-bench: hard, containerized terminal tasks scored end to end. Terminal-Bench 2.0 runs on the harbor evaluation framework; the 1.0 tasks live on in the org's terminal-bench-1 repo.
 - [agent-qa](https://github.com/vostride/agent-qa) — ⭐843 — Self-improving QA **harness** for web and mobile apps: natural-language tests, memory-backed self-healing, dashboard/CLI, MCP and skills support, plus sandboxed hooks for production regression checks.
 
+**Observability and eval-ops**
+
+- [traceroot](https://github.com/traceroot-ai/traceroot) — ⭐1.7k — Open-source platform that traces every model and tool call in a production agent, runs LLM-judge detectors that flag failing runs, and runs evals against datasets; a coding agent reads the results through its MCP server or CLI to work on fixes.
+
 **Research and task-specific harnesses**
 
 - [Jev Social](https://github.com/socai-io/jev-social) — ⭐249 — Local-first social media research agent for Instagram, TikTok, and LinkedIn. The **harness** is a bounded decide-act-observe loop: the agent picks a typed, read-only operation from the currently valid candidates, the socai CLI runs it in the user's own Chrome session and returns evidence, and the run ends on an explicit finish or a step cap, keeping partial evidence and recoverable checkpoints when access is blocked.
@@ -846,6 +855,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [MLflow](https://github.com/mlflow/mlflow) — ⭐29.3k — Mature ML platform now covering GenAI: MLflow Tracing captures every agent step, tool call, and token, with built-in LLM evals and prompt versioning—observability for teams already standardized on MLflow.
 - [Opik](https://github.com/comet-ml/opik) — ⭐23.7k — Comet's open-source agent observability and evaluation platform: tracing, scoring, and experiment comparison with the whole core feature set free to self-host under Apache-2.0.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) — ⭐12.7k — Arize's source-available, local-first tracing and eval layer: run it on your laptop or your own infra, and graduate to the managed Arize AX platform only when you need it.
+- [traceroot](https://github.com/traceroot-ai/traceroot) — ⭐1.7k — Open-source platform that traces every model and tool call in a production agent, runs LLM-judge detectors that flag failing runs, and runs evals against datasets; a coding agent reads the results through its MCP server or CLI to work on fixes.
 
 **Research and task-specific harnesses**
 
@@ -1070,6 +1080,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [MLflow](https://github.com/mlflow/mlflow) — ⭐29.3k — Mature ML platform now covering GenAI: MLflow Tracing captures every agent step, tool call, and token, with built-in LLM evals and prompt versioning—observability for teams already standardized on MLflow.
 - [Opik](https://github.com/comet-ml/opik) — ⭐23.7k — Comet's open-source agent observability and evaluation platform: tracing, scoring, and experiment comparison with the whole core feature set free to self-host under Apache-2.0.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) — ⭐12.7k — Arize's source-available, local-first tracing and eval layer: run it on your laptop or your own infra, and graduate to the managed Arize AX platform only when you need it.
+- [traceroot](https://github.com/traceroot-ai/traceroot) — ⭐1.7k — Open-source platform that traces every model and tool call in a production agent, runs LLM-judge detectors that flag failing runs, and runs evals against datasets; a coding agent reads the results through its MCP server or CLI to work on fixes.
 
 **Research and task-specific harnesses**
 

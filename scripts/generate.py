@@ -722,6 +722,9 @@ PROJECTS: dict[str, list[Project]] = {
         Project("Arize Phoenix", "Arize-ai/phoenix",
                 "Arize's source-available, local-first tracing and eval layer: run it on your laptop or your own infra, and graduate to the managed Arize AX platform only when you need it.",
                 "slightly complex (local-first tracing + evals)", oss="⚠️ Elastic-2.0", labels=["python"]),
+        Project("traceroot", "traceroot-ai/traceroot",
+                "Open-source platform that traces every model and tool call in a production agent, runs LLM-judge detectors that flag failing runs, and runs evals against datasets; a coding agent reads the results through its MCP server or CLI to work on fixes.",
+                "slightly complex (tracing + detectors + evals platform)", labels=["python"]),
     ],
     "research-task": [
         Project("gpt-researcher", "assafelovic/gpt-researcher",
@@ -1011,6 +1014,7 @@ META: dict[str, tuple[int, str, str]] = {
     "mlflow/mlflow": (29304, "https://mlflow.org", "Docs"),
     "comet-ml/opik": (23685, "https://www.comet.com/docs/opik/", "Docs"),
     "Arize-ai/phoenix": (12743, "https://arize.com/docs/phoenix", "Docs"),
+    "traceroot-ai/traceroot": (1698, "https://traceroot.ai/docs", "Docs"),
     # plugins-mcp-cli (MCP infrastructure)
     "modelcontextprotocol/servers": (93032, "https://github.com/modelcontextprotocol/servers#readme", "Server catalog"),
     "upstash/context7": (66730, "https://context7.com", "Docs"),
@@ -1572,6 +1576,7 @@ AXES: "dict[str, tuple[str, str]]" = {
     "mlflow/mlflow": ("n/a", "n/a"),
     "comet-ml/opik": ("n/a", "n/a"),
     "Arize-ai/phoenix": ("n/a", "n/a"),
+    "traceroot-ai/traceroot": ("n/a", "n/a"),
     # plugins-mcp-cli (MCP infrastructure — tools/servers, not loops)
     "modelcontextprotocol/servers": ("n/a", "n/a"),
     "upstash/context7": ("n/a", "n/a"),
