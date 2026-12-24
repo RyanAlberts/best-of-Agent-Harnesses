@@ -95,6 +95,9 @@ projects:
     github_id: madarco/agentbox
     labels: ["javascript"]
     category: "coding-agent-products"
+  - name: intentic
+    github_id: intentic/intentic
+    category: "coding-agent-products"
   - name: Proliferate
     github_id: proliferate-ai/proliferate
     labels: ["javascript"]
@@ -150,6 +153,9 @@ projects:
   - name: vibe-kanban
     github_id: BloopAI/vibe-kanban
     category: "coding-agent-products"
+  - name: Orchestrator
+    github_id: OrchestratorInc/agent-orchestrator
+    category: "coding-agent-products"
   - name: eigent
     github_id: eigent-ai/eigent
     category: "coding-agent-products"
@@ -182,7 +188,7 @@ projects:
     labels: ["javascript"]
     category: "coding-agent-products"
   - name: Tianshu Harness
-    github_id: huiliyi37/Tianshu-harness
+    github_id: Primordial-Order/Tianshu-harness
     labels: ["javascript"]
     category: "coding-agent-products"
   - name: Orbi
@@ -194,6 +200,13 @@ projects:
     labels: ["rust"]
     category: "coding-agent-products"
   # Coding harness configs and SDKs
+  - name: oh-my-openagent
+    github_id: code-yeongyu/oh-my-openagent
+    labels: ["javascript"]
+    category: "coding-harness-configs"
+  - name: AI-Driven Dev
+    github_id: ai-driven-dev/framework
+    category: "coding-harness-configs"
   - name: LoopTroop
     github_id: looptroop-ai/LoopTroop
     labels: ["javascript"]
@@ -332,6 +345,10 @@ projects:
     github_id: mastra-ai/mastra
     labels: ["javascript"]
     category: "frameworks"
+  - name: Ailoy
+    github_id: brekkylab/ailoy
+    labels: ["python", "javascript"]
+    category: "frameworks"
   - name: agno
     github_id: agno-agi/agno
     labels: ["python"]
@@ -379,7 +396,7 @@ projects:
     labels: ["python"]
     category: "frameworks"
   - name: R2R
-    github_id: SciPhi-AI/R2R
+    github_id: ehl-markets/R2R
     labels: ["python"]
     category: "frameworks"
   - name: Google ADK
@@ -413,12 +430,35 @@ projects:
     labels: ["python"]
     category: "frameworks"
   # Multi-agent and orchestration
+  - name: RocketRide
+    github_id: rocketride-org/rocketride-server
+    category: "multi-agent"
+  - name: Hub
+    github_id: icons8/hub
+    labels: ["python"]
+    category: "multi-agent"
+  - name: zeroshot
+    github_id: the-open-engine/zeroshot
+    category: "multi-agent"
+  - name: Switch
+    github_id: sandbox-quantum/switch
+    category: "multi-agent"
+  - name: herdr
+    github_id: herdrdev/herdr
+    category: "multi-agent"
+  - name: cmux
+    github_id: manaflow-ai/cmux
+    category: "multi-agent"
   - name: openai-agents-python
     github_id: openai/openai-agents-python
     labels: ["python"]
     category: "multi-agent"
   - name: crewAI
     github_id: crewAIInc/crewAI
+    labels: ["python"]
+    category: "multi-agent"
+  - name: autogen
+    github_id: microsoft/autogen
     labels: ["python"]
     category: "multi-agent"
   - name: AG2
@@ -588,6 +628,9 @@ projects:
   - name: beads
     github_id: gastownhall/beads
     category: "memory"
+  - name: Hippo
+    github_id: kitfunso/hippo-memory
+    category: "memory"
   - name: deja
     github_id: vshulcz/deja-vu
     category: "memory"
@@ -756,6 +799,9 @@ projects:
   - name: Agent Sandbox
     github_id: kubernetes-sigs/agent-sandbox
     category: "libraries-sdks"
+  - name: Daytona
+    github_id: daytonaio/daytona
+    category: "libraries-sdks"
   - name: Community-curated agent lists
-    github_id: brandonhimpfen/awesome-ai-agents
+    github_id: awelist/awesome-ai-agents
     category: "libraries-sdks"
