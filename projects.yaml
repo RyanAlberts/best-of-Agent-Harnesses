@@ -156,6 +156,9 @@ projects:
   - name: Orchestrator
     github_id: OrchestratorInc/agent-orchestrator
     category: "coding-agent-products"
+  - name: Coppice
+    github_id: fertile-org/coppice
+    category: "coding-agent-products"
   - name: eigent
     github_id: eigent-ai/eigent
     category: "coding-agent-products"

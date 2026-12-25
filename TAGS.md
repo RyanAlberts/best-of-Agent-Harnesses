@@ -1,13 +1,13 @@
 <!-- markdownlint-disable -->
 # Tags — cross-reference
 
-_Auto-generated from `scripts/generate.py`. 198 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
+_Auto-generated from `scripts/generate.py`. 199 projects across 22 canonical tags. Edit projects in `generate.py` (not here) and rerun the script._
 
 Tag chips appear next to each project in [README.md](README.md). This page lists every tag once with the projects that carry it, grouped by category and sorted by GitHub stars within each category.
 
 ## All tags
 
-[`mcp`](#mcp) (42) · [`memory`](#memory) (46) · [`multi-agent`](#multi-agent) (37) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (15) · [`sandbox`](#sandbox) (36) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (4) · [`training`](#training) (5) · [`workflow`](#workflow) (14) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (38) · [`ide`](#ide) (21) · [`tui`](#tui) (8) · [`rust`](#rust) (9) · [`python`](#python) (91) · [`typescript`](#typescript) (56)
+[`mcp`](#mcp) (42) · [`memory`](#memory) (46) · [`multi-agent`](#multi-agent) (38) · [`evals`](#evals) (22) · [`voice`](#voice) (2) · [`vision`](#vision) (4) · [`browser`](#browser) (15) · [`sandbox`](#sandbox) (36) · [`low-code`](#low-code) (5) · [`rag`](#rag) (9) · [`tool-discovery`](#tool-discovery) (4) · [`training`](#training) (5) · [`workflow`](#workflow) (14) · [`typed`](#typed) (3) · [`local`](#local) (7) · [`provider-agnostic`](#provider-agnostic) (12) · [`cli`](#cli) (39) · [`ide`](#ide) (22) · [`tui`](#tui) (8) · [`rust`](#rust) (9) · [`python`](#python) (91) · [`typescript`](#typescript) (56)
 
 ---
 
@@ -178,6 +178,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [eigent](https://github.com/eigent-ai/eigent) — ⭐16k — Open-source desktop **harness** positioned as a local, free alternative to Claude Cowork and Codex: multi-agent workspace orchestration in a self-hosted app rather than a hosted product.
 - [cc-haha](https://github.com/NanmiCoder/cc-haha) — ⭐15.9k — Local-first desktop workspace **harness** for Claude Code and other agents: multi-agent sessions, Git worktrees, code diffs, a skill marketplace, and chat-app access (WeChat, Telegram, WhatsApp).
 - [Proliferate](https://github.com/proliferate-ai/proliferate) — ⭐520 — Open-source AI IDE for Claude Code, Codex, OpenCode, and more. The **harness** contribution is the workspace/session orchestration layer: run multiple coding agents in parallel, locally or in the cloud, with isolated workspaces, reusable workflows, and shared team context.
+- [Coppice](https://github.com/fertile-org/coppice) — ⭐185 — Local desktop app for multi-agent coding: Claude Code, Codex, Cursor, and other agent CLIs work side by side on one board. The **harness** contribution is the ticket lifecycle around them, with a plan you approve before anything is built, a git worktree per ticket, agent review and testing, and a diff you accept before it merges; the desktop app is the shell, and each agent CLI still owns its loop.
 - [YYLO](https://github.com/yylo-dev/yylo) — ⭐69 — Command-line orchestrator for coding agents (drives Pi and Codex subagents): every task gets a dedicated branch/worktree and a typed lifecycle — read-only preflight, risk-scaled merge-queue review, release-readiness gates — with receipt-backed changes. The **harness** contribution is the git-native task/merge orchestration layer on top of whichever agent executes; not an agent loop itself.
 
 **Coding harness configs and SDKs**
@@ -610,6 +611,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [Empryo](https://github.com/proxysoul/Empryo) — ⭐1.7k — Coding agent for the desktop, the terminal, and CI. The **harness** builds a repo map before each task (tree-sitter symbols, import graph, git co-change), edits by symbol through AST and LSP, then runs typecheck, lint, and tests in the same turn. This repo holds the public SoulForge v2 core under BUSL-1.1; the current Empryo v3 app is developed privately under its own license.
 - [Tianshu Harness](https://github.com/Primordial-Order/Tianshu-harness) — ⭐1.4k — TypeScript coding-agent runtime shared by a terminal TUI, a desktop app, and a VS Code extension. The **harness** keeps each task's goal, scope, and success criteria in a task contract outside the chat history, blocks a claim of done until tests, a diff, or a verification command back it, and takes a git checkpoint before each turn's first edit. The main README is Chinese; an English README is linked.
 - [rpi](https://github.com/bigfish1913/pi-rust) — ⭐430 — Rust coding-agent runtime that began as a reimplementation of Pi and now develops on its own. The embeddable **harness** owns a provider-agnostic streaming agent loop, tool execution, JSONL sessions that resume after a crash from the last committed frame, and a native plugin ABI; the terminal TUI is a shell over the same crates, and a deterministic offline provider covers tests.
+- [Coppice](https://github.com/fertile-org/coppice) — ⭐185 — Local desktop app for multi-agent coding: Claude Code, Codex, Cursor, and other agent CLIs work side by side on one board. The **harness** contribution is the ticket lifecycle around them, with a plan you approve before anything is built, a git worktree per ticket, agent review and testing, and a diff you accept before it merges; the desktop app is the shell, and each agent CLI still owns its loop.
 
 **Coding harness configs and SDKs**
 
@@ -668,6 +670,7 @@ Tag chips appear next to each project in [README.md](README.md). This page lists
 - [Roo Code](https://github.com/RooCodeInc/Roo-Code) — ⭐24.2k — VS Code/Cursor extension in the Cline lineage. The **harness** is the approval-gated agent with custom modes and a strong MCP story; the IDE is the UI. Popular community fork when you want that workflow without the upstream extension.
 - [Tianshu Harness](https://github.com/Primordial-Order/Tianshu-harness) — ⭐1.4k — TypeScript coding-agent runtime shared by a terminal TUI, a desktop app, and a VS Code extension. The **harness** keeps each task's goal, scope, and success criteria in a task contract outside the chat history, blocks a claim of done until tests, a diff, or a verification command back it, and takes a git checkpoint before each turn's first edit. The main README is Chinese; an English README is linked.
 - [Proliferate](https://github.com/proliferate-ai/proliferate) — ⭐520 — Open-source AI IDE for Claude Code, Codex, OpenCode, and more. The **harness** contribution is the workspace/session orchestration layer: run multiple coding agents in parallel, locally or in the cloud, with isolated workspaces, reusable workflows, and shared team context.
+- [Coppice](https://github.com/fertile-org/coppice) — ⭐185 — Local desktop app for multi-agent coding: Claude Code, Codex, Cursor, and other agent CLIs work side by side on one board. The **harness** contribution is the ticket lifecycle around them, with a plan you approve before anything is built, a git worktree per ticket, agent review and testing, and a diff you accept before it merges; the desktop app is the shell, and each agent CLI still owns its loop.
 
 **Coding harness configs and SDKs**
 
