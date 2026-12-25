@@ -9,7 +9,7 @@
     "feed_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/feed.json",
     "license": "CC-BY-SA-4.0",
     "stars_captured": "2026-12-20",
-    "project_count": 198,
+    "project_count": 199,
     "graveyard_count": 6,
     "tiers": [
       "super simple",
@@ -374,7 +374,7 @@
     {
       "kind": "derived",
       "q": "How many of these agent harnesses are open source?",
-      "a": "148 of 198 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.",
+      "a": "149 of 199 carry a standard open-source license; the rest are source-available or unclear, and flagged per row.",
       "slug": "how-many-of-these-agent-harnesses-are-open-source"
     },
     {
@@ -421,7 +421,7 @@
     {
       "slug": "best-ai-agent-harnesses-2026",
       "title": "The best AI agent harnesses in 2026, ranked by category",
-      "summary": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 198 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-20, and the page regenerates with every refresh.",
+      "summary": "These are the top three agent harnesses in each of the 12 categories of best-of-Agent-Harnesses, a hand-curated list of 199 harnesses re-ranked from live GitHub data every week; the stars below were captured 2026-12-20, and the page regenerates with every refresh.",
       "url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses/blob/main/comparisons/best-ai-agent-harnesses-2026.md",
       "raw_url": "https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses/main/comparisons/best-ai-agent-harnesses-2026.md"
     },
@@ -3086,6 +3086,37 @@
       "example": {
         "label": "One issue to release, recorded",
         "url": "https://github.com/orbi-build/orbi#the-loop-in-35-seconds"
+      },
+      "deep_dive": null,
+      "archived": null
+    },
+    {
+      "name": "Coppice",
+      "github_id": "fertile-org/coppice",
+      "url": "https://github.com/fertile-org/coppice",
+      "slug": "coppice",
+      "anchor_url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses#coppice",
+      "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/coppice/",
+      "description": "Local desktop app for multi-agent coding: Claude Code, Codex, Cursor, and other agent CLIs work side by side on one board. The **harness** contribution is the ticket lifecycle around them, with a plan you approve before anything is built, a git worktree per ticket, agent review and testing, and a diff you accept before it merges; the desktop app is the shell, and each agent CLI still owns its loop.",
+      "category": "coding-agent-products",
+      "category_title": "Coding agent products (IDEs, CLIs, full suites)",
+      "stars": 185,
+      "tier": "slightly complex",
+      "tier_rank": 3,
+      "axis": "slightly complex (ticket board with plan and diff approval)",
+      "autonomy": "n/a",
+      "autonomy_rank": 0,
+      "recovery": "n/a",
+      "recovery_rank": 0,
+      "license_signal": "open-source",
+      "tags": [
+        "multi-agent",
+        "cli",
+        "ide"
+      ],
+      "example": {
+        "label": "Getting started",
+        "url": "https://getcoppice.app/docs/getting-started"
       },
       "deep_dive": null,
       "archived": null
