@@ -2,6 +2,146 @@
  "description": "Week-by-week changes to best-of-Agent-Harnesses, newest first.",
  "weeks": [
   {
+   "date": "2026-12-27",
+   "since": "2026-12-20",
+   "project_count": 198,
+   "added": [],
+   "removed": [],
+   "gainers": [
+    {
+     "github_id": "obra/superpowers",
+     "name": "superpowers",
+     "category": "Coding harness configs and SDKs",
+     "stars": 344450,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/superpowers/",
+     "delta": 3213
+    },
+    {
+     "github_id": "deepseek-ai/deepseek-harness",
+     "name": "DeepSeek Harness",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 301109,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deepseek-harness/",
+     "delta": 3204
+    },
+    {
+     "github_id": "anthropics/skills",
+     "name": "Anthropic Skills",
+     "category": "Coding harness configs and SDKs",
+     "stars": 212765,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/skills/",
+     "delta": 2605
+    },
+    {
+     "github_id": "anomalyco/opencode",
+     "name": "opencode",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 236853,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/opencode/",
+     "delta": 2109
+    },
+    {
+     "github_id": "earendil-works/pi",
+     "name": "pi",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 129973,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/pi/",
+     "delta": 2109
+    },
+    {
+     "github_id": "NousResearch/hermes-agent",
+     "name": "Hermes",
+     "category": "Personal agent runtimes",
+     "stars": 276645,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hermes-agent/",
+     "delta": 1837
+    },
+    {
+     "github_id": "mksglu/context-mode",
+     "name": "context-mode",
+     "category": "Progressive disclosure harnesses",
+     "stars": 44832,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/context-mode/",
+     "delta": 1688
+    },
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 24321,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "delta": 1341
+    },
+    {
+     "github_id": "mlflow/mlflow",
+     "name": "MLflow",
+     "category": "Observability and eval-ops",
+     "stars": 30611,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/mlflow/",
+     "delta": 1307
+    },
+    {
+     "github_id": "1jehuang/jcode",
+     "name": "jcode",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 24175,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/jcode/",
+     "delta": 1217
+    }
+   ],
+   "fastest": [
+    {
+     "github_id": "open-jarvis/OpenJarvis",
+     "name": "OpenJarvis",
+     "category": "Personal agent runtimes",
+     "stars": 24321,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/",
+     "previous_stars": 22980,
+     "pct": 5.8
+    },
+    {
+     "github_id": "1jehuang/jcode",
+     "name": "jcode",
+     "category": "Coding agent products (IDEs, CLIs, full suites)",
+     "stars": 24175,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/jcode/",
+     "previous_stars": 22958,
+     "pct": 5.3
+    },
+    {
+     "github_id": "mlflow/mlflow",
+     "name": "MLflow",
+     "category": "Observability and eval-ops",
+     "stars": 30611,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/mlflow/",
+     "previous_stars": 29304,
+     "pct": 4.5
+    },
+    {
+     "github_id": "mksglu/context-mode",
+     "name": "context-mode",
+     "category": "Progressive disclosure harnesses",
+     "stars": 44832,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/context-mode/",
+     "previous_stars": 43144,
+     "pct": 3.9
+    },
+    {
+     "github_id": "desplega-ai/agent-swarm",
+     "name": "Desplega Agent Swarm",
+     "category": "Multi-agent and orchestration",
+     "stars": 1282,
+     "page_url": "https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-swarm/",
+     "previous_stars": 1238,
+     "pct": 3.6
+    }
+   ],
+   "archived": [],
+   "new_guides": [],
+   "new_skills": [],
+   "new_templates": []
+  },
+  {
    "date": "2026-12-20",
    "since": "2026-12-13",
    "project_count": 184,
