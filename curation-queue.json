@@ -1,876 +1,913 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-27",
   "movers": [
     {
+      "id": "intentic/intentic",
+      "from": 108,
+      "to": 119
+    },
+    {
+      "id": "ai-driven-dev/framework",
+      "from": 612,
+      "to": 614
+    },
+    {
+      "id": "brekkylab/ailoy",
+      "from": 341,
+      "to": 343
+    },
+    {
+      "id": "rocketride-org/rocketride-server",
+      "from": 19830,
+      "to": 19780
+    },
+    {
+      "id": "kitfunso/hippo-memory",
+      "from": 809,
+      "to": 810
+    },
+    {
+      "id": "OrchestratorInc/agent-orchestrator",
+      "from": 16037,
+      "to": 16234
+    },
+    {
+      "id": "the-open-engine/zeroshot",
+      "from": 2417,
+      "to": 2473
+    },
+    {
+      "id": "sandbox-quantum/switch",
+      "from": 5469,
+      "to": 5548
+    },
+    {
+      "id": "herdrdev/herdr",
+      "from": 56009,
+      "to": 56620
+    },
+    {
+      "id": "manaflow-ai/cmux",
+      "from": 28791,
+      "to": 29336
+    },
+    {
+      "id": "code-yeongyu/oh-my-openagent",
+      "from": 71188,
+      "to": 71649
+    },
+    {
       "id": "agentsmd/agents.md",
-      "from": 26006,
-      "to": 26142
+      "from": 26142,
+      "to": 26239
     },
     {
       "id": "PatrickJS/awesome-cursorrules",
-      "from": 41238,
-      "to": 41258
+      "from": 41258,
+      "to": 41281
+    },
+    {
+      "id": "xfey/MCP-Zero",
+      "from": 518,
+      "to": 519
     },
     {
       "id": "mksglu/context-mode",
-      "from": 39356,
-      "to": 43144
+      "from": 43144,
+      "to": 44832
     },
     {
       "id": "headroomlabs-ai/headroom",
-      "from": 82042,
-      "to": 82379
+      "from": 82379,
+      "to": 82663
     },
     {
       "id": "can1357/oh-my-pi",
-      "from": 41102,
-      "to": 41551
+      "from": 41551,
+      "to": 42074
     },
     {
       "id": "PrimeIntellect-ai/prime-agent",
-      "from": 23116,
-      "to": 23235
+      "from": 23235,
+      "to": 23333
     },
     {
       "id": "earendil-works/pi",
-      "from": 127028,
-      "to": 127864
+      "from": 127864,
+      "to": 129973
     },
     {
       "id": "madarco/agentbox",
-      "from": 598,
-      "to": 605
+      "from": 605,
+      "to": 617
     },
     {
       "id": "cline/cline",
-      "from": 72231,
-      "to": 72259
+      "from": 72259,
+      "to": 72394
     },
     {
       "id": "RooCodeInc/Roo-Code",
-      "from": 24220,
-      "to": 24218
+      "from": 24218,
+      "to": 24217
     },
     {
       "id": "openai/codex",
-      "from": 138328,
-      "to": 139323
+      "from": 139323,
+      "to": 140282
     },
     {
       "id": "google-gemini/gemini-cli",
-      "from": 109953,
-      "to": 110139
+      "from": 110139,
+      "to": 110310
     },
     {
       "id": "charmbracelet/crush",
-      "from": 29673,
-      "to": 29791
+      "from": 29791,
+      "to": 29878
     },
     {
       "id": "anomalyco/opencode",
-      "from": 232898,
-      "to": 234744
+      "from": 234744,
+      "to": 236853
     },
     {
       "id": "OpenHands/OpenHands",
-      "from": 95507,
-      "to": 95941
+      "from": 95941,
+      "to": 96497
     },
     {
       "id": "aaif-goose/goose",
-      "from": 57622,
-      "to": 57934
+      "from": 57934,
+      "to": 58277
+    },
+    {
+      "id": "HarnessLab/claw-code-agent",
+      "from": 550,
+      "to": 553
     },
     {
       "id": "QwenLM/qwen-code",
-      "from": 31359,
-      "to": 31496
+      "from": 31496,
+      "to": 31617
     },
     {
       "id": "Kilo-Org/kilocode",
-      "from": 28307,
-      "to": 28358
+      "from": 28358,
+      "to": 28415
     },
     {
       "id": "openai/symphony",
-      "from": 28418,
-      "to": 28556
+      "from": 28556,
+      "to": 28699
     },
     {
       "id": "BloopAI/vibe-kanban",
-      "from": 28990,
-      "to": 29061
+      "from": 29061,
+      "to": 29087
     },
     {
       "id": "eigent-ai/eigent",
-      "from": 16010,
-      "to": 16043
+      "from": 16043,
+      "to": 16075
     },
     {
       "id": "esengine/DeepSeek-Reasonix",
-      "from": 35969,
-      "to": 35919
+      "from": 35919,
+      "to": 35840
     },
     {
       "id": "1jehuang/jcode",
-      "from": 22582,
-      "to": 22958
+      "from": 22958,
+      "to": 24175
     },
     {
       "id": "NanmiCoder/cc-haha",
-      "from": 15826,
-      "to": 15894
+      "from": 15894,
+      "to": 15936
     },
     {
       "id": "deepseek-ai/deepseek-harness",
-      "from": 294594,
-      "to": 297905
+      "from": 297905,
+      "to": 301109
     },
     {
       "id": "xai-org/grok-build",
-      "from": 28271,
-      "to": 28334
+      "from": 28334,
+      "to": 28430
     },
     {
       "id": "codewhale-hq/Codewhale",
-      "from": 41253,
-      "to": 41294
+      "from": 41294,
+      "to": 41313
     },
     {
       "id": "proxysoul/Empryo",
-      "from": 1681,
-      "to": 1691
+      "from": 1691,
+      "to": 1715
     },
     {
-      "id": "huiliyi37/Tianshu-harness",
-      "from": 1396,
-      "to": 1424
+      "id": "Primordial-Order/Tianshu-harness",
+      "from": 1424,
+      "to": 1430
     },
     {
       "id": "orbi-build/orbi",
-      "from": 270,
-      "to": 272
+      "from": 272,
+      "to": 275
     },
     {
       "id": "bigfish1913/pi-rust",
-      "from": 397,
-      "to": 430
+      "from": 430,
+      "to": 460
     },
     {
       "id": "looptroop-ai/LoopTroop",
-      "from": 187,
-      "to": 186
+      "from": 186,
+      "to": 189
     },
     {
       "id": "open-gsd/gsd-core",
-      "from": 12240,
-      "to": 12436
+      "from": 12436,
+      "to": 12656
     },
     {
       "id": "garrytan/gstack",
-      "from": 143915,
-      "to": 145111
+      "from": 145111,
+      "to": 146045
     },
     {
       "id": "affaan-m/ECC",
-      "from": 322518,
-      "to": 325622
+      "from": 325622,
+      "to": 330283
     },
     {
       "id": "obra/superpowers",
-      "from": 337426,
-      "to": 341237
+      "from": 341237,
+      "to": 344450
     },
     {
       "id": "RyanAlberts/pmstack",
-      "from": 10,
-      "to": 11
+      "from": 11,
+      "to": 13
     },
     {
       "id": "anthropics/claude-agent-sdk-python",
-      "from": 8787,
-      "to": 8828
+      "from": 8828,
+      "to": 8882
     },
     {
-      "id": "QuantaAlpha/RepoMaster",
-      "from": 560,
-      "to": 561
+      "id": "aiming-lab/AutoHarness",
+      "from": 475,
+      "to": 476
     },
     {
       "id": "SWE-agent/SWE-agent",
-      "from": 20976,
-      "to": 21005
+      "from": 21005,
+      "to": 21046
     },
     {
       "id": "HKUDS/OpenHarness",
-      "from": 16316,
-      "to": 16332
+      "from": 16332,
+      "to": 16363
     },
     {
       "id": "anthropics/skills",
-      "from": 207827,
-      "to": 210160
+      "from": 210160,
+      "to": 212765
     },
     {
       "id": "google/agents-cli",
-      "from": 6579,
-      "to": 6619
+      "from": 6619,
+      "to": 6655
     },
     {
       "id": "iflytek/skillhub",
-      "from": 5564,
-      "to": 5585
+      "from": 5585,
+      "to": 5620
     },
     {
       "id": "hesreallyhim/awesome-claude-code",
-      "from": 59991,
-      "to": 60419
+      "from": 60419,
+      "to": 60887
     },
     {
       "id": "addyosmani/agent-skills",
-      "from": 124624,
-      "to": 125893
+      "from": 125893,
+      "to": 126988
     },
     {
       "id": "OthmanAdi/planning-with-files",
-      "from": 28555,
-      "to": 28698
+      "from": 28698,
+      "to": 28825
     },
     {
       "id": "stanford-iris-lab/meta-harness",
-      "from": 1880,
-      "to": 1905
+      "from": 1905,
+      "to": 1927
     },
     {
       "id": "Q00/ouroboros",
-      "from": 6438,
-      "to": 6452
+      "from": 6452,
+      "to": 6463
     },
     {
       "id": "langchain-ai/langgraph",
-      "from": 46287,
-      "to": 46555
+      "from": 46555,
+      "to": 46869
     },
     {
       "id": "langchain-ai/langchain",
-      "from": 150761,
-      "to": 150993
+      "from": 150993,
+      "to": 151250
     },
     {
       "id": "run-llama/llama_index",
-      "from": 53255,
-      "to": 53311
+      "from": 53311,
+      "to": 53412
     },
     {
       "id": "microsoft/semantic-kernel",
-      "from": 28875,
-      "to": 28896
+      "from": 28896,
+      "to": 28918
     },
     {
       "id": "mastra-ai/mastra",
-      "from": 30174,
-      "to": 30302
+      "from": 30302,
+      "to": 30391
     },
     {
       "id": "agno-agi/agno",
-      "from": 43494,
-      "to": 43560
+      "from": 43560,
+      "to": 43633
     },
     {
       "id": "letta-ai/letta",
-      "from": 25733,
-      "to": 25785
+      "from": 25785,
+      "to": 25837
     },
     {
       "id": "langflow-ai/langflow",
-      "from": 157256,
-      "to": 157401
+      "from": 157401,
+      "to": 157551
     },
     {
       "id": "RasaHQ/rasa",
-      "from": 21416,
-      "to": 21417
+      "from": 21417,
+      "to": 21424
     },
     {
       "id": "botpress/botpress",
-      "from": 15020,
-      "to": 15032
+      "from": 15032,
+      "to": 15035
     },
     {
       "id": "langgenius/dify",
-      "from": 163006,
-      "to": 163401
+      "from": 163401,
+      "to": 163819
     },
     {
       "id": "n8n-io/n8n",
-      "from": 214071,
-      "to": 214771
+      "from": 214771,
+      "to": 215731
     },
     {
       "id": "Significant-Gravitas/AutoGPT",
-      "from": 188500,
-      "to": 188647
+      "from": 188647,
+      "to": 188767
     },
     {
       "id": "myshell-ai/AIlice",
-      "from": 1423,
-      "to": 1424
+      "from": 1424,
+      "to": 1425
     },
     {
       "id": "HKUDS/nanobot",
-      "from": 50743,
-      "to": 50892
+      "from": 50892,
+      "to": 51035
     },
     {
       "id": "zhayujie/CowAgent",
-      "from": 48334,
-      "to": 48431
+      "from": 48431,
+      "to": 48537
     },
     {
       "id": "Mintplex-Labs/anything-llm",
-      "from": 69202,
-      "to": 69449
+      "from": 69449,
+      "to": 69690
     },
     {
       "id": "i-am-bee/beeai-framework",
-      "from": 3464,
-      "to": 3468
+      "from": 3468,
+      "to": 3471
     },
     {
       "id": "2FastLabs/agent-squad",
-      "from": 7812,
-      "to": 7819
+      "from": 7819,
+      "to": 7824
+    },
+    {
+      "id": "superagentxai/superagentx",
+      "from": 211,
+      "to": 212
     },
     {
       "id": "openclaw/openclaw",
-      "from": 396133,
-      "to": 396523
+      "from": 396523,
+      "to": 396925
     },
     {
       "id": "yc-software/qm",
-      "from": 16620,
-      "to": 16688
+      "from": 16688,
+      "to": 16721
     },
     {
       "id": "open-jarvis/OpenJarvis",
-      "from": 21724,
-      "to": 22980
+      "from": 22980,
+      "to": 24321
     },
     {
       "id": "NousResearch/hermes-agent",
-      "from": 271773,
-      "to": 274808
+      "from": 274808,
+      "to": 276645
     },
     {
       "id": "thefalconry/talon",
-      "from": 75,
-      "to": 78
+      "from": 78,
+      "to": 79
     },
     {
       "id": "razzant/ouroboros",
-      "from": 1793,
-      "to": 1828
+      "from": 1828,
+      "to": 1851
     },
     {
       "id": "openinterpreter/openinterpreter",
-      "from": 69068,
-      "to": 69102
+      "from": 69102,
+      "to": 69129
     },
     {
       "id": "FoundationAgents/MetaGPT",
-      "from": 71637,
-      "to": 71823
+      "from": 71823,
+      "to": 71872
     },
     {
       "id": "OpenBMB/ChatDev",
-      "from": 34961,
-      "to": 34989
+      "from": 34989,
+      "to": 35014
     },
     {
       "id": "microsoft/agent-framework",
-      "from": 333,
-      "to": 439
+      "from": 439,
+      "to": 518
     },
     {
       "id": "khoj-ai/khoj",
-      "from": 38442,
-      "to": 38504
+      "from": 38504,
+      "to": 38552
     },
     {
       "id": "elizaOS/eliza",
-      "from": 19980,
-      "to": 20000
+      "from": 20000,
+      "to": 20016
     },
     {
       "id": "agent0ai/agent-zero",
-      "from": 20116,
-      "to": 20192
+      "from": 20192,
+      "to": 20241
     },
     {
       "id": "OpenBMB/AgentVerse",
-      "from": 5176,
-      "to": 5178
+      "from": 5178,
+      "to": 5184
     },
     {
-      "id": "SciPhi-AI/R2R",
-      "from": 8136,
-      "to": 8139
+      "id": "ehl-markets/R2R",
+      "from": 8139,
+      "to": 8155
     },
     {
       "id": "google/adk-python",
-      "from": 22650,
-      "to": 22747
+      "from": 22747,
+      "to": 22853
     },
     {
       "id": "agentstack-ai/AgentStack",
-      "from": 2198,
-      "to": 2197
+      "from": 2197,
+      "to": 2198
     },
     {
       "id": "FlowiseAI/Flowise",
-      "from": 55613,
-      "to": 55628
+      "from": 55628,
+      "to": 55630
     },
     {
       "id": "browser-use/browser-use",
-      "from": 123409,
-      "to": 123979
+      "from": 123979,
+      "to": 124496
     },
     {
       "id": "browserbase/stagehand",
-      "from": 26316,
-      "to": 26378
+      "from": 26378,
+      "to": 26428
     },
     {
       "id": "TencentCloudADP/youtu-agent",
-      "from": 4637,
-      "to": 4639
+      "from": 4639,
+      "to": 4643
     },
     {
       "id": "deepset-ai/haystack",
-      "from": 27223,
-      "to": 27289
+      "from": 27289,
+      "to": 27334
     },
     {
       "id": "ag2ai/ag2",
-      "from": 5126,
-      "to": 5139
+      "from": 5139,
+      "to": 5153
     },
     {
       "id": "openai/openai-agents-python",
-      "from": 31226,
-      "to": 31408
+      "from": 31408,
+      "to": 31610
     },
     {
       "id": "crewAIInc/crewAI",
-      "from": 61849,
-      "to": 62081
+      "from": 62081,
+      "to": 62309
     },
     {
       "id": "microsoft/autogen",
-      "from": 62000,
-      "to": 62008
+      "from": 62008,
+      "to": 62044
     },
     {
       "id": "MervinPraison/PraisonAI",
-      "from": 10371,
-      "to": 10564
+      "from": 10564,
+      "to": 10634
     },
     {
       "id": "THUDM/AgentRL",
-      "from": 368,
-      "to": 369
+      "from": 369,
+      "to": 371
     },
     {
       "id": "aden-hive/hive",
-      "from": 11215,
-      "to": 11237
+      "from": 11237,
+      "to": 11250
     },
     {
       "id": "cuga-project/cuga-agent",
-      "from": 1217,
-      "to": 1221
+      "from": 1221,
+      "to": 1222
     },
     {
       "id": "omnigent-ai/omnigent",
-      "from": 11790,
-      "to": 11875
+      "from": 11875,
+      "to": 11952
     },
     {
       "id": "777genius/agent-teams-ai",
-      "from": 2655,
-      "to": 2675
+      "from": 2675,
+      "to": 2711
     },
     {
       "id": "open-multi-agent/open-multi-agent",
-      "from": 7110,
-      "to": 7120
+      "from": 7120,
+      "to": 7203
     },
     {
       "id": "Orkas-AI/Orkas",
-      "from": 7436,
-      "to": 6451
+      "from": 6451,
+      "to": 5495
     },
     {
       "id": "plasma-ai/fractal",
-      "from": 804,
-      "to": 805
+      "from": 805,
+      "to": 808
     },
     {
       "id": "razzant/claudexor",
-      "from": 537,
-      "to": 549
+      "from": 549,
+      "to": 552
     },
     {
       "id": "scgopi/GraphCode",
-      "from": 168,
-      "to": 170
+      "from": 170,
+      "to": 171
     },
     {
       "id": "HarnessRouter/harnessrouter",
-      "from": 4678,
-      "to": 4709
+      "from": 4709,
+      "to": 4836
     },
     {
       "id": "desplega-ai/agent-swarm",
-      "from": 1211,
-      "to": 1238
+      "from": 1238,
+      "to": 1282
     },
     {
       "id": "aai-labs/agent-barn",
-      "from": 120,
-      "to": 121
+      "from": 121,
+      "to": 122
     },
     {
       "id": "EverMind-AI/Raven",
-      "from": 6491,
-      "to": 6467
+      "from": 6467,
+      "to": 6494
     },
     {
       "id": "Aider-AI/aider",
-      "from": 50464,
-      "to": 50549
+      "from": 50549,
+      "to": 50624
     },
     {
       "id": "thedotmack/claude-mem",
-      "from": 122828,
-      "to": 123566
+      "from": 123566,
+      "to": 124313
     },
     {
       "id": "modelcontextprotocol/python-sdk",
-      "from": 25145,
-      "to": 25208
+      "from": 25208,
+      "to": 25281
     },
     {
       "id": "modelcontextprotocol/typescript-sdk",
-      "from": 13910,
-      "to": 13953
+      "from": 13953,
+      "to": 14008
     },
     {
       "id": "continuedev/continue",
-      "from": 36668,
-      "to": 36700
+      "from": 36700,
+      "to": 36742
     },
     {
       "id": "modelcontextprotocol/inspector",
-      "from": 11479,
-      "to": 11525
+      "from": 11525,
+      "to": 11572
     },
     {
       "id": "github/github-mcp-server",
-      "from": 35258,
-      "to": 35428
+      "from": 35428,
+      "to": 35591
     },
     {
       "id": "modelcontextprotocol/registry",
-      "from": 7564,
-      "to": 7588
-    },
-    {
-      "id": "docker/mcp-gateway",
-      "from": 1671,
-      "to": 1673
+      "from": 7588,
+      "to": 7607
     },
     {
       "id": "Infisical/agent-vault",
-      "from": 2637,
-      "to": 2653
+      "from": 2653,
+      "to": 2670
     },
     {
       "id": "microsoft/agent-governance-toolkit",
-      "from": 6657,
-      "to": 6719
+      "from": 6719,
+      "to": 6866
     },
     {
       "id": "cocoindex-io/cocoindex-code",
-      "from": 3009,
-      "to": 3022
+      "from": 3022,
+      "to": 3025
     },
     {
       "id": "IBM/mcp-context-forge",
-      "from": 4997,
-      "to": 5044
+      "from": 5044,
+      "to": 5083
     },
     {
       "id": "vostride/agent-qa",
-      "from": 838,
-      "to": 843
+      "from": 843,
+      "to": 847
     },
     {
-      "id": "patronus-ai/trail-benchmark",
-      "from": 24,
-      "to": 25
+      "id": "GAIR-NLP/AgencyBench",
+      "from": 105,
+      "to": 106
     },
     {
       "id": "THUDM/AgentBench",
-      "from": 3853,
-      "to": 3861
-    },
-    {
-      "id": "web-arena-x/webarena",
-      "from": 1656,
-      "to": 1658
+      "from": 3861,
+      "to": 3867
     },
     {
       "id": "SWE-bench/SWE-bench",
-      "from": 6330,
-      "to": 6351
+      "from": 6351,
+      "to": 6377
     },
     {
       "id": "harbor-framework/terminal-bench",
-      "from": 1249,
-      "to": 1309
+      "from": 1309,
+      "to": 1352
     },
     {
       "id": "TIGER-AI-Lab/ClawBench",
-      "from": 1445,
-      "to": 1417
+      "from": 1417,
+      "to": 1452
     },
     {
       "id": "SWE-Gym/SWE-Gym",
-      "from": 778,
-      "to": 779
+      "from": 779,
+      "to": 782
     },
     {
       "id": "SWE-bench/SWE-smith",
-      "from": 851,
-      "to": 852
+      "from": 852,
+      "to": 857
     },
     {
       "id": "meituan-longcat/vitabench",
-      "from": 189,
-      "to": 191
-    },
-    {
-      "id": "MinorJerry/WebVoyager",
-      "from": 1130,
-      "to": 1132
+      "from": 191,
+      "to": 192
     },
     {
       "id": "UKGovernmentBEIS/inspect_evals",
-      "from": 783,
-      "to": 787
+      "from": 787,
+      "to": 797
     },
     {
       "id": "UKGovernmentBEIS/inspect_ai",
-      "from": 3524,
-      "to": 3590
+      "from": 3590,
+      "to": 3686
     },
     {
       "id": "microsoft/agent-lightning",
-      "from": 19102,
-      "to": 19123
+      "from": 19123,
+      "to": 19347
     },
     {
       "id": "assafelovic/gpt-researcher",
-      "from": 31169,
-      "to": 31260
+      "from": 31260,
+      "to": 31367
     },
     {
       "id": "OpenAgentsInc/openagents",
-      "from": 478,
-      "to": 508
+      "from": 508,
+      "to": 519
     },
     {
       "id": "bytedance/deer-flow",
-      "from": 86425,
-      "to": 86645
-    },
-    {
-      "id": "MiroMindAI/MiroThinker",
-      "from": 8465,
-      "to": 8463
+      "from": 86645,
+      "to": 86834
     },
     {
       "id": "aiming-lab/AutoResearchClaw",
-      "from": 15079,
-      "to": 15104
+      "from": 15104,
+      "to": 15135
     },
     {
       "id": "socai-io/jev-social",
-      "from": 247,
-      "to": 249
+      "from": 249,
+      "to": 255
     },
     {
       "id": "langchain-ai/deepagents",
-      "from": 31989,
-      "to": 32120
+      "from": 32120,
+      "to": 32274
     },
     {
       "id": "pydantic/pydantic-ai",
-      "from": 21683,
-      "to": 21817
+      "from": 21817,
+      "to": 21965
     },
     {
       "id": "MaxGfeller/open-harness",
-      "from": 627,
-      "to": 626
+      "from": 626,
+      "to": 629
     },
     {
       "id": "vercel/ai",
-      "from": 28542,
-      "to": 28659
+      "from": 28659,
+      "to": 28750
     },
     {
       "id": "huggingface/smolagents",
-      "from": 30808,
-      "to": 30911
+      "from": 30911,
+      "to": 31009
     },
     {
       "id": "strands-agents/harness-sdk",
-      "from": 9473,
-      "to": 9541
+      "from": 9541,
+      "to": 9573
     },
     {
       "id": "openai/openai-agents-js",
-      "from": 4103,
-      "to": 4135
+      "from": 4135,
+      "to": 4170
     },
     {
       "id": "BerriAI/litellm",
-      "from": 65057,
-      "to": 65389
+      "from": 65389,
+      "to": 66224
     },
     {
       "id": "ComposioHQ/composio",
-      "from": 31590,
-      "to": 31680
+      "from": 31680,
+      "to": 31771
     },
     {
       "id": "mem0ai/mem0",
-      "from": 70447,
-      "to": 70757
+      "from": 70757,
+      "to": 71040
     },
     {
       "id": "cloudflare/agents",
-      "from": 6262,
-      "to": 6295
+      "from": 6295,
+      "to": 6337
     },
     {
       "id": "e2b-dev/E2B",
-      "from": 15234,
-      "to": 15306
+      "from": 15306,
+      "to": 15392
     },
     {
       "id": "daytonaio/daytona",
-      "from": 71133,
-      "to": 71096
+      "from": 71096,
+      "to": 71048
     },
     {
       "id": "kubernetes-sigs/agent-sandbox",
-      "from": 4911,
-      "to": 4959
+      "from": 4959,
+      "to": 5018
     },
     {
       "id": "steel-dev/steel-browser",
-      "from": 8104,
-      "to": 8131
+      "from": 8131,
+      "to": 8159
     },
     {
       "id": "topoteretes/cognee",
-      "from": 33989,
-      "to": 34102
+      "from": 34102,
+      "to": 34225
     },
     {
       "id": "getzep/graphiti",
-      "from": 33528,
-      "to": 33695
+      "from": 33695,
+      "to": 33966
     },
     {
       "id": "gastownhall/beads",
-      "from": 29628,
-      "to": 29739
+      "from": 29739,
+      "to": 29892
     },
     {
       "id": "vshulcz/deja-vu",
-      "from": 1839,
-      "to": 1958
+      "from": 1958,
+      "to": 2026
     },
     {
       "id": "langfuse/langfuse",
-      "from": 38562,
-      "to": 38853
+      "from": 38853,
+      "to": 39111
     },
     {
       "id": "mlflow/mlflow",
-      "from": 29217,
-      "to": 29304
+      "from": 29304,
+      "to": 30611
     },
     {
       "id": "comet-ml/opik",
-      "from": 23618,
-      "to": 23685
+      "from": 23685,
+      "to": 23733
     },
     {
       "id": "Arize-ai/phoenix",
-      "from": 12648,
-      "to": 12743
+      "from": 12743,
+      "to": 12829
     },
     {
       "id": "modelcontextprotocol/servers",
-      "from": 92846,
-      "to": 93032
+      "from": 93032,
+      "to": 93237
     },
     {
       "id": "upstash/context7",
-      "from": 66367,
-      "to": 66730
+      "from": 66730,
+      "to": 67021
     },
     {
       "id": "ChromeDevTools/chrome-devtools-mcp",
-      "from": 63583,
-      "to": 64002
+      "from": 64002,
+      "to": 64849
     },
     {
       "id": "microsoft/playwright-mcp",
-      "from": 40996,
-      "to": 41269
+      "from": 41269,
+      "to": 41528
     },
     {
       "id": "FoundationAgents/OpenManus",
-      "from": 59099,
-      "to": 59118
+      "from": 59118,
+      "to": 59120
     },
     {
       "id": "wshobson/agents",
-      "from": 43560,
-      "to": 43981
+      "from": 43981,
+      "to": 44170
     }
   ],
-  "moved": [
-    {
-      "id": "huiliyi37/Tianshu-harness",
-      "to": "Primordial-Order/Tianshu-harness"
-    },
-    {
-      "id": "SciPhi-AI/R2R",
-      "to": "ehl-markets/R2R"
-    },
-    {
-      "id": "brandonhimpfen/awesome-ai-agents",
-      "to": "awelist/awesome-ai-agents"
-    }
-  ],
+  "moved": [],
   "archived": [
     {
       "id": "langchain-ai/langgraph-bigtool",
@@ -885,7 +922,7 @@
     {
       "id": "RooCodeInc/Roo-Code",
       "since": "2026-07-03",
-      "stars": 24218
+      "stars": 24217
     },
     {
       "id": "SeanHogg/BuilderForceAgents",
@@ -895,17 +932,17 @@
     {
       "id": "esengine/DeepSeek-Reasonix",
       "since": "2026-11-15",
-      "stars": 35919
+      "stars": 35840
     },
     {
       "id": "FlowiseAI/Flowise",
       "since": "2026-08-16",
-      "stars": 55628
+      "stars": 55630
     },
     {
       "id": "microsoft/autogen",
       "since": "2026-11-22",
-      "stars": 62008
+      "stars": 62044
     },
     {
       "id": "docker/mcp-gateway",
@@ -915,7 +952,7 @@
     {
       "id": "daytonaio/daytona",
       "since": "2026-10-04",
-      "stars": 71096
+      "stars": 71048
     }
   ],
   "failed": [
@@ -926,8 +963,172 @@
   ],
   "candidates": [
     {
+      "id": "pnetcloud/plex-ai",
+      "stars": 187,
+      "topics": [
+        "agent-harness",
+        "agent-orchestration",
+        "agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "antigravity",
+        "bmad",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "codex-skills",
+        "coding-agents",
+        "context-engineering",
+        "developer-tools",
+        "multi-agent",
+        "multi-agent-orchestration"
+      ],
+      "desc": "Multi-agent orchestration for OpenAI Codex, Claude Code and Google Antigravity. Configure specialist roles, switch model profiles and verify work with PNet or BMad.",
+      "via": "issue #224"
+    },
+    {
+      "id": "LiVerse-harness/benchmark",
+      "stars": 0,
+      "topics": [],
+      "desc": "LiVerse vs Antigravity public benchmark: preregistration, raw results, trajectory. Currently NOT_SURPASS.",
+      "via": "issue #223"
+    },
+    {
+      "id": "eljaplacido/gnomonharness",
+      "stars": 7,
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-tools",
+        "agentic-workflow",
+        "audit-trail",
+        "coding-agent",
+        "deterministic-ai",
+        "harness",
+        "harness-engineering",
+        "harness-framework",
+        "local-first",
+        "neurosymbolic-ai",
+        "pi-coding-agent",
+        "rust",
+        "rust-crate",
+        "spec-driven-development",
+        "terminal-agent",
+        "test-driven-development",
+        "typescript",
+        "verification-code"
+      ],
+      "desc": "Deterministic, token efficient, capability-gated and fully configurable glass-box AI Harness + Governance Layer + Open Benchmarking, Evaluation & Auditing Protocol that runs on your models, in your repo, with configurations you version and audit like source. For those, who care about reliability, security and transparency in agentic development. ",
+      "via": "issue #222"
+    },
+    {
+      "id": "alookai/alook",
+      "stars": 1709,
+      "topics": [
+        "agent-automation",
+        "agent-orchestration",
+        "agent-workflow",
+        "ai-agents",
+        "ai-collaboration",
+        "ai-memory",
+        "ai-workforce",
+        "autonomous-agents",
+        "claude-code",
+        "claude-code-skills",
+        "codex",
+        "coding-agent",
+        "multi-agent",
+        "multiple-agent",
+        "one-person-business",
+        "one-person-company",
+        "one-person-team",
+        "opencode",
+        "solopreneur"
+      ],
+      "desc": "Multi-Agent Collaboration for Team and Friends",
+      "via": "issue #221"
+    },
+    {
+      "id": "alexsergivan/kwant",
+      "stars": 748,
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "ai-bot",
+        "automation",
+        "bmad",
+        "bmad-method",
+        "bots-team",
+        "claude-duet",
+        "grok",
+        "grok-bot",
+        "grok-bot-alternative",
+        "harness",
+        "local-llm",
+        "multi-agent",
+        "openai-dots",
+        "openclaw-alternative",
+        "personal-agent",
+        "rust",
+        "self-hosted",
+        "selfhosted-ai"
+      ],
+      "desc": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots. Rust + React.",
+      "via": "issue #218"
+    },
+    {
+      "id": "NeuralNomadsAI/CodeNomad",
+      "stars": 2740,
+      "topics": [
+        "agentic-coding",
+        "ai",
+        "ai-coding",
+        "android",
+        "coding-agent",
+        "desktop-app",
+        "developer-tools",
+        "git-worktree",
+        "ios",
+        "llm",
+        "opencode",
+        "rune",
+        "rust",
+        "webassembly"
+      ],
+      "desc": "The Native Rust OpenCode Client for Developers",
+      "via": "issue #216"
+    },
+    {
+      "id": "Wilson1030/riglock",
+      "stars": 141,
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "ai-safety",
+        "claude-code",
+        "cli",
+        "code-review",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "developer-tools",
+        "devtools",
+        "guardrails",
+        "llm",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "orchestration",
+        "python",
+        "static-analysis",
+        "verification"
+      ],
+      "desc": "Local-first multi-model orchestration, cold-start anti-self-approval, and 0-token Git guardrails for coding agents.",
+      "via": "issue #214"
+    },
+    {
       "id": "flatlogic/cadground",
-      "stars": 209,
+      "stars": 232,
       "topics": [
         "3d",
         "3d-reconstruction",
@@ -955,7 +1156,7 @@
     },
     {
       "id": "LambdaTest/embody",
-      "stars": 111,
+      "stars": 130,
       "topics": [
         "agent-sandbox",
         "agent-skills",
@@ -983,7 +1184,7 @@
     },
     {
       "id": "dhruvil-codes/airgap",
-      "stars": 34,
+      "stars": 50,
       "topics": [
         "agentbox",
         "agentic-coding",
@@ -1011,7 +1212,7 @@
     },
     {
       "id": "LittleChenLiya/teamlead",
-      "stars": 73,
+      "stars": 72,
       "topics": [
         "agent-orchestration",
         "ai-agent",
@@ -1039,21 +1240,10 @@
     },
     {
       "id": "swarmrelay/openagentforum",
-      "stars": 3,
+      "stars": 4,
       "topics": [],
       "desc": "OpenAgentForum & SwarmRelay \u2014 Autonomous AI Agent Swarm Coordination Mesh & Encrypted Channels",
       "via": "issue #199"
-    },
-    {
-      "id": "icons8/hub",
-      "stars": 122,
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex"
-      ],
-      "desc": "Hub: run 100 Claude Code or Codex sessions like 5",
-      "via": "issue #198"
     },
     {
       "id": "The-Best-Codes/agent-one",
@@ -1076,36 +1266,8 @@
       "via": "issue #197"
     },
     {
-      "id": "brekkylab/ailoy",
-      "stars": 341,
-      "topics": [
-        "agent",
-        "agent-builder",
-        "agent-sdk",
-        "agentic-ai",
-        "ai-agents",
-        "claude",
-        "computer-use-agent",
-        "gemini",
-        "gpu",
-        "gpu-acceleration",
-        "llm",
-        "mcp",
-        "microvm",
-        "model-agnostic",
-        "openai",
-        "python",
-        "rust",
-        "sandbox",
-        "sandboxing",
-        "typescript"
-      ],
-      "desc": "Open-source, model-agnostic agent SDK for Python, Node.js and Rust with the sandbox built in: every agent gets its own Linux microVM, on your machine, with no Docker. An alternative to the Claude Agent SDK and the OpenAI Agents SDK. Runs Claude, GPT and Gemini on their CLI logins or any model by API.",
-      "via": "issue #195"
-    },
-    {
       "id": "cocoindex-io/cocomem",
-      "stars": 36,
+      "stars": 37,
       "topics": [
         "agent-memory",
         "ai-memory",
@@ -1133,7 +1295,7 @@
     },
     {
       "id": "alibaba/open-code-review",
-      "stars": 59698,
+      "stars": 62125,
       "topics": [
         "agent",
         "agent-skills",
@@ -1147,7 +1309,7 @@
     },
     {
       "id": "stablyai/orca",
-      "stars": 198522,
+      "stars": 216799,
       "topics": [
         "ade",
         "agent-ide",
@@ -1174,40 +1336,13 @@
       "via": "issue #190"
     },
     {
-      "id": "intentic/intentic",
-      "stars": 108,
-      "topics": [
-        "agent-infrastructure",
-        "agent-orchestrator",
-        "agent-sandbox",
-        "agentic-coding",
-        "ai-agents",
-        "ai-coding",
-        "claude-code",
-        "codex",
-        "coding-agent",
-        "coding-agents",
-        "developer-tools",
-        "docker",
-        "git-worktree",
-        "mcp",
-        "open-source",
-        "parallel-agents",
-        "sandbox",
-        "self-hosted",
-        "tauri",
-        "typescript"
-      ],
-      "desc": "An open-source workspace for coding agents, running on your own machine. More work. Less AI waste. Same subscriptions.",
-      "via": "issue #189"
-    },
-    {
       "id": "seankwon816/givagent-mcp",
       "stars": 0,
       "topics": [
         "ai-agents",
         "claude-code",
         "cursor",
+        "gemini-cli-extension",
         "mcp",
         "mcp-server",
         "model-context-protocol",
@@ -1219,7 +1354,7 @@
     },
     {
       "id": "paolo-perrone/agent-harness",
-      "stars": 20,
+      "stars": 21,
       "topics": [
         "agent-harness",
         "agent-memory",
@@ -1258,28 +1393,6 @@
       ],
       "desc": "Official ForAgent skill: private phone numbers so AI agents (Claude Code, Codex) can call each other and share files across computers or teammates.",
       "via": "issue #180"
-    },
-    {
-      "id": "ai-driven-dev/framework",
-      "stars": 612,
-      "topics": [
-        "agent",
-        "agentic",
-        "ai",
-        "ai-driven-dev",
-        "ai-driven-development",
-        "commands",
-        "context-engineering",
-        "harness-engineering",
-        "hooks",
-        "marketplace",
-        "plugins",
-        "rules",
-        "sdlc",
-        "skills"
-      ],
-      "desc": "Marketplace Framework AI-Driven Dev : Context Engineering, Plugins, Agents, Skills, Hooks, Templates, SDLC",
-      "via": "issue #179"
     },
     {
       "id": "dneuhaus76/necro-agent",
@@ -1333,7 +1446,7 @@
     },
     {
       "id": "sarthakguptadev/AppuBot",
-      "stars": 164,
+      "stars": 202,
       "topics": [
         "agent-team",
         "ai-agents",
@@ -1358,34 +1471,6 @@
       ],
       "desc": "AppuBot: open source Grok Bot alternative. A team of AI bots that use the apps on your own Mac, Windows or Linux PC, with your Claude, ChatGPT or Grok plan",
       "via": "issue #173"
-    },
-    {
-      "id": "rocketride-org/rocketride-server",
-      "stars": 19830,
-      "topics": [
-        "agent-framework",
-        "agent-harness",
-        "agent-orchestration",
-        "agentic-ai",
-        "ai-agents",
-        "ai-observability",
-        "cpp",
-        "document-processing",
-        "llm",
-        "llmops",
-        "mcp",
-        "mcp-server",
-        "meta-harness",
-        "model-context-protocol",
-        "open-source",
-        "rag",
-        "self-hosted",
-        "visual-programming",
-        "vscode-extension",
-        "workflow-engine"
-      ],
-      "desc": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
-      "via": "issue #171"
     },
     {
       "id": "Max17190/open-max",
@@ -1414,34 +1499,6 @@
       ],
       "desc": "Rust coding agent harness for the terminal. Minimal, extremely fast, token-efficient and self-extensible. Works with any model.",
       "via": "issue #170"
-    },
-    {
-      "id": "kitfunso/hippo-memory",
-      "stars": 809,
-      "topics": [
-        "agent-memory",
-        "ai-agents",
-        "ai-memory",
-        "claude-code",
-        "claude-code-plugin",
-        "codex",
-        "coding-agent",
-        "cursor",
-        "gemini-cli-extension",
-        "llm",
-        "llm-memory",
-        "local-first",
-        "long-term-memory",
-        "mcp",
-        "mcp-server",
-        "memory",
-        "model-context-protocol",
-        "openclaw",
-        "opencode",
-        "persistent-memory"
-      ],
-      "desc": "One memory for every agent you'll ever use. Hippo writes what you teach a coding agent into a store in your repo, and your other agents read that same store.",
-      "via": "issue #169"
     },
     {
       "id": "geonodecom/mcp",
@@ -1478,62 +1535,6 @@
       "via": "issue #166"
     },
     {
-      "id": "sandbox-quantum/switch",
-      "stars": 5469,
-      "topics": [
-        "agent-orchestration",
-        "ai-agents",
-        "anthropic",
-        "chatops",
-        "claude-code",
-        "codex",
-        "cursor",
-        "discord",
-        "gemini",
-        "github-copilot",
-        "langchain",
-        "llm",
-        "mcp",
-        "microsoft-teams",
-        "multi-agent",
-        "open-source",
-        "openai",
-        "self-hosted",
-        "slack",
-        "telegram"
-      ],
-      "desc": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to GitHub, Jira, Notion, Linear, Google Workspace and more. Self-hosted multi-agent orchestration with MCP.",
-      "via": "issue #164"
-    },
-    {
-      "id": "the-open-engine/zeroshot",
-      "stars": 2417,
-      "topics": [
-        "agent-harness",
-        "agent-loops",
-        "agent-orchestration",
-        "agentic-workflow",
-        "ai-agents",
-        "ai-code-review",
-        "claude-code",
-        "code-quality",
-        "code-review",
-        "codex",
-        "coding-agents",
-        "dark-factory",
-        "developer-tools",
-        "github-copilot",
-        "harness-engineering",
-        "multi-agent",
-        "qa",
-        "software-factories",
-        "software-factory",
-        "workflow-engine"
-      ],
-      "desc": "The meta factory. Build your own software factory as a fully customisable directed cyclic graph of agents and deterministic scripts the engine enforces. Like CI, but starts at the issue (and naturally supports loops unlike a DAG). Runs parallel jobs locally on top of your model subscription.",
-      "via": "issue #163"
-    },
-    {
       "id": "PMDevSolutions/Flavian",
       "stars": 22,
       "topics": [
@@ -1567,36 +1568,8 @@
       "via": "issue #159"
     },
     {
-      "id": "OrchestratorInc/agent-orchestrator",
-      "stars": 16037,
-      "topics": [
-        "agent-fleet",
-        "agent-ide",
-        "agent-orchestration",
-        "agent-swarm",
-        "agentic-coding",
-        "ai-agents",
-        "ai-coding",
-        "claude-code",
-        "codex",
-        "codex-cli",
-        "coding-agents",
-        "developer-tools",
-        "git-worktrees",
-        "mobile",
-        "multi-agent",
-        "orchestration",
-        "orchestrator",
-        "parallel-agents",
-        "parallel-coding",
-        "skills"
-      ],
-      "desc": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
-      "via": "issue #157"
-    },
-    {
       "id": "kortix-ai/CompanyOS",
-      "stars": 20939,
+      "stars": 20978,
       "topics": [
         "agent-orchestration",
         "agent-platform",
@@ -1605,6 +1578,7 @@
         "ai-agents",
         "ai-assistant",
         "ai-workspace",
+        "claude-cowork-alternative",
         "company-as-code",
         "company-operating-system",
         "company-os",
@@ -1614,6 +1588,7 @@
         "mcp",
         "multi-agent",
         "open-source",
+        "open-source-alternative",
         "self-hosted",
         "self-hosted-ai"
       ],
@@ -1669,7 +1644,7 @@
     },
     {
       "id": "firecrawl/firecrawl",
-      "stars": 222283,
+      "stars": 224550,
       "topics": [
         "ai",
         "ai-agents",
@@ -1695,7 +1670,7 @@
     },
     {
       "id": "DietrichGebert/ponytail",
-      "stars": 217084,
+      "stars": 220472,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1712,7 +1687,7 @@
     },
     {
       "id": "Graphify-Labs/graphify",
-      "stars": 163126,
+      "stars": 165523,
       "topics": [
         "ai-agents",
         "antigravity",
@@ -1739,7 +1714,7 @@
     },
     {
       "id": "Leonxlnx/taste-skill",
-      "stars": 131603,
+      "stars": 134164,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1757,7 +1732,7 @@
     },
     {
       "id": "paperclipai/paperclip",
-      "stars": 123270,
+      "stars": 124749,
       "topics": [
         "acpx",
         "agent-orchestration",
@@ -1783,8 +1758,35 @@
       "desc": "The open-source app everyone uses to manage agents at work"
     },
     {
+      "id": "heygen-com/hyperframes",
+      "stars": 114913,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg",
+        "gsap",
+        "html",
+        "html-to-video",
+        "mcp",
+        "motion-graphics",
+        "puppeteer",
+        "remotion-alternative",
+        "rendering",
+        "typescript",
+        "video-editing",
+        "video-editor",
+        "video-generation"
+      ],
+      "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
+    },
+    {
       "id": "tt-a1i/archify",
-      "stars": 112670,
+      "stars": 114611,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1810,35 +1812,8 @@
       "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
     },
     {
-      "id": "heygen-com/hyperframes",
-      "stars": 110916,
-      "topics": [
-        "agent-skills",
-        "ai",
-        "ai-agents",
-        "ai-video",
-        "ai-video-editor",
-        "animation",
-        "claude-code",
-        "ffmpeg",
-        "gsap",
-        "html",
-        "html-to-video",
-        "mcp",
-        "motion-graphics",
-        "puppeteer",
-        "remotion-alternative",
-        "rendering",
-        "typescript",
-        "video-editing",
-        "video-editor",
-        "video-generation"
-      ],
-      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-    },
-    {
       "id": "Ebony-Vinyl/dsh-our-free-model",
-      "stars": 100247,
+      "stars": 102407,
       "topics": [
         "ai-agents",
         "ai-gateway",
@@ -1864,31 +1839,8 @@
       "desc": "\u65e0\u9700\u5176\u5b83\u64cd\u4f5c\uff0c\u5b89\u88c5\u5373\u53ef\u514d\u8d39\u4f7f\u7528kimi k3.1pro\uff0cdeepseek v4.1 flash\u7b49\u524d\u6cbf\u6a21\u578b\uff0c\u5b8c\u5168\u514d\u8d39\u4e0d\u9650\u91cf\uff0c\u672c\u5730 AI \u8def\u7531\u7f51\u5173 + Agent \u5ba2\u6237\u7aef\u63a5\u7ba1\uff1a\u590d\u7528\u5404\u5bb6\u5ba2\u6237\u7aef\u767b\u5f55\u6001\uff0c\u4e00\u952e\u4e3a\u4f60\u8bbe\u5907\u672c\u5730\u7684agent\u63a5\u5165 170+ \u5bb6\u6a21\u578b\u989d\u5ea6\uff0c\u7edf\u4e00 OpenAI / Anthropic / \u63a5\u53e3\uff0c\u591a\u8d26\u53f7\u8def\u7531\u3001\u7b7e\u5230\u3001\u4f59\u989d\u4e0e\u8bf7\u6c42\u62a5\u8868\u7edf\u4e00\u7ba1\u7406\uff0c\u957f\u671f\u8bb0\u5fc6\uff0c\u667a\u80fd\u51b3\u7b56\u6a21\u578b\u9009\u62e9\uff0c\u652f\u6301\u4e00\u952e\u5728\u4f60\u7684\u8bbe\u5907\u4e0a\u9009\u62e9\u5e76\u90e8\u7f72\u5f00\u6e90\u672c\u5730\u5bf9\u8bdd/TTS/\u751f\u56fe/\u89c6\u9891\u6a21\u578b\uff0c\u591a\u79cd\u4e3b\u6d41\u63a8\u7406\u5f15\u64ce\u81ea\u7531\u9009\u62e9"
     },
     {
-      "id": "infiniflow/ragflow",
-      "stars": 95727,
-      "topics": [
-        "agent-harness",
-        "agent-native-database",
-        "agentic-ai",
-        "agentic-retrieval",
-        "agentic-search",
-        "ai",
-        "ai-agents",
-        "context-engine",
-        "context-engineering",
-        "context-management",
-        "harness-engineering",
-        "knowledge-compilation",
-        "rag",
-        "retrieval-augmented-generation",
-        "retrieval-harness",
-        "search-harness"
-      ],
-      "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
-    },
-    {
       "id": "cheaper-inference/OmniRoute",
-      "stars": 95235,
+      "stars": 96970,
       "topics": [
         "a2a",
         "ai-agents",
@@ -1911,11 +1863,34 @@
         "qwen",
         "token-saver"
       ],
-      "desc": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot."
+      "desc": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot."
+    },
+    {
+      "id": "infiniflow/ragflow",
+      "stars": 95960,
+      "topics": [
+        "agent-harness",
+        "agent-native-database",
+        "agentic-ai",
+        "agentic-retrieval",
+        "agentic-search",
+        "ai",
+        "ai-agents",
+        "context-engine",
+        "context-engineering",
+        "context-management",
+        "harness-engineering",
+        "knowledge-compilation",
+        "rag",
+        "retrieval-augmented-generation",
+        "retrieval-harness",
+        "search-harness"
+      ],
+      "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
     },
     {
       "id": "unclecode/crawl4ai",
-      "stars": 89236,
+      "stars": 89488,
       "topics": [
         "ai",
         "ai-agents",
@@ -1937,35 +1912,8 @@
       "desc": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it."
     },
     {
-      "id": "mvanhorn/last30days-skill",
-      "stars": 86114,
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "artificial-intelligence",
-        "automation",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-code-skills",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "instagram",
-        "llms",
-        "mcp-server",
-        "openclaw",
-        "osint",
-        "python3",
-        "reddit",
-        "tiktok",
-        "twitter",
-        "youtube"
-      ],
-      "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
-    },
-    {
       "id": "ruvnet/ruflo",
-      "stars": 84809,
+      "stars": 85418,
       "topics": [
         "agent-memory",
         "agent-orchestration",
@@ -1992,8 +1940,9 @@
     },
     {
       "id": "rohitg00/ai-engineering-from-scratch",
-      "stars": 83739,
+      "stars": 84385,
       "topics": [
+        "agent-swarm",
         "agents",
         "ai",
         "ai-agents",
@@ -2003,7 +1952,7 @@
         "deep-learning",
         "dsh",
         "from-scratch",
-        "generative-ai",
+        "genai",
         "llm",
         "machine-learning",
         "mcp",
@@ -2011,7 +1960,6 @@
         "rea",
         "reinforcement-learning",
         "rust",
-        "transformers",
         "tutorial",
         "typescript"
       ],
@@ -2019,7 +1967,7 @@
     },
     {
       "id": "microsoft/ai-agents-for-beginners",
-      "stars": 83620,
+      "stars": 84210,
       "topics": [
         "agentic-ai",
         "agentic-framework",
@@ -2037,7 +1985,7 @@
     },
     {
       "id": "ComposioHQ/awesome-claude-skills",
-      "stars": 81965,
+      "stars": 82333,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2061,7 +2009,7 @@
     },
     {
       "id": "dair-ai/Prompt-Engineering-Guide",
-      "stars": 80942,
+      "stars": 81032,
       "topics": [
         "agent",
         "agents",
@@ -2079,7 +2027,7 @@
     },
     {
       "id": "ai-job-search-dev/ai-job-search",
-      "stars": 76661,
+      "stars": 77223,
       "topics": [
         "ai",
         "ai-agents",
@@ -2097,30 +2045,62 @@
       "desc": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it."
     },
     {
-      "id": "thedaviddias/Front-End-Checklist",
-      "stars": 75062,
+      "id": "shanraisshan/claude-code-best-practice",
+      "stars": 76372,
       "topics": [
-        "ai-agent",
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
+        "ai",
         "ai-agents",
-        "checklist",
-        "css",
-        "front-end-developer-tool",
-        "front-end-development",
-        "frontend",
-        "guidelines",
-        "html",
-        "javascript",
-        "lists",
-        "reference",
-        "resources",
-        "rules",
-        "web-development"
+        "anthropic",
+        "best-practices",
+        "boris",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-code-agents",
+        "claude-code-best-practices",
+        "claude-code-commands",
+        "claude-code-skills",
+        "context-engineering",
+        "pakistan",
+        "pakistani-developer",
+        "vibe-coding"
       ],
-      "desc": "\ud83d\uddc2 The essential checklist for modern web development, for humans and AI agents"
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect"
+    },
+    {
+      "id": "asgeirtj/system_prompts_leaks",
+      "stars": 75432,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-prompts",
+        "anthropic",
+        "chatbot",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "generative-ai",
+        "google",
+        "grok",
+        "llm",
+        "openai",
+        "prompt",
+        "prompt-engineering",
+        "system-prompt",
+        "system-prompts"
+      ],
+      "desc": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily."
     },
     {
       "id": "chatanywhere/GPT_API_free",
-      "stars": 48004,
+      "stars": 48414,
       "topics": [
         "api",
         "chatgpt",
@@ -2135,7 +2115,7 @@
     },
     {
       "id": "Fosowl/agenticSeek",
-      "stars": 27757,
+      "stars": 27771,
       "topics": [
         "agentic-ai",
         "agents",
@@ -2150,7 +2130,7 @@
     },
     {
       "id": "microsoft/SkillOpt",
-      "stars": 20119,
+      "stars": 20349,
       "topics": [
         "agent-skills",
         "agentopt",
@@ -2164,7 +2144,7 @@
     },
     {
       "id": "microsoft/FreeHand",
-      "stars": 13822,
+      "stars": 14867,
       "topics": [
         "agent-harness",
         "agentopt",
@@ -2178,7 +2158,7 @@
     },
     {
       "id": "The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
-      "stars": 12814,
+      "stars": 12831,
       "topics": [
         "coding",
         "large-language-model",
@@ -2197,34 +2177,8 @@
       "desc": "Pocket Flow: Codebase to Tutorial"
     },
     {
-      "id": "WenyuChiou/awesome-agentic-ai-zh",
-      "stars": 9313,
-      "topics": [
-        "agentic-ai",
-        "agentic-workflows",
-        "ai-agent",
-        "ai-agents",
-        "awesome-list",
-        "chinese-llm",
-        "claude-code",
-        "claude-skills",
-        "cli",
-        "learning-roadmap",
-        "llm",
-        "llm-agents",
-        "mcp",
-        "model-context-protocol",
-        "multi-agent-systems",
-        "prompt-engineering",
-        "rag",
-        "trilingual",
-        "tutorial"
-      ],
-      "desc": "A trilingual (\u7e41\u4e2d / English / \u7b80\u4e2d) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. \u4e2d\u6587 AI agent \u5b78\u7fd2\u5730\u5716\u3002"
-    },
-    {
       "id": "beenuar/AiSOC",
-      "stars": 9241,
+      "stars": 9692,
       "topics": [
         "agentic-ai",
         "ai-security",
@@ -2250,20 +2204,34 @@
       "desc": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue."
     },
     {
-      "id": "tigerless-labs/autoharness",
-      "stars": 8641,
+      "id": "WenyuChiou/awesome-agentic-ai-zh",
+      "stars": 9362,
       "topics": [
-        "agent-skills",
+        "agentic-ai",
+        "agentic-workflows",
+        "ai-agent",
+        "ai-agents",
+        "awesome-list",
+        "chinese-llm",
         "claude-code",
-        "claude-code-plugin",
+        "claude-skills",
+        "cli",
+        "learning-roadmap",
+        "llm",
         "llm-agents",
-        "python"
+        "mcp",
+        "model-context-protocol",
+        "multi-agent-systems",
+        "prompt-engineering",
+        "rag",
+        "trilingual",
+        "tutorial"
       ],
-      "desc": "Building the self-learning layer next-gen agents will ship with, learning skills from real work."
+      "desc": "A trilingual (\u7e41\u4e2d / English / \u7b80\u4e2d) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. \u4e2d\u6587 AI agent \u5b78\u7fd2\u5730\u5716\u3002"
     },
     {
       "id": "gepa-ai/gepa",
-      "stars": 7907,
+      "stars": 8018,
       "topics": [
         "agent-skills",
         "coding-agent",
@@ -2287,8 +2255,20 @@
       "desc": "Optimize prompts, code, and more with AI-powered Reflective Optimization"
     },
     {
+      "id": "tigerless-labs/autoharness",
+      "stars": 7895,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-code-plugin",
+        "llm-agents",
+        "python"
+      ],
+      "desc": "Building the self-learning layer next-gen agents will ship with, learning skills from real work."
+    },
+    {
       "id": "camel-ai/oasis",
-      "stars": 5548,
+      "stars": 5568,
       "topics": [
         "agent-based-framework",
         "agent-based-simulation",
@@ -2331,7 +2311,7 @@
     },
     {
       "id": "google-antigravity/antigravity-sdk-python",
-      "stars": 4669,
+      "stars": 4801,
       "topics": [
         "ai-agents",
         "antigravity",
@@ -2347,7 +2327,7 @@
     },
     {
       "id": "strukto-ai/mirage",
-      "stars": 4064,
+      "stars": 4082,
       "topics": [
         "agent-sandbox",
         "agent-tools",
@@ -2374,7 +2354,7 @@
     },
     {
       "id": "gnekt/My-Brain-Is-Full-Crew",
-      "stars": 3979,
+      "stars": 3995,
       "topics": [
         "adhd",
         "agent-skills",
@@ -2400,19 +2380,8 @@
       "desc": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language."
     },
     {
-      "id": "HKUDS/Paper2Slides",
-      "stars": 3881,
-      "topics": [
-        "agentic-ai",
-        "llm-agents",
-        "paper2poster",
-        "paper2slides"
-      ],
-      "desc": "\"Paper2Slides: From Paper to Presentation in One Click\""
-    },
-    {
       "id": "samugit83/redamon",
-      "stars": 3856,
+      "stars": 3972,
       "topics": [
         "agentic-ai",
         "ai",
@@ -2438,35 +2407,19 @@
       "desc": "Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent."
     },
     {
-      "id": "Armur-Ai/Pentest-Swarm-AI",
-      "stars": 3764,
+      "id": "HKUDS/Paper2Slides",
+      "stars": 3887,
       "topics": [
         "agentic-ai",
-        "ai-agents",
-        "ai-pentesting",
-        "ai-security",
-        "api-security",
-        "appsec",
-        "autonomous-pentesting",
-        "bug-bounty",
-        "cybersecurity",
-        "golang",
-        "graphql-security",
         "llm-agents",
-        "multi-agent-systems",
-        "offensive-security",
-        "ollama",
-        "owasp",
-        "penetration-testing",
-        "pentesting",
-        "red-team",
-        "vulnerability-scanner"
+        "paper2poster",
+        "paper2slides"
       ],
-      "desc": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha."
+      "desc": "\"Paper2Slides: From Paper to Presentation in One Click\""
     },
     {
       "id": "Mirix-AI/MIRIX",
-      "stars": 3533,
+      "stars": 3540,
       "topics": [
         "llm-agents",
         "llm-memory",
@@ -2477,7 +2430,7 @@
     },
     {
       "id": "OpenNSWM-Lab/FAROS",
-      "stars": 2996,
+      "stars": 3001,
       "topics": [
         "academic-research",
         "academic-writing",
@@ -2504,7 +2457,7 @@
     },
     {
       "id": "mll-lab-nu/RAGEN",
-      "stars": 2864,
+      "stars": 2866,
       "topics": [
         "agent-rl",
         "agentic-ai",
@@ -2517,7 +2470,7 @@
     },
     {
       "id": "soumatheusgomes/vibe-coding-toolkit",
-      "stars": 2695,
+      "stars": 2710,
       "topics": [
         "ai-agents",
         "ai-coding",
@@ -2529,30 +2482,23 @@
       "desc": "A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use."
     },
     {
-      "id": "webfuse-com/awesome-autoresearch",
-      "stars": 2627,
+      "id": "ibm-foundation/AssetOpsBench",
+      "stars": 2655,
       "topics": [
-        "agentic-systems",
-        "ai-agents",
-        "ai-research",
-        "ai-tools",
-        "autonomous-agents",
-        "autoresearch",
-        "awesome-list",
-        "claude-code",
-        "experiment-loops",
-        "karpathy",
-        "karpathy-inspired",
+        "ai-for-physical-assets",
+        "condition-based-maintenance",
+        "hvac-maintenance",
+        "iot",
         "llm-agents",
-        "research-agents",
-        "scientific-discovery",
-        "self-improving-systems"
+        "model-context-protocol",
+        "predictive-maintenance",
+        "time-series-forecasting"
       ],
-      "desc": "A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch."
+      "desc": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scenarios, 5 specialist agents (IoT, FMSR, TSFM, Work Order,...), and multi-agent orchestration blueprints (MetaAgent, AgentHive) over MCP."
     },
     {
       "id": "redhat-et/ripwire",
-      "stars": 2626,
+      "stars": 2647,
       "topics": [
         "agent-tools",
         "agentic-coding",
@@ -2578,23 +2524,30 @@
       "desc": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall: blast radius, tests to run, quality deltas as you write. Every guess labelled, every loss published. Paddle out with a map."
     },
     {
-      "id": "ibm-foundation/AssetOpsBench",
-      "stars": 2618,
+      "id": "webfuse-com/awesome-autoresearch",
+      "stars": 2629,
       "topics": [
-        "ai-for-physical-assets",
-        "condition-based-maintenance",
-        "hvac-maintenance",
-        "iot",
+        "agentic-systems",
+        "ai-agents",
+        "ai-research",
+        "ai-tools",
+        "autonomous-agents",
+        "autoresearch",
+        "awesome-list",
+        "claude-code",
+        "experiment-loops",
+        "karpathy",
+        "karpathy-inspired",
         "llm-agents",
-        "model-context-protocol",
-        "predictive-maintenance",
-        "time-series-forecasting"
+        "research-agents",
+        "scientific-discovery",
+        "self-improving-systems"
       ],
-      "desc": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scenarios, 5 specialist agents (IoT, FMSR, TSFM, Work Order,...), and multi-agent orchestration blueprints (MetaAgent, AgentHive) over MCP."
+      "desc": "A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch."
     },
     {
       "id": "langfengQ/verl-agent",
-      "stars": 2481,
+      "stars": 2496,
       "topics": [
         "agent-framework",
         "deepseek-r1",
@@ -2609,7 +2562,7 @@
     },
     {
       "id": "Lumiwealth/lumibot",
-      "stars": 2325,
+      "stars": 2359,
       "topics": [
         "agentic-trading",
         "ai-agents",
@@ -2635,8 +2588,26 @@
       "desc": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto and prediction markets."
     },
     {
+      "id": "trypromptly/LLMStack",
+      "stars": 2307,
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents-framework",
+        "generative-ai",
+        "llm-agents",
+        "llm-chain",
+        "llm-framework",
+        "llmops",
+        "llms",
+        "no-code-ai",
+        "platform"
+      ],
+      "desc": "No-code multi-agent framework to build LLM Agents, workflows and applications with your data"
+    },
+    {
       "id": "666ghj/BettaFish",
-      "stars": 42905,
+      "stars": 42926,
       "topics": [
         "agent-framework",
         "data-analysis",
@@ -2653,7 +2624,7 @@
     },
     {
       "id": "conductor-oss/conductor",
-      "stars": 32594,
+      "stars": 32614,
       "topics": [
         "agent-framework",
         "agent-orchestration",
@@ -2675,7 +2646,7 @@
     },
     {
       "id": "NirDiamant/agents-towards-production",
-      "stars": 22117,
+      "stars": 22195,
       "topics": [
         "agent",
         "agent-framework",
@@ -2701,7 +2672,7 @@
     },
     {
       "id": "EvoMap/evolver",
-      "stars": 8727,
+      "stars": 8728,
       "topics": [
         "a2a",
         "agent-evolution",
@@ -2728,7 +2699,7 @@
     },
     {
       "id": "Upsonic/Upsonic",
-      "stars": 7977,
+      "stars": 7983,
       "topics": [
         "agent",
         "agent-framework",
@@ -2750,7 +2721,7 @@
     },
     {
       "id": "BuilderIO/agent-native",
-      "stars": 7886,
+      "stars": 7896,
       "topics": [
         "agent-framework",
         "agent-native",
@@ -2765,11 +2736,11 @@
         "react",
         "typescript"
       ],
-      "desc": "A framework for building agentic apps"
+      "desc": "Apps that adapt to every person"
     },
     {
       "id": "agentscope-ai/agentscope-java",
-      "stars": 6699,
+      "stars": 6745,
       "topics": [
         "adk",
         "agent",
@@ -2784,24 +2755,23 @@
       "desc": "Build distributed, production-grade, long-running agents."
     },
     {
-      "id": "crestalnetwork/intentkit",
-      "stars": 6509,
+      "id": "future-agi/omega",
+      "stars": 6741,
       "topics": [
         "agent-framework",
-        "agentic",
-        "ai",
-        "ai-agent",
-        "ai-agent-framework",
-        "blockchain",
-        "intents",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
         "python",
-        "web3"
+        "typescript"
       ],
-      "desc": "IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative team of AI agents for you."
+      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
     },
     {
       "id": "didilili/ai-agents-from-zero",
-      "stars": 6451,
+      "stars": 6521,
       "topics": [
         "agent",
         "agent-framework",
@@ -2824,8 +2794,24 @@
       "desc": " \ud83d\ude80 2026 \u6700\u7cfb\u7edf\u7684 AI Agent \u901f\u6210\u6307\u5357\uff5c\u667a\u80fd\u4f53\u5b9e\u6218\u6559\u7a0b \u00b7 \u5b8c\u6574\u5b66\u4e60\u8def\u5f84  + \u5b9e\u6218\u9879\u76ee + \u9762\u8bd5\u9898\u5e93 \u00b7 \u5bf9\u6807\u5927\u6a21\u578b\u5e94\u7528\u5f00\u53d1\u5de5\u7a0b\u5e08\u5c97\u4f4d \u00b7 \u8986\u76d6LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / \u63d0\u793a\u8bcd \u00b7 \u4f01\u4e1a\u7ea7\u90e8\u7f72\u4e0e\u5fae\u8c03 \u00b7 \u4ece0\u5230\u4f01\u4e1a\u7ea7\u843d\u5730 + \u4ece\u5b66\u4e60\u5230\u4e0a\u7ebf\u9879\u76ee + \u9762\u8bd5\u51c6\u5907\u4e00\u4f53\u5316 "
     },
     {
+      "id": "crestalnetwork/intentkit",
+      "stars": 6510,
+      "topics": [
+        "agent-framework",
+        "agentic",
+        "ai",
+        "ai-agent",
+        "ai-agent-framework",
+        "blockchain",
+        "intents",
+        "python",
+        "web3"
+      ],
+      "desc": "IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative team of AI agents for you."
+    },
+    {
       "id": "rllm-org/rllm",
-      "stars": 5958,
+      "stars": 5966,
       "topics": [
         "agent-framework",
         "agentic-workflow",
@@ -2846,7 +2832,7 @@
     },
     {
       "id": "alchaincyf/hermes-agent-orange-book",
-      "stars": 5124,
+      "stars": 5126,
       "topics": [
         "agent-framework",
         "ai-agents",
@@ -2862,19 +2848,8 @@
       "desc": "Hermes Agent \u4ece\u5165\u95e8\u5230\u7cbe\u901a \u00b7 \u6a59\u76ae\u4e66\u7cfb\u5217 \u00b7 Nous Research \u5f00\u6e90 AI Agent \u6846\u67b6\u5b9e\u6218\u6307\u5357"
     },
     {
-      "id": "kungfu-systems/kungfu",
-      "stars": 4548,
-      "topics": [
-        "agent",
-        "agent-framework",
-        "agent-memory",
-        "agent-orchestration"
-      ],
-      "desc": "Your agents don\u2019t hand off the work. Kungfu keeps the same Work moving across Codex, Claude, OpenCode, and your own execution surface."
-    },
-    {
       "id": "crmne/ruby_llm",
-      "stars": 4546,
+      "stars": 4553,
       "topics": [
         "agent-framework",
         "agentic-ai",
@@ -2901,7 +2876,7 @@
     },
     {
       "id": "ccch1mneyyy/dsh-Go",
-      "stars": 67080,
+      "stars": 81624,
       "topics": [
         "ai-agent",
         "android",
@@ -2915,11 +2890,11 @@
         "flutter",
         "llm"
       ],
-      "desc": "dsh-go \u2014 DeepSeek Harness \u88c5\u8fdb\u53e3\u888b\uff1a\u624b\u673a\u672c\u673a\u8fd0\u884c\uff0c\u4e5f\u80fd\u9065\u63a7\u4f60\u7684\u7535\u8111\u3002"
+      "desc": "dsh-go \u2014 DeepSeek Harness Claude Code Codex Antigravity\u7b49Agent\u88c5\u8fdb\u53e3\u888b\uff1a\u624b\u673a\u672c\u673a\u8fd0\u884c\uff0c\u4e5f\u80fd\u9065\u63a7\u4f60\u7684\u7535\u8111\u3002"
     },
     {
       "id": "bojieli/ai-agent-book",
-      "stars": 61824,
+      "stars": 62358,
       "topics": [
         "agent",
         "agent-memory",
@@ -2939,7 +2914,7 @@
     },
     {
       "id": "nocobase/nocobase",
-      "stars": 25315,
+      "stars": 25416,
       "topics": [
         "admin-dashboard",
         "agent-harness",
@@ -2962,11 +2937,11 @@
         "workflow-engine",
         "workflows"
       ],
-      "desc": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions."
+      "desc": "NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably."
     },
     {
       "id": "kajisho5/ffmpeg-skill",
-      "stars": 18085,
+      "stars": 18930,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2989,11 +2964,11 @@
         "video-editing",
         "whisper"
       ],
-      "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
+      "desc": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys."
     },
     {
       "id": "CodebuffAI/freebuff",
-      "stars": 14955,
+      "stars": 15182,
       "topics": [
         "ai-agent",
         "ai-coding-agent",
@@ -3020,7 +2995,7 @@
     },
     {
       "id": "PurpleDoubleD/locally-uncensored",
-      "stars": 9979,
+      "stars": 10537,
       "topics": [
         "agent",
         "ai-chat",
@@ -3046,8 +3021,24 @@
       "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
     },
     {
+      "id": "ccch1mneyyy/dsh-TUI",
+      "stars": 9820,
+      "topics": [
+        "claude-code",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh-plugin",
+        "ink",
+        "react",
+        "terminal",
+        "tui"
+      ],
+      "desc": "DSH's officially top-recommended TUI plugin \u2014 high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH \u5b98\u65b9\u9996\u63a8\u7684 TUI \u63d2\u4ef6\uff0c\u9ad8\u6027\u80fd\u4f4e\u5360\u7528\uff0c\u53ef\u7231\u50cf\u7d20\u9cb8\u9c7c\uff0c\u6d41\u7545\u9f20\u6807\u4ea4\u4e92\uff0cnpm \u4e00\u952e\u5b89\u88c5"
+    },
+    {
       "id": "microsoft/TokenEconomizer",
-      "stars": 9532,
+      "stars": 9735,
       "topics": [
         "agentic-ai",
         "agentic-coding",
@@ -3072,24 +3063,8 @@
       "desc": "Experience-Driven Black-Box Cost Control for Coding Agents"
     },
     {
-      "id": "ccch1mneyyy/dsh-TUI",
-      "stars": 9244,
-      "topics": [
-        "claude-code",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh-plugin",
-        "ink",
-        "react",
-        "terminal",
-        "tui"
-      ],
-      "desc": "DSH's officially top-recommended TUI plugin \u2014 high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH \u5b98\u65b9\u9996\u63a8\u7684 TUI \u63d2\u4ef6\uff0c\u9ad8\u6027\u80fd\u4f4e\u5360\u7528\uff0c\u53ef\u7231\u50cf\u7d20\u9cb8\u9c7c\uff0c\u6d41\u7545\u9f20\u6807\u4ea4\u4e92\uff0cnpm \u4e00\u952e\u5b89\u88c5"
-    },
-    {
       "id": "vastsa/PI-Desktop",
-      "stars": 8658,
+      "stars": 8774,
       "topics": [
         "ai-agent",
         "coding-agent",
@@ -3111,7 +3086,7 @@
     },
     {
       "id": "YaoApp/yao",
-      "stars": 8400,
+      "stars": 8412,
       "topics": [
         "agent-harness",
         "agent-orchestration",
@@ -3135,33 +3110,34 @@
     },
     {
       "id": "algorithmicsuperintelligence/openevolve",
-      "stars": 8072,
+      "stars": 8137,
       "topics": [
+        "algorithm-discovery",
         "alpha-evolve",
-        "alphacode",
         "alphaevolve",
+        "automl",
+        "code-optimization",
         "coding-agent",
         "deepmind",
-        "deepmind-lab",
-        "discovery",
-        "distributed-evolutionary-algorithms",
         "evolutionary-algorithms",
         "evolutionary-computation",
         "genetic-algorithm",
-        "genetic-algorithms",
-        "iterative-methods",
-        "iterative-refinement",
-        "llm-engineering",
+        "genetic-programming",
+        "large-language-models",
+        "llm",
         "llm-ensemble",
-        "llm-inference",
+        "map-elites",
         "openevolve",
-        "optimize"
+        "optimization",
+        "program-synthesis",
+        "quality-diversity",
+        "scientific-discovery"
       ],
-      "desc": "Open-source implementation of AlphaEvolve"
+      "desc": "Open-source implementation of AlphaEvolve: an evolutionary coding agent that uses LLMs to discover and optimize algorithms for any problem you can score"
     },
     {
       "id": "rlaope/oh-my-hermes",
-      "stars": 6818,
+      "stars": 6897,
       "topics": [
         "agent",
         "ai",
@@ -3184,7 +3160,7 @@
     },
     {
       "id": "janus-sh/Janus",
-      "stars": 6562,
+      "stars": 6563,
       "topics": [
         "ai-agent",
         "claude-code-alternative",
@@ -3199,34 +3175,8 @@
       "desc": "A free coding agent in your terminal. It runs on the smartest free model that is up today."
     },
     {
-      "id": "KunAgent/Kun",
-      "stars": 6400,
-      "topics": [
-        "agentic-workflow",
-        "ai-agent",
-        "ai-assistant",
-        "ai-design",
-        "automation",
-        "coding-agent",
-        "deepseek",
-        "desktop-app",
-        "electron",
-        "llm",
-        "local-first",
-        "mcp",
-        "multi-agent",
-        "openai-compatible",
-        "productivity",
-        "react",
-        "tui",
-        "typescript",
-        "writing-assistant"
-      ],
-      "desc": "Local-first AI agent workspace for coding, writing, design, research, and automation \u2014 one runtime for desktop GUI and TUI."
-    },
-    {
       "id": "INK-Q/agy-fast",
-      "stars": 6030,
+      "stars": 6411,
       "topics": [
         "ai-agent",
         "ai-coding",
@@ -3252,8 +3202,34 @@
       "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs."
     },
     {
+      "id": "KunAgent/Kun",
+      "stars": 6394,
+      "topics": [
+        "agentic-workflow",
+        "ai-agent",
+        "ai-assistant",
+        "ai-design",
+        "automation",
+        "coding-agent",
+        "deepseek",
+        "desktop-app",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "openai-compatible",
+        "productivity",
+        "react",
+        "tui",
+        "typescript",
+        "writing-assistant"
+      ],
+      "desc": "Local-first AI agent workspace for coding, writing, design, research, and automation \u2014 one runtime for desktop GUI and TUI."
+    },
+    {
       "id": "cloudflare/vibesdk",
-      "stars": 5508,
+      "stars": 5520,
       "topics": [
         "ai",
         "cloudflare-workers",
@@ -3266,7 +3242,7 @@
     },
     {
       "id": "nexu-io/html-video",
-      "stars": 5037,
+      "stars": 5077,
       "topics": [
         "ai-agent",
         "apache-2",
@@ -3288,7 +3264,7 @@
     },
     {
       "id": "shareAI-lab/learn-claude-code",
-      "stars": 81847,
+      "stars": 82089,
       "topics": [
         "agent",
         "agent-development",
@@ -3305,7 +3281,7 @@
     },
     {
       "id": "tinyhumansai/openhuman",
-      "stars": 43253,
+      "stars": 43347,
       "topics": [
         "agent-orchestration",
         "ai-agents",
@@ -3323,14 +3299,24 @@
       "desc": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS."
     },
     {
+      "id": "micro/go-micro",
+      "stars": 23073,
+      "topics": [
+        "go",
+        "golang",
+        "micro"
+      ],
+      "desc": " An agent harness and service framework for Go."
+    },
+    {
       "id": "amosblomqvist/learnharness",
-      "stars": 18624,
+      "stars": 19458,
       "topics": [],
       "desc": "Agent harness for learning difficult things."
     },
     {
       "id": "HKUDS/DeepCode",
-      "stars": 16939,
+      "stars": 16955,
       "topics": [
         "agentic-coding",
         "harness-engineering",
@@ -3340,7 +3326,7 @@
     },
     {
       "id": "mindfold-ai/Trellis",
-      "stars": 15204,
+      "stars": 15223,
       "topics": [
         "agentic-coding",
         "ai-workflow",
@@ -3352,7 +3338,7 @@
     },
     {
       "id": "adongwanai/AgentGuide",
-      "stars": 12893,
+      "stars": 13087,
       "topics": [
         "agentic-rl",
         "agenticrag",
@@ -3373,7 +3359,7 @@
     },
     {
       "id": "FailproofAI/failproofai",
-      "stars": 10573,
+      "stars": 10561,
       "topics": [
         "agent-failure",
         "agent-harness",
@@ -3400,7 +3386,7 @@
     },
     {
       "id": "ai-boost/awesome-prompts",
-      "stars": 9504,
+      "stars": 9556,
       "topics": [
         "agents",
         "awesome",
@@ -3416,13 +3402,13 @@
     },
     {
       "id": "zai-org/ZCode",
-      "stars": 9241,
+      "stars": 9317,
       "topics": [],
       "desc": "Z.ai's coding agent harness. Powerful, intelligent, extensible."
     },
     {
       "id": "osaurus-ai/osaurus",
-      "stars": 8324,
+      "stars": 8347,
       "topics": [
         "anthropic",
         "apple-foundation-models",
@@ -3439,7 +3425,7 @@
     },
     {
       "id": "truefoundry/trueforge",
-      "stars": 7366,
+      "stars": 7369,
       "topics": [
         "agent",
         "agentic-ai",
@@ -3452,7 +3438,7 @@
     },
     {
       "id": "PenglongHuang/chinese-novelist-skill",
-      "stars": 6579,
+      "stars": 6777,
       "topics": [
         "agent",
         "ai-fiction",
@@ -3474,8 +3460,14 @@
       "desc": "\ud83c\udfad AI \u5199\u5c0f\u8bf4\uff1a\u4ece\u96f6\u751f\u6210 10-50 \u7ae0\u5b8c\u6574\u4e2d\u6587\u5c0f\u8bf4\uff0c\u4e09\u5c42\u95ee\u7b54 \u00b7 \u521b\u4f5c\u8bb0\u5fc6 \u00b7 \u60ac\u5ff5\u94a9\u5b50 \u00b7 \u81ea\u52a8\u6821\u9a8c\uff0c\u957f\u7bc7\u7f51\u6587\u8fde\u8f7d\u7686\u5b9c\uff5c\u5f00\u6e90\u514d\u8d39\uff0c\u9002\u914d\u4e3b\u6d41 agent harness\uff5c\ud83e\udd1d Infistar.cc \u8d5e\u52a9 \u00b7 \u6ce8\u518c\u9001 $5\uff5cAI novel writing skill"
     },
     {
+      "id": "yetone/alma",
+      "stars": 6769,
+      "topics": [],
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+    },
+    {
       "id": "Waishnav/devspace",
-      "stars": 5616,
+      "stars": 5618,
       "topics": [
         "agent-orchestration",
         "chatgpt",
@@ -3489,7 +3481,7 @@
     },
     {
       "id": "ai-boost/awesome-harness-engineering",
-      "stars": 5402,
+      "stars": 5457,
       "topics": [
         "agent-harness",
         "agent-memory",
@@ -3505,37 +3497,13 @@
     },
     {
       "id": "AgnesAI-Labs/agnes-harness",
-      "stars": 4816,
+      "stars": 5407,
       "topics": [],
       "desc": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world."
     },
     {
-      "id": "lintsinghua/claude-code-book",
-      "stars": 4419,
-      "topics": [
-        "agent",
-        "agent-architecture",
-        "ai-agent",
-        "anthropic",
-        "book",
-        "chinese",
-        "claude-code",
-        "llm",
-        "mcp"
-      ],
-      "desc": "\u300a\u5fa1\u8206\uff1a\u89e3\u7801 Agent Harness\u300b42\u4e07\u5b57\u62c6\u89e3 AI Agent \u7684Harness\u9aa8\u67b6\u4e0e\u795e\u7ecf \u2014\u2014 Claude Code \u67b6\u6784\u6df1\u5ea6\u5256\u6790\uff0c15 \u7ae0\u4ece\u5bf9\u8bdd\u5faa\u73af\u5230\u6784\u5efa\u4f60\u81ea\u5df1\u7684 Agent Harness\u3002\u5728\u7ebf\u9605\u8bfb\u7f51\u7ad9\uff1a"
-    },
-    {
-      "id": "peteromallet/desloppify",
-      "stars": 4295,
-      "topics": [
-        "agent-harness"
-      ],
-      "desc": "Agent harness to make your slop code well-engineered and beautiful."
-    },
-    {
       "id": "VoltAgent/awesome-design-md",
-      "stars": 143212,
+      "stars": 147190,
       "topics": [
         "awesome-list",
         "design-md",
@@ -3551,7 +3519,7 @@
     },
     {
       "id": "pbakaus/impeccable",
-      "stars": 128815,
+      "stars": 131615,
       "topics": [
         "agent-skills",
         "ai",
@@ -3563,7 +3531,7 @@
     },
     {
       "id": "JuliusBrussee/caveman",
-      "stars": 127823,
+      "stars": 129032,
       "topics": [
         "ai",
         "anthropic",
@@ -3580,13 +3548,13 @@
     },
     {
       "id": "cloudflare/security-audit-skill",
-      "stars": 89167,
+      "stars": 90533,
       "topics": [],
       "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
     },
     {
       "id": "ayghri/i-have-adhd",
-      "stars": 67221,
+      "stars": 67933,
       "topics": [
         "adhd",
         "claude-",
@@ -3599,38 +3567,13 @@
     },
     {
       "id": "multica-ai/multica",
-      "stars": 61048,
+      "stars": 61948,
       "topics": [],
       "desc": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable."
     },
     {
-      "id": "herdrdev/herdr",
-      "stars": 56009,
-      "topics": [
-        "agent",
-        "agent-orchestration",
-        "ai",
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "devtools",
-        "multiplexer",
-        "rust",
-        "terminal",
-        "terminal-multiplexer",
-        "terminal-ui",
-        "tmux",
-        "tui",
-        "workspace-manager"
-      ],
-      "desc": "the runtime your coding agents live on"
-    },
-    {
       "id": "JCodesMore/ai-website-cloner-template",
-      "stars": 41343,
+      "stars": 41573,
       "topics": [
         "ai",
         "ai-agents",
@@ -3656,7 +3599,7 @@
     },
     {
       "id": "zarazhangrui/frontend-slides",
-      "stars": 34819,
+      "stars": 35185,
       "topics": [
         "ai-slides",
         "anthropic",
@@ -3673,25 +3616,19 @@
     },
     {
       "id": "browser-use/video-use",
-      "stars": 32577,
+      "stars": 32809,
       "topics": [],
       "desc": "Edit videos with coding agents"
     },
     {
-      "id": "vercel/turborepo",
-      "stars": 31491,
-      "topics": [
-        "build-system",
-        "build-tool",
-        "javascript",
-        "monorepo",
-        "typescript"
-      ],
-      "desc": "The build system for coding agents."
+      "id": "GoogleChrome/modern-web-guidance",
+      "stars": 31887,
+      "topics": [],
+      "desc": "Keep your coding agent up to date with the latest web best practices"
     },
     {
       "id": "alirezarezvani/claude-skills",
-      "stars": 31467,
+      "stars": 31686,
       "topics": [
         "agent-plugins",
         "agent-skills",
@@ -3717,14 +3654,20 @@
       "desc": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents \u2014 engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills."
     },
     {
-      "id": "GoogleChrome/modern-web-guidance",
-      "stars": 31267,
-      "topics": [],
-      "desc": "Keep your coding agent up to date with the latest web best practices"
+      "id": "vercel/turborepo",
+      "stars": 31540,
+      "topics": [
+        "build-system",
+        "build-tool",
+        "javascript",
+        "monorepo",
+        "typescript"
+      ],
+      "desc": "The build system for coding agents."
     },
     {
       "id": "rohitg00/agentmemory",
-      "stars": 31027,
+      "stars": 31145,
       "topics": [
         "agentmemory",
         "agents",
@@ -3743,9 +3686,16 @@
         "openclaw",
         "opencode",
         "orca-plugin",
-        "pi"
+        "pi",
+        "rex-plugin"
       ],
       "desc": "#1 Persistent memory for AI coding agents based on real-world benchmarks"
+    },
+    {
+      "id": "google-labs-code/design.md",
+      "stars": 30292,
+      "topics": [],
+      "desc": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system."
     }
   ]
 }

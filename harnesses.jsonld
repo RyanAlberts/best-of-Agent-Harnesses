@@ -11,7 +11,7 @@
     "name": "Ryan Alberts",
     "url": "https://github.com/RyanAlberts"
   },
-  "dateModified": "2026-12-20",
+  "dateModified": "2026-12-27",
   "keywords": [
     "agent harness",
     "AI agents",
@@ -300,11 +300,11 @@
         "position": 23,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Kilo Code",
-          "url": "https://github.com/Kilo-Org/kilocode",
-          "description": "VS Code extension and CLI in the Cline/Roo-Code lineage — a natural pick now that Roo-Code is archived upstream. The **harness** is an approval-gated autonomous-mode loop with a provider/tool marketplace; the IDE is the shell.",
+          "name": "Grok Build",
+          "url": "https://github.com/xai-org/grok-build",
+          "description": "SpaceXAI's terminal coding agent. The **harness** is a Rust agent runtime that edits files, runs shell commands, searches the web, and keeps workspace checkpoints; it runs in a full-screen TUI, headless for scripts and CI, or inside editors over the Agent Client Protocol. The public repo is synced from the company monorepo.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "mcp, cli, ide, typescript"
+          "keywords": "browser, cli, tui, rust"
         }
       },
       {
@@ -312,11 +312,11 @@
         "position": 24,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Grok Build",
-          "url": "https://github.com/xai-org/grok-build",
-          "description": "SpaceXAI's terminal coding agent. The **harness** is a Rust agent runtime that edits files, runs shell commands, searches the web, and keeps workspace checkpoints; it runs in a full-screen TUI, headless for scripts and CI, or inside editors over the Agent Client Protocol. The public repo is synced from the company monorepo.",
+          "name": "Kilo Code",
+          "url": "https://github.com/Kilo-Org/kilocode",
+          "description": "VS Code extension and CLI in the Cline/Roo-Code lineage — a natural pick now that Roo-Code is archived upstream. The **harness** is an approval-gated autonomous-mode loop with a provider/tool marketplace; the IDE is the shell.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "browser, cli, tui, rust"
+          "keywords": "mcp, cli, ide, typescript"
         }
       },
       {
@@ -336,18 +336,6 @@
         "position": 26,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Prime Agent",
-          "url": "https://github.com/PrimeIntellect-ai/prime-agent",
-          "description": "Prime Intellect's self-improving coding and research agent. The **harness** is a recursive language model loop (context as a variable, sub-agents as function calls inside a persistent IPython REPL) plus a Continual Harness that lets the agent create, read, update, and delete its own prompts, skills, memory, and sub-agents mid-run; daemon-backed sessions survive a closed terminal, and autonomous mode runs on turn, token, and time budgets. 95.5% on ARC-AGI-3 with Opus 5; the terminal UI is the shell.",
-          "applicationCategory": "DeveloperApplication",
-          "keywords": "memory, multi-agent, cli, typescript"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 27,
-        "item": {
-          "@type": "SoftwareApplication",
           "name": "jcode",
           "url": "https://github.com/1jehuang/jcode",
           "description": "Rust terminal coding agent pitched as the most RAM-efficient **harness** in its class; MCP support, multi-provider (Claude/OpenAI).",
@@ -357,19 +345,19 @@
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 27,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "eigent",
-          "url": "https://github.com/eigent-ai/eigent",
-          "description": "Open-source desktop **harness** positioned as a local, free alternative to Claude Cowork and Codex: multi-agent workspace orchestration in a self-hosted app rather than a hosted product.",
+          "name": "Prime Agent",
+          "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+          "description": "Prime Intellect's self-improving coding and research agent. The **harness** is a recursive language model loop (context as a variable, sub-agents as function calls inside a persistent IPython REPL) plus a Continual Harness that lets the agent create, read, update, and delete its own prompts, skills, memory, and sub-agents mid-run; daemon-backed sessions survive a closed terminal, and autonomous mode runs on turn, token, and time budgets. 95.5% on ARC-AGI-3 with Opus 5; the terminal UI is the shell.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "multi-agent, local"
+          "keywords": "memory, multi-agent, cli, typescript"
         }
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 28,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Orchestrator",
@@ -377,6 +365,18 @@
           "description": "Supervises fleets of existing coding agents (Claude Code, Codex, and others) from task to merged PR: an orchestrator agent splits the work and starts one worker per piece, each in its own git worktree. The **harness** contribution is the feedback layer that routes failed CI checks, review comments, and merge conflicts back to the worker that owns the PR; the desktop and mobile apps are the shell, and each agent CLI still owns its loop.",
           "applicationCategory": "DeveloperApplication",
           "keywords": "cli"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 29,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "eigent",
+          "url": "https://github.com/eigent-ai/eigent",
+          "description": "Open-source desktop **harness** positioned as a local, free alternative to Claude Cowork and Codex: multi-agent workspace orchestration in a self-hosted app rather than a hosted product.",
+          "applicationCategory": "DeveloperApplication",
+          "keywords": "multi-agent, local"
         }
       },
       {
@@ -1404,11 +1404,11 @@
         "position": 115,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Orkas",
-          "url": "https://github.com/Orkas-AI/Orkas",
-          "description": "Local-first desktop AI team. The **harness** is a Commander agent that turns one chat goal into a plan and runs specialist agents in parallel or in sequence, with tool approvals, session checkpoints, tool-round budgets and idle watchdogs for stalled runs, durable per-agent memory, and support for built-in or external agent runtimes.",
+          "name": "Switch",
+          "url": "https://github.com/sandbox-quantum/switch",
+          "description": "Self-hosted AI teammates that join Slack, Teams, Discord, Telegram, or Mattermost channels over a WebSocket bridge, so people and several agents share one channel and its history. The **harness** contribution is the room layer (room tools over MCP, an ACP adapter for Cursor and Antigravity); each agent CLI still owns its loop.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "memory, multi-agent, typescript"
+          "keywords": "mcp, cli, ide"
         }
       },
       {
@@ -1416,11 +1416,11 @@
         "position": 116,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Switch",
-          "url": "https://github.com/sandbox-quantum/switch",
-          "description": "Self-hosted AI teammates that join Slack, Teams, Discord, Telegram, or Mattermost channels over a WebSocket bridge, so people and several agents share one channel and its history. The **harness** contribution is the room layer (room tools over MCP, an ACP adapter for Cursor and Antigravity); each agent CLI still owns its loop.",
+          "name": "Orkas",
+          "url": "https://github.com/Orkas-AI/Orkas",
+          "description": "Local-first desktop AI team. The **harness** is a Commander agent that turns one chat goal into a plan and runs specialist agents in parallel or in sequence, with tool approvals, session checkpoints, tool-round budgets and idle watchdogs for stalled runs, durable per-agent memory, and support for built-in or external agent runtimes.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "mcp, cli, ide"
+          "keywords": "memory, multi-agent, typescript"
         }
       },
       {

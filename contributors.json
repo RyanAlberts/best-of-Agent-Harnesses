@@ -596,6 +596,11 @@
         "kind": "issue",
         "number": 135,
         "title": "Add project: Empryo"
+      },
+      {
+        "kind": "pr",
+        "number": 217,
+        "title": "Update Empryo: license and current version"
       }
     ]
   },
@@ -1150,7 +1155,7 @@
       {
         "kind": "pr",
         "number": 200,
-        "title": "browser-infrastructure: add TinyFish column"
+        "title": "browser-infrastructure: mention TinyFish"
       }
     ]
   },
@@ -1250,12 +1255,112 @@
     ]
   },
   {
-    "login": "uda-eth",
+    "login": "TanZeyu",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 213,
+        "title": "Add traceroot to Observability and eval-ops"
+      }
+    ]
+  },
+  {
+    "login": "Wilson1030",
     "contributions": [
       {
         "kind": "issue",
-        "number": 212,
-        "title": "Tool submission: ReMynd — Local photographic memory for your Mac and your AI agents"
+        "number": 214,
+        "title": "Add project: RigLock"
+      }
+    ]
+  },
+  {
+    "login": "HarishMashetty",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 215,
+        "title": "Add ish-harness to On the radar"
+      }
+    ]
+  },
+  {
+    "login": "pascalandr",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 216,
+        "title": "Add project: CodeNomad"
+      }
+    ]
+  },
+  {
+    "login": "alexsergivan",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 218,
+        "title": "Add project: kwant"
+      }
+    ]
+  },
+  {
+    "login": "bahung1221",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 219,
+        "title": "Add project: Coppice"
+      }
+    ]
+  },
+  {
+    "login": "bladerz01",
+    "contributions": [
+      {
+        "kind": "pr",
+        "number": 220,
+        "title": "sandboxed-code-execution: add Uno (flat-rate Firecracker microVMs)"
+      }
+    ]
+  },
+  {
+    "login": "gusye1234",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 221,
+        "title": "Add project: Alook"
+      }
+    ]
+  },
+  {
+    "login": "eljaplacido",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 222,
+        "title": "Add project: gnomon"
+      }
+    ]
+  },
+  {
+    "login": "d3vietnam",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 223,
+        "title": "Add project: LiVerse (public benchmark harness, NOT_READY/NOT_SURPASS)"
+      }
+    ]
+  },
+  {
+    "login": "pnetcloud",
+    "contributions": [
+      {
+        "kind": "issue",
+        "number": 224,
+        "title": "Add project: Plex AI"
       }
     ]
   }
