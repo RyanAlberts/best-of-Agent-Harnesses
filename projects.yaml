@@ -723,6 +723,10 @@ projects:
     github_id: Arize-ai/phoenix
     labels: ["python"]
     category: "observability"
+  - name: traceroot
+    github_id: traceroot-ai/traceroot
+    labels: ["python"]
+    category: "observability"
   # Research and task-specific harnesses
   - name: gpt-researcher
     github_id: assafelovic/gpt-researcher
