@@ -284,6 +284,9 @@ PROJECTS: dict[str, list[Project]] = {
         Project("rpi", "bigfish1913/pi-rust",
                 "Rust coding-agent runtime that began as a reimplementation of Pi and now develops on its own. The embeddable **harness** owns a provider-agnostic streaming agent loop, tool execution, JSONL sessions that resume after a crash from the last committed frame, and a native plugin ABI; the terminal TUI is a shell over the same crates, and a deterministic offline provider covers tests.",
                 "slightly complex (embeddable Rust runtime, terminal agent, native plugins)", labels=["rust"]),
+        Project("ZCode", "zai-org/ZCode",
+                "Z.ai's official coding agent. The **harness** is the agent CLI and runtime in this repo; a backend service exposes the same loop to a desktop app and a browser interface, which are the shells. The public repo has only 13 commits so far, so its history says little about how it is developed.",
+                "slightly complex (official vendor agent, CLI runtime, desktop + browser)"),
     ],
     "coding-harness-configs": [
         Project("oh-my-openagent", "code-yeongyu/oh-my-openagent",
@@ -395,6 +398,9 @@ PROJECTS: dict[str, list[Project]] = {
         Project("Ouroboros (razzant)", "razzant/ouroboros",
                 "Self-modifying personal agent that keeps its identity, durable memory, and history across tasks and restarts. The **harness** owns the agent loop, tool execution, and specialist-subagent coordination, and it changes its own code only through review gates, with restart checks and rollback kept in git history; the desktop app and headless CLI are interfaces to the same runtime.",
                 "slightly complex (self-modifying runtime, desktop + headless)", labels=["python"]),
+        Project("kwant", "alexsergivan/kwant",
+                "Self-hosted team of AI bots in one Rust binary with SQLite and a React web UI. The **harness** runs the agent loop for several named bots that share chats, hand work to each other with @mentions, run routines on a schedule, and stop for approval before risky steps; it works with Claude, Codex, or Grok CLI logins, API keys, local Ollama, or any OpenAI-compatible server, with account failover. The web UI is the shell.",
+                "slightly complex (single-binary bot team, approvals, routines)", labels=["rust"]),
     ],
     "frameworks": [
         Project("langgraph", "langchain-ai/langgraph",
@@ -486,6 +492,18 @@ PROJECTS: dict[str, list[Project]] = {
         Project("Hub", "icons8/hub",
                 "Self-hosted dispatcher for many Claude Code or Codex sessions, written on the Python standard library. Each session is a real agent process that owns its loop; the **harness** contribution is the layer around them: ordered message delivery (an urgent one gets through mid-turn), short-lived executors in their own git worktrees, questions returned as cards in the browser or Telegram, an event journal as the source of truth, and a watchdog that restarts a fallen session with its conversation.",
                 "slightly complex (session dispatcher, event journal, watchdog)", labels=["python"]),
+        Project("CodeNomad", "NeuralNomadsAI/CodeNomad",
+                "Native Rust desktop, web, and mobile client for OpenCode, with a standalone server behind it. OpenCode owns the model and tool loop; the **harness** contribution is the outer layer for parallel OpenCode sessions in isolated git worktrees: Missions (task dependency graphs, recurring schedules, blind Compare runs across models), permission and question gates that survive a disconnect, and encrypted remote pairing from web or phone. The client is the shell.",
+                "slightly complex (OpenCode session orchestrator, worktrees, native client)", labels=["rust"]),
+        Project("Alook", "alookai/alook",
+                "Shared chat rooms where people and their local coding agents (Claude Code, Codex, OpenCode, Gemini CLI) work together. Each agent CLI owns its loop; the **harness** contribution is the local daemon and room layer around them: explicit @mention routing, a persistent identity per agent, execution in each agent's own local workspace with repos and credentials left on the user's machine, and human approval steps.",
+                "slightly complex (room layer and local daemon for agent CLIs)"),
+        Project("Plex AI", "pnetcloud/plex-ai",
+                "Role and handoff layer that runs inside Codex, Claude Code, or Antigravity. The coding client owns the model runtime and permissions; the **harness** contribution is the coordination protocol: the lead agent writes a structured assignment with acceptance checks, delegates to the client's native specialist roles, and checks the returned evidence against the current assignment revision before integrating. The checks are structural, and the maintainer reports the Claude Code path as install-tested only.",
+                "mostly simple (role config and handoff checks inside a coding client)"),
+        Project("RigLock", "Wilson1030/riglock",
+                "Local-first guardrail and routing layer around CLI coding agents (Claude Code, Codex CLI, Grok). The agent CLIs own their loops; the **harness** contribution is what surrounds a dispatch: routing across model tiers, verification in a separate cold-start session so an author cannot approve its own work, dispatch and merge authority signed with a key kept outside the repo, and deterministic checks on staged changes that use no model tokens. An optional stdio MCP server exposes it to agents.",
+                "mostly simple (routing and verification guardrails for agent CLIs)", labels=["python"]),
         Project("zeroshot", "the-open-engine/zeroshot",
                 "Graph engine around existing coding agents (Claude Code, Codex, Copilot CLI, Pi): you declare writer, reviewer, and test steps with bounded loops, and the engine validates the graph before any agent starts. The **harness** contribution is that the engine, not the agent, decides what happens after a review, and failed work is routed back for repair; each agent CLI still owns its loop.",
                 "slightly complex (validated agent graph, bounded review loops)", oss="❓"),
@@ -508,7 +526,7 @@ PROJECTS: dict[str, list[Project]] = {
                 "Conversable agents and group chats; code execution and human-in-the-loop; Microsoft origin, AG2 ecosystem. ⚠️ In maintenance mode since late 2025: no new features, and Microsoft directs new users to Agent Framework.",
                 "complex (group chat, code exec, AG2 — product suite)", oss="✅ CC-BY", labels=["python"]),
         Project("AG2", "ag2ai/ag2",
-                "AG2 (formerly AutoGen): the community-governed continuation of the original AutoGen project after Microsoft's fork diverged—conversable multi-agent groups, code execution, and human-in-the-loop under an open-source AgentOS banner. Graduated off the radar this cycle.",
+                "AG2 (formerly AutoGen): the community-governed continuation of the original AutoGen project after Microsoft's fork diverged—conversable multi-agent groups, code execution, and human-in-the-loop under an open-source AgentOS banner.",
                 "complex (conversable multi-agent, AgentOS — product suite)", oss="❓", labels=["python"]),
         Project("PraisonAI", "MervinPraison/PraisonAI",
                 "Autonomous multi-agent teams with a single entry point; emphasis on minimal config.",
@@ -624,7 +642,7 @@ PROJECTS: dict[str, list[Project]] = {
                 "Embedded, tree-sitter/AST-based code-search CLI and MCP server that gives coding agents fast semantic lookups over a repo instead of grepping or re-reading whole files into context.",
                 "mostly simple (embedded CLI + MCP server)", oss="❓"),
         Project("mcp-context-forge", "IBM/mcp-context-forge",
-                "IBM's official AI gateway/registry/proxy that sits in front of any MCP, A2A, or REST/gRPC API: unified endpoint, centralized discovery, guardrails, and plugin support—the enterprise front door for **harness** tool calling. Graduated off the radar this cycle.",
+                "IBM's official AI gateway/registry/proxy that sits in front of any MCP, A2A, or REST/gRPC API: unified endpoint, centralized discovery, guardrails, and plugin support—the enterprise front door for **harness** tool calling.",
                 "complex (gateway, federation, guardrails — product suite)", oss="❓", labels=["python"]),
     ],
     "memory": [
@@ -742,6 +760,12 @@ PROJECTS: dict[str, list[Project]] = {
         Project("Jev Social", "socai-io/jev-social",
                 "Local-first social media research agent for Instagram, TikTok, and LinkedIn. The **harness** is a bounded decide-act-observe loop: the agent picks a typed, read-only operation from the currently valid candidates, the socai CLI runs it in the user's own Chrome session and returns evidence, and the run ends on an explicit finish or a step cap, keeping partial evidence and recoverable checkpoints when access is blocked.",
                 "mostly simple (bounded loop, read-only actions, local browser session)", labels=["javascript"]),
+        Project("Open Code Review", "alibaba/open-code-review",
+                "Alibaba's code review CLI. The **harness** is a hybrid pipeline: deterministic steps group related changes in a Git diff and select rules for each group, then tool-using review agents run in isolated contexts, and their findings are verified and placed on exact diff lines. `ocr scan` reviews whole files or directories instead of a diff; it works with OpenAI- and Anthropic-compatible models.",
+                "slightly complex (deterministic pipeline + review agents, CLI)"),
+        Project("CADground", "flatlogic/cadground",
+                "Open-source 3D workspace that lets an agent inspect real-world scans such as rooms and roofs: it flies a virtual drone through the scan, takes screenshots and measurements, and builds editable CAD geometry it can check against the original. The **harness** contribution is the tool environment, connected over MCP; the agent runtime you attach owns the reasoning loop.",
+                "mostly simple (MCP tool environment for 3D scans)"),
     ],
     "libraries-sdks": [
         Project("deepagents", "langchain-ai/deepagents",
@@ -799,6 +823,15 @@ PROJECTS: dict[str, list[Project]] = {
 # Examples link: official docs, examples folder, leaderboard, or paper —
 # whichever is the most useful "show me it in action" link for that project.
 META: dict[str, tuple[int, str, str]] = {
+    # 2027-01-02 pass.
+    "alibaba/open-code-review": (62125, "https://github.com/alibaba/open-code-review#core-design-deterministic-engineering--agent-hybrid", "Core design"),
+    "zai-org/ZCode": (9317, "https://github.com/zai-org/ZCode#readme", "Project README"),
+    "NeuralNomadsAI/CodeNomad": (2740, "https://github.com/NeuralNomadsAI/CodeNomad/blob/dev/dev-docs/MISSIONS.md", "Missions guide"),
+    "alookai/alook": (1709, "https://github.com/alookai/alook#readme", "Project README"),
+    "alexsergivan/kwant": (748, "https://github.com/alexsergivan/kwant#readme", "Project README"),
+    "flatlogic/cadground": (232, "https://github.com/flatlogic/cadground/blob/master/docs/first-measurement.md", "First measurement walkthrough"),
+    "pnetcloud/plex-ai": (187, "https://github.com/pnetcloud/plex-ai/blob/v0.27.0/docs/examples.md", "Examples"),
+    "Wilson1030/riglock": (141, "https://github.com/Wilson1030/riglock#readme", "Project README"),
     # 2026-12-19 pass.
     "intentic/intentic": (119, "https://intentic.dev/demo/", "Live demo"),
     "ai-driven-dev/framework": (614, "https://github.com/ai-driven-dev/framework/blob/main/docs/GUIDES.md", "Guides"),
@@ -1143,6 +1176,16 @@ CONTRIBUTORS: "list[tuple[str, str]]" = load_contributors()
 # graduates by becoming a Project above (it then drops off the radar
 # automatically) or gets unpinned.
 RADAR: "list[dict]" = [
+    # 2027-01-02 pass: submissions under the star bar, plus Embody, which
+    # clears it but is a skill and CLI front end to a closed, metered service.
+    {"id": "LambdaTest/embody", "via": "community · issue #207", "stars": 130,
+     "desc": "Hosted MCP server, skills, and setup CLI that lease an agent real Macs, phones, emulators, and Linux desktops to act on; the machine service itself is closed and metered."},
+    {"id": "LittleChenLiya/teamlead", "via": "community · issue #202", "stars": 72,
+     "desc": "Run record over agent CLIs: one goal becomes dependency-aware task lines, each must produce its declared artifact, and an interrupted run resumes only unfinished lines."},
+    {"id": "dhruvil-codes/airgap", "via": "community · issue #205", "stars": 50,
+     "desc": "Rust MCP server and hooks that scan untrusted text for prompt injection, audit manifests offline, run installs and tests in disposable microVMs, and scrub secrets from output."},
+    {"id": "eljaplacido/gnomonharness", "via": "community · issue #222", "stars": 7,
+     "desc": "Terminal coding agent configured by a content-hashed directory in the repo: per-role tool limits, approval gates, an audit trail, and a guard mode for other coding agents."},
     # 2026-12-19 pass: submissions under the star bar, plus discovery
     # candidates that call themselves harnesses but give one line to go on.
     # ForAgent is a skill over a closed hosted MCP server (same shape as
@@ -1353,6 +1396,18 @@ AUTONOMY_TIERS = ["step-gated", "checkpoint-gated", "bounded", "headless"]
 RECOVERY_TIERS = ["none", "retry", "resumable", "durable"]
 
 AXES: "dict[str, tuple[str, str]]" = {
+    # 2027-01-02 pass. CodeNomad, Alook, Plex AI, and RigLock wrap other
+    # agents' loops, and CADground is a tool environment. Open Code Review,
+    # ZCode, and kwant run their own loops, but this pass only read each
+    # repo's front page, so they stay n/a until someone scores them from docs.
+    "alibaba/open-code-review": ("n/a", "n/a"),
+    "zai-org/ZCode": ("n/a", "n/a"),
+    "NeuralNomadsAI/CodeNomad": ("n/a", "n/a"),
+    "alookai/alook": ("n/a", "n/a"),
+    "alexsergivan/kwant": ("n/a", "n/a"),
+    "flatlogic/cadground": ("n/a", "n/a"),
+    "pnetcloud/plex-ai": ("n/a", "n/a"),
+    "Wilson1030/riglock": ("n/a", "n/a"),
     # 2026-12-19 pass. intentic and Hub wrap other agents' loops. AI-Driven
     # Dev is a skills/hooks pack like superpowers. Ailoy runs its own loop,
     # but the submission says nothing about gating or recovery, so n/a until
