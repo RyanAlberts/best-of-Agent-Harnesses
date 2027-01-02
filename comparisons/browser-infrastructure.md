@@ -24,7 +24,7 @@ Three independent comparison write-ups ([APIScout](https://apiscout.dev/guides/b
 - **Openness or self-hosting is a buying criterion** → **Steel**. The only one whose core you can read, run in your own Docker, and walk away from without losing the integration; the hosted product is the same code with the ops handled. This is also the pick when procurement rules out closed infra handling logged-in sessions.
 - **You're scraping or crawling at volume, agent-first** → **Hyperbrowser**. Credit pricing that meters agent steps rather than plans, stealth as the headline feature, and built-in support for driving it from browser-use and the major model providers.
 
-Also in the lane, one tier out: [Browserless](https://www.browserless.io/comparison), the long-running self-hosted headless-Chrome standard, and Anchor Browser, a newer managed entrant focused on agent identity. Neither shows up in buyer comparisons as often as these three yet.
+Also in the lane, one tier out: [Browserless](https://www.browserless.io/comparison), the long-running self-hosted headless-Chrome standard, Anchor Browser, a newer managed entrant focused on agent identity, and [TinyFish](https://docs.tinyfish.ai/tinybrowser), closed and hosted only, which sells remote Chromium sessions over CDP next to a goal-driven agent API and does not solve CAPTCHAs. None of them shows up in buyer comparisons as often as these three yet.
 
 ## The question to ask first
 
