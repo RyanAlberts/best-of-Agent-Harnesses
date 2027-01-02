@@ -199,6 +199,9 @@ projects:
     github_id: bigfish1913/pi-rust
     labels: ["rust"]
     category: "coding-agent-products"
+  - name: ZCode
+    github_id: zai-org/ZCode
+    category: "coding-agent-products"
   # Coding harness configs and SDKs
   - name: oh-my-openagent
     github_id: code-yeongyu/oh-my-openagent
@@ -324,6 +327,10 @@ projects:
     github_id: razzant/ouroboros
     labels: ["python"]
     category: "personal-agent-runtimes"
+  - name: kwant
+    github_id: alexsergivan/kwant
+    labels: ["rust"]
+    category: "personal-agent-runtimes"
   # Frameworks
   - name: langgraph
     github_id: langchain-ai/langgraph
@@ -435,6 +442,20 @@ projects:
     category: "multi-agent"
   - name: Hub
     github_id: icons8/hub
+    labels: ["python"]
+    category: "multi-agent"
+  - name: CodeNomad
+    github_id: NeuralNomadsAI/CodeNomad
+    labels: ["rust"]
+    category: "multi-agent"
+  - name: Alook
+    github_id: alookai/alook
+    category: "multi-agent"
+  - name: Plex AI
+    github_id: pnetcloud/plex-ai
+    category: "multi-agent"
+  - name: RigLock
+    github_id: Wilson1030/riglock
     labels: ["python"]
     category: "multi-agent"
   - name: zeroshot
@@ -744,6 +765,12 @@ projects:
   - name: Jev Social
     github_id: socai-io/jev-social
     labels: ["javascript"]
+    category: "research-task"
+  - name: Open Code Review
+    github_id: alibaba/open-code-review
+    category: "research-task"
+  - name: CADground
+    github_id: flatlogic/cadground
     category: "research-task"
   # Libraries and SDKs
   - name: deepagents
